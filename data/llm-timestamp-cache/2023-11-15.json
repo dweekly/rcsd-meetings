@@ -18,72 +18,77 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Two changes announced: Item 10.1 pulled and will not be discussed tonight (will come forward at another time); Item 9.3 moved from consent to action for discussion",
-    "consent_vote_words": "I'll make a motion to approve. I'll second. All those in favor? Aye. Thank you.",
+    "agenda_changes": "Two changes announced: Item 10.1 pulled and will not be discussed tonight; Item 9.3 moved from consent to action for discussion",
+    "consent_vote_words": "I'll make a motion to approve the agenda with the changes that we move 9.3 to action and that we, I guess, do not hold. Hold 10.1",
     "items": [
       {
         "item": 1,
-        "intro_words": "Trustee Weekley. Present. Trustee McAvoy. Present. Trustee Wild.",
-        "status": "found"
+        "intro_words": "Call to Order",
+        "status": "not found in transcript"
       },
       {
         "item": 2,
-        "intro_words": "Trustee Weekley. Present. Trustee McAvoy. Present. Trustee Wild.",
-        "status": "consent_bundle"
+        "intro_words": "Roll Call",
+        "status": "not found in transcript"
       },
       {
         "item": 3,
-        "intro_words": "Welcome to another Redwood City School District study session. And I'm just going",
-        "status": "found"
+        "intro_words": "Welcome",
+        "status": "not found in transcript"
+      },
+      {
+        "item": 4,
+        "intro_words": "Welcome by the School Board President, Cecilia Marquez",
+        "status": "not found in transcript"
       },
       {
         "item": 5,
-        "intro_words": "And with that, is there any oral communication? We have four speakers",
+        "intro_words": "Changes to the Agenda",
         "status": "found"
       },
       {
+        "item": 6,
+        "intro_words": "Additions, Deletions, or Modifications to the Agenda",
+        "status": "not found in transcript"
+      },
+      {
         "item": 7,
-        "intro_words": "moving on to our study session discussion on dyslexia. So, good evening",
+        "intro_words": "Approval of the Agenda (Action required)",
+        "status": "not found in transcript"
+      },
+      {
+        "item": 8,
+        "intro_words": "Approval of the Agenda",
         "status": "found"
       },
       {
         "item": 9,
-        "intro_words": "We're going to move on with oral communication. Earth Neighbor. Hello. Hello.",
-        "status": "found"
+        "intro_words": "Oral Communication on Closed Session Items Only",
+        "status": "not found in transcript"
+      },
+      {
+        "item": 10,
+        "intro_words": "If you have a public comment related to a Closed Session",
+        "status": "not found in transcript"
       },
       {
         "item": 11,
-        "intro_words": "And item 11. School. Yeah. So 9.3. Approval of proposal for the",
-        "status": "found"
-      },
-      {
-        "item": "11.1",
-        "intro_words": "So again, moving to 11.11.1 being Hoover and Henry Ford school presentations",
+        "intro_words": "Closed Session 5:30 p.m. (Closed to the Public)",
         "status": "found"
       },
       {
         "item": 12,
-        "intro_words": "So moving to item 12 for discussion. 12.1 being first reading and",
-        "status": "found"
+        "intro_words": "CONFERENCE WITH LEGAL COUNSEL—EXISTING LITIGATION",
+        "status": "not found in transcript"
       },
       {
         "item": 13,
-        "intro_words": "And moving on to action items. 14.1 is adoption of resolution number",
-        "status": "found"
+        "intro_words": "Adjournment",
+        "status": "not found in transcript"
       },
       {
         "item": 14,
-        "intro_words": "And moving on to action items. 14.1 is adoption of resolution number",
-        "status": "found"
-      },
-      {
-        "item": 16,
-        "intro_words": "Okay, so moving on to item 16.1, information on San Mateo county",
-        "status": "found"
-      },
-      {
-        "item": 18,
-        "intro_words": "Okay, so moving on to item 18. Other business possible other business",
+        "intro_words": "Adjourn the Meeting",
         "status": "found"
       }
     ]
@@ -91,54 +96,29 @@
   "result": {
     "videoId": "LPmyvuhgudA",
     "items": [
-      {
-        "timestamp": "00:00:07",
-        "timestampSeconds": 7
-      },
-      {
-        "timestamp": "01:01:20",
-        "timestampSeconds": 3680,
-        "consent": true
-      },
-      {
-        "timestamp": "00:00:07",
-        "timestampSeconds": 7
-      },
+      null,
+      null,
+      null,
       null,
       {
-        "timestamp": "00:00:49",
-        "timestampSeconds": 49
+        "timestamp": "00:00:22",
+        "timestampSeconds": 22
       },
       null,
-      {
-        "timestamp": "00:00:59",
-        "timestampSeconds": 59
-      },
       null,
       {
-        "timestamp": "00:28:32",
-        "timestampSeconds": 1712
+        "timestamp": "01:09:00",
+        "timestampSeconds": 4140
       },
       null,
-      {
-        "timestamp": "01:11:26",
-        "timestampSeconds": 4286
-      },
-      {
-        "timestamp": "02:38:10",
-        "timestampSeconds": 9490
-      },
-      {
-        "timestamp": "03:03:07",
-        "timestampSeconds": 10987
-      },
-      {
-        "timestamp": "03:03:07",
-        "timestampSeconds": 10987
-      }
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   },
-  "cachedAt": "2026-11-28T06:12:53.622Z",
+  "cachedAt": "2026-11-28T18:10:10.009Z",
   "inputTokens": 37863,
-  "outputTokens": 748
+  "outputTokens": 686
 }
