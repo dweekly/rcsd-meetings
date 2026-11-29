@@ -21,7 +21,7 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Item 13.1 (Recognition of Classified Employees) was moved from its original position to after oral communication, then moved again to before oral communication. Item 6.1 (Approval of Bond Program Consent Items) was moved from consent to action. Items 6.2 and 6.3 were moved to action items.",
+    "agenda_changes": "Item 13.1 (Recognition of Classified Employees) moved from later position to immediately after Oral Communication (before it, actually). Item 6.1 (Approval of Bond Program Consent Items) moved from consent to action with public comment. Items 6.2 and 6.3 moved to action. Additional staff recognition added under modified 13.1.",
     "consent_vote_words": "All those in favor? Aye.",
     "items": [
       {
@@ -31,13 +31,13 @@
       },
       {
         "item": 2,
-        "intro_words": "Roll call, please. Evelyn. Trustee Weekley. Present.",
-        "status": "found"
+        "intro_words": "Great. Good evening, everyone. Roll call, please.",
+        "status": "consent_bundle"
       },
       {
         "item": 3,
-        "intro_words": "Again, welcome, everyone. Hablan espanol in interpretacion.",
-        "status": "found"
+        "intro_words": "Great. Good evening, everyone. Roll call, please.",
+        "status": "consent_bundle"
       },
       {
         "item": 4,
@@ -51,8 +51,8 @@
       },
       {
         "item": 6,
-        "intro_words": "And are there any changes to the agenda? Yes, I was hoping.",
-        "status": "found"
+        "intro_words": "And are there any changes to the agenda?",
+        "status": "consent_bundle"
       },
       {
         "item": 7,
@@ -62,7 +62,7 @@
       {
         "item": 8,
         "intro_words": "With that, if there's no other changes to the agenda, can I please get a motion to approve it?",
-        "status": "found"
+        "status": "consent_bundle"
       },
       {
         "item": 9,
@@ -72,41 +72,41 @@
       {
         "item": 10,
         "intro_words": "Okay, so item 13.1 has been moved up to oral communication.",
-        "status": "found"
+        "status": "consent_bundle"
       },
       {
         "item": 11,
+        "intro_words": "pulled",
+        "status": "pulled"
+      },
+      {
+        "item": 12,
         "intro_words": "Great with that then. Item 6.2, Approval of Measure T bond program tracking list of items under 20,000.",
         "status": "found"
       },
       {
-        "item": 12,
-        "intro_words": "And then bond program action items 7.1, approval of measure T final projects list.",
-        "status": "found"
-      },
-      {
         "item": 13,
-        "intro_words": "7.2. Approval of amendment number two to the Program Management Services Agreement with RGMK.",
+        "intro_words": "6.3, approval of proposal for the furnishing and installation of the water pump with Scapes Incorporated incorporation for Orion Alternative School, formerly John Gill School.",
         "status": "found"
       },
       {
         "item": 14,
-        "intro_words": "Great. So I know it's been a long day, but I just want to say, Lupus and Fanny, I know you've been at Garfield both 13 years now, and I remember that time we were all there and we were taking over Garfield because it was a charter school.",
+        "intro_words": "And then bond program action items 7.1, approval of measure T final projects list.",
         "status": "found"
       },
       {
         "item": 15,
-        "intro_words": "Great. So I know it's been a long day, but I just want to say, Lupus and Fanny, I know you've been at Garfield both 13 years now, and I remember that time we were all there and we were taking over Garfield because it was a charter school.",
+        "intro_words": "7.2. Approval of amendment number two to the Program Management Services Agreement with RGMK.",
         "status": "found"
       },
       {
         "item": 16,
-        "intro_words": "And so with that, thank you for everything. I really appreciate it.",
+        "intro_words": "Great. So I know it's been a long day, but I just want to say, Lupus and Fanny, I know you've been at Garfield both 13 years now, and I remember that time we were all there and we were taking over Garfield because it was a charter school.",
         "status": "found"
       },
       {
         "item": 17,
-        "intro_words": "And so with that, thank you for everything. I really appreciate it.",
+        "intro_words": "Okay, so item 8, school and community reports. 8.1. School plans for student achievement reports for Garfield Community School and Henry Ford. Go ahead, Liz.",
         "status": "found"
       }
     ]
@@ -119,12 +119,14 @@
         "timestampSeconds": 5
       },
       {
-        "timestamp": "00:00:05",
-        "timestampSeconds": 5
+        "timestamp": "00:02:48",
+        "timestampSeconds": 168,
+        "consent": true
       },
       {
-        "timestamp": "00:00:30",
-        "timestampSeconds": 30
+        "timestamp": "00:02:48",
+        "timestampSeconds": 168,
+        "consent": true
       },
       {
         "timestamp": "00:00:30",
@@ -135,28 +137,36 @@
         "timestampSeconds": 95
       },
       {
-        "timestamp": "00:01:35",
-        "timestampSeconds": 95
+        "timestamp": "00:02:48",
+        "timestampSeconds": 168,
+        "consent": true
       },
       {
         "timestamp": "00:02:23",
         "timestampSeconds": 143
       },
       {
-        "timestamp": "00:02:23",
-        "timestampSeconds": 143
+        "timestamp": "00:02:48",
+        "timestampSeconds": 168,
+        "consent": true
       },
       {
         "timestamp": "00:02:23",
         "timestampSeconds": 143
       },
       {
-        "timestamp": "00:02:23",
-        "timestampSeconds": 143
+        "timestamp": "00:02:48",
+        "timestampSeconds": 168,
+        "consent": true
       },
+      null,
       {
         "timestamp": "00:12:58",
         "timestampSeconds": 778
+      },
+      {
+        "timestamp": "00:15:58",
+        "timestampSeconds": 958
       },
       {
         "timestamp": "00:16:30",
@@ -170,21 +180,10 @@
         "timestamp": "01:28:10",
         "timestampSeconds": 5290
       },
-      {
-        "timestamp": "01:28:10",
-        "timestampSeconds": 5290
-      },
-      {
-        "timestamp": "01:27:55",
-        "timestampSeconds": 5275
-      },
-      {
-        "timestamp": "01:27:55",
-        "timestampSeconds": 5275
-      }
+      null
     ]
   },
-  "cachedAt": "2026-11-29T06:14:31.452Z",
+  "cachedAt": "2026-11-29T18:10:59.664Z",
   "inputTokens": 43596,
-  "outputTokens": 1034
+  "outputTokens": 1021
 }
