@@ -37,8 +37,8 @@
     "Adjournment (Action Required)"
   ],
   "llmResponse": {
-    "agenda_changes": "Item added after oral communication: Staff Recognition (moved after item 5). No items were pulled from the agenda.",
-    "consent_vote_words": "Okay, Cecilia was second. And a roll call vote, please. Trustee McBride. Aye. Trustee Marquez. Aye. Trustee Diaz Locum. Aye. Trustee McAvoy. Aye. Trustee Lawson. Aye.",
+    "agenda_changes": "Staff recognition was added after item 5 (Oral Communication). No items were pulled or reordered otherwise.",
+    "consent_vote_words": "And a roll call vote, please. Trustee McBride. Aye. Trustee Marquez. Aye. Trustee Diaz Locum. Aye. Trustee McAvoy. Aye. Trustee Lawson. Aye.",
     "items": [
       {
         "item": 1,
@@ -72,62 +72,62 @@
       },
       {
         "item": 7,
-        "intro_words": "not applicable - duplicate of item 6",
+        "intro_words": "not found in transcript",
         "status": "skipped"
       },
       {
         "item": 8,
-        "intro_words": "Do we have a motion to approve the agenda? So moved.",
+        "intro_words": "Do we have a motion to approve the agenda?",
         "status": "found"
       },
       {
         "item": 9,
-        "intro_words": "not applicable - duplicate of item 8",
+        "intro_words": "not found in transcript",
         "status": "skipped"
       },
       {
         "item": 10,
-        "intro_words": "not found in transcript - skipped to other items",
+        "intro_words": "not found in transcript",
         "status": "skipped"
       },
       {
         "item": 11,
-        "intro_words": "So we are on to item six, the bond program consent items to approve.",
-        "status": "consent_bundle"
+        "intro_words": "So we will move on to the staff recognition.",
+        "status": "found"
       },
       {
         "item": 12,
-        "intro_words": "not applicable - part of consent bundle",
-        "status": "consent_bundle"
+        "intro_words": "So we are on to item six, the bond program consent items to approve.",
+        "status": "found"
       },
       {
         "item": 13,
-        "intro_words": "not applicable - part of consent bundle",
+        "intro_words": "not found in transcript",
         "status": "consent_bundle"
       },
       {
         "item": 14,
-        "intro_words": "not applicable - part of consent bundle",
+        "intro_words": "not found in transcript",
         "status": "consent_bundle"
       },
       {
         "item": 15,
-        "intro_words": "not applicable - part of consent bundle",
+        "intro_words": "not found in transcript",
         "status": "consent_bundle"
       },
       {
         "item": 16,
-        "intro_words": "not applicable - part of consent bundle",
+        "intro_words": "not found in transcript",
         "status": "consent_bundle"
       },
       {
         "item": 17,
-        "intro_words": "not applicable - part of consent bundle",
+        "intro_words": "not found in transcript",
         "status": "consent_bundle"
       },
       {
         "item": 18,
-        "intro_words": "not applicable - part of consent bundle",
+        "intro_words": "not found in transcript",
         "status": "consent_bundle"
       },
       {
@@ -137,32 +137,32 @@
       },
       {
         "item": 20,
-        "intro_words": "Does anyone have any questions about the TAF construction agreement?",
-        "status": "found"
-      },
-      {
-        "item": 21,
-        "intro_words": "not found - no discussion items section marked",
+        "intro_words": "not found in transcript",
         "status": "skipped"
       },
       {
-        "item": 22,
-        "intro_words": "Okay, item 8.1, which I think is here for. So, John, did you want to go ahead and start?",
+        "item": 21,
+        "intro_words": "Okay, item 8.1, which I think is here for.",
         "status": "found"
       },
       {
+        "item": 22,
+        "intro_words": "not found in transcript",
+        "status": "skipped"
+      },
+      {
         "item": 23,
-        "intro_words": "not found - no consent items section in this meeting structure",
+        "intro_words": "not found in transcript",
         "status": "skipped"
       },
       {
         "item": 24,
-        "intro_words": "not found - no general action items section",
+        "intro_words": "not found in transcript",
         "status": "skipped"
       },
       {
         "item": 25,
-        "intro_words": "So this is a resolution that. I think Elisa brought it to my attention.",
+        "intro_words": "So we are on 11.1. Action item. This is the resolution of emergency relating to COVID 19.",
         "status": "found"
       },
       {
@@ -172,17 +172,17 @@
       },
       {
         "item": 27,
-        "intro_words": "not applicable - same as item 26",
+        "intro_words": "not found in transcript",
         "status": "skipped"
       },
       {
         "item": 28,
-        "intro_words": "not found - no specific information section",
+        "intro_words": "not found in transcript",
         "status": "skipped"
       },
       {
         "item": 29,
-        "intro_words": "not found - no specific correspondence section",
+        "intro_words": "not found in transcript",
         "status": "skipped"
       },
       {
@@ -197,12 +197,7 @@
       },
       {
         "item": 32,
-        "intro_words": "not applicable - same as item 31",
-        "status": "skipped"
-      },
-      {
-        "item": 33,
-        "intro_words": "Is there a motion to adjourn. In unison?",
+        "intro_words": "Is there a motion to adjourn.",
         "status": "found"
       }
     ]
@@ -227,14 +222,12 @@
       null,
       null,
       {
-        "timestamp": "00:04:18",
-        "timestampSeconds": 258,
-        "consent": true
+        "timestamp": "00:03:23",
+        "timestampSeconds": 203
       },
       {
-        "timestamp": "00:04:18",
-        "timestampSeconds": 258,
-        "consent": true
+        "timestamp": "00:05:13",
+        "timestampSeconds": 313
       },
       {
         "timestamp": "00:04:18",
@@ -270,10 +263,6 @@
         "timestamp": "00:05:53",
         "timestampSeconds": 353
       },
-      {
-        "timestamp": "00:06:22",
-        "timestampSeconds": 382
-      },
       null,
       {
         "timestamp": "00:08:30",
@@ -281,9 +270,10 @@
       },
       null,
       null,
+      null,
       {
-        "timestamp": "00:23:08",
-        "timestampSeconds": 1388
+        "timestamp": "01:47:14",
+        "timestampSeconds": 6434
       },
       {
         "timestamp": "01:48:57",
@@ -300,14 +290,14 @@
         "timestamp": "02:00:00",
         "timestampSeconds": 7200
       },
-      null,
       {
-        "timestamp": "02:04:16",
-        "timestampSeconds": 7456
-      }
+        "timestamp": "02:04:21",
+        "timestampSeconds": 7461
+      },
+      null
     ]
   },
-  "cachedAt": "2026-11-29T18:13:33.848Z",
+  "cachedAt": "2026-11-30T06:22:42.216Z",
   "inputTokens": 24593,
-  "outputTokens": 1500
+  "outputTokens": 1371
 }
