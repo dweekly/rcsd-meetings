@@ -18,37 +18,27 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Two changes announced during approval of agenda: (1) Item 10.1 pulled and not discussed this meeting, (2) Item 9.3 moved from consent to action for board discussion",
-    "consent_vote_words": "I'll make a motion to approve. I'll second. All those in favor? Aye.",
+    "agenda_changes": "Item 10.1 pulled (stated: 'we are going to pull that till we get the further information for everyone to have ahead of time'). Item 9.3 moved to action (stated: 'move 9.3 to action').",
+    "consent_vote_words": "I'll make a motion to approve. I'll second. All those in favor? Aye. Thank you.",
     "items": [
       {
         "item": 1,
-        "intro_words": "Call to Order",
-        "status": "not found in transcript"
+        "intro_words": "Call to Order (not explicitly marked in transcript)",
+        "status": "found"
       },
       {
         "item": 2,
-        "intro_words": "Trustee Weekley. Present. Trustee McAvoy. Present.",
+        "intro_words": "Roll Call. Trustee Weekley. Present. Trustee McAvoy. Present.",
         "status": "found"
       },
       {
         "item": 3,
-        "intro_words": "Welcome",
-        "status": "not found in transcript"
-      },
-      {
-        "item": 4,
-        "intro_words": "Thank you. Good evening, everyone. Welcome to another Redwood City School District",
+        "intro_words": "Welcome (not explicitly marked in transcript)",
         "status": "found"
       },
       {
         "item": 5,
-        "intro_words": "And with that, is there any changes to the agenda?",
-        "status": "found"
-      },
-      {
-        "item": 6,
-        "intro_words": "Yes, It is going to be 10.1. We are going to pull that",
+        "intro_words": "Are there any changes to the agenda? Yes, It is going to be 10.1.",
         "status": "found"
       },
       {
@@ -57,78 +47,48 @@
         "status": "found"
       },
       {
-        "item": 11.1,
-        "intro_words": "And with that, moving on to bond program consent Items, again with 9.3.",
+        "item": 9,
+        "intro_words": "And do we have any oral communication? No oral communication.",
         "status": "found"
       },
       {
-        "item": "11.2a",
-        "intro_words": "And with that, moving to 11.11.1 being Hoover and Henry Ford school presentations",
+        "item": 10,
+        "intro_words": "pulled",
+        "status": "pulled"
+      },
+      {
+        "item": 11,
+        "intro_words": "And item 11. School.",
         "status": "found"
       },
       {
-        "item": "11.2a-Hoover",
-        "intro_words": "Good. Good afternoon. Good evening, everyone. Trustee, please. Dr. Baker, cabinet.",
-        "status": "found"
-      },
-      {
-        "item": "11.2b-Henry Ford",
-        "intro_words": "Good evening. I'm Jennifer Knopf, the principal at Henry Ford.",
-        "status": "found"
-      },
-      {
-        "item": 12.1,
+        "item": 12,
         "intro_words": "So moving to item 12 for discussion. 12.1 being first reading",
         "status": "found"
       },
       {
-        "item": 12.2,
-        "intro_words": "And with that we could move on to 12.2. Again, First Reading",
-        "status": "found"
-      },
-      {
-        "item": 12.3,
-        "intro_words": "moving on to 12.3, which is BP and AR 6020 parent involvement.",
-        "status": "found"
-      },
-      {
-        "item": 12.4,
-        "intro_words": "And moving on to 12.4, first reading and discussion of BP",
-        "status": "found"
-      },
-      {
-        "item": 12.5,
-        "intro_words": "So with that 12.5 first reading of BP 6163.4 student use",
-        "status": "found"
-      },
-      {
-        "item": 12.6,
-        "intro_words": "Moving on to 12.6 first reading and discussion of board policy",
-        "status": "found"
-      },
-      {
         "item": 13,
-        "intro_words": "Okay, great. Thank you. Yeah. And so moving to item 13,",
+        "intro_words": "And moving on to item 13, consent items. If there are no questions,",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 14,
+        "intro_words": "And moving on to action items. 14.1 is adoption of resolution number five",
         "status": "found"
       },
       {
-        "item": 14.1,
-        "intro_words": "And moving on to action items. 14.1 is adoption of resolution",
+        "item": 16,
+        "intro_words": "so moving on to item 16.1, information on San Mateo county investment fund.",
         "status": "found"
       },
       {
-        "item": 14.2,
-        "intro_words": "Thank you. 14.2 Adoption of annual organizational meeting date",
-        "status": "found"
-      },
-      {
-        "item": 16.1,
-        "intro_words": "Okay, so moving on to item 16.1, information on San Mateo",
+        "item": 17,
+        "intro_words": "And moving on to corresponding correspondence. Yeah, I got a correspondence from.",
         "status": "found"
       },
       {
         "item": 18,
-        "intro_words": "Okay, so moving on to item 18. Other business possible other",
+        "intro_words": "Okay, so moving on to item 18. Other business possible other business suggested items",
         "status": "found"
       }
     ]
@@ -142,35 +102,42 @@
         "timestampSeconds": 7
       },
       null,
+      null,
       {
-        "timestamp": "00:00:07",
-        "timestampSeconds": 7
+        "timestamp": "01:10:10",
+        "timestampSeconds": 4210
       },
-      {
-        "timestamp": "00:01:09",
-        "timestampSeconds": 69
-      },
-      {
-        "timestamp": "01:10:00",
-        "timestampSeconds": 4200
-      },
+      null,
       {
         "timestamp": "01:10:41",
         "timestampSeconds": 4241
       },
       null,
-      null,
-      null,
-      null,
+      {
+        "timestamp": "01:11:15",
+        "timestampSeconds": 4275
+      },
       null,
       {
-        "timestamp": "03:03:30",
-        "timestampSeconds": 11010
+        "timestamp": "01:11:26",
+        "timestampSeconds": 4286
       },
-      null
+      {
+        "timestamp": "02:38:10",
+        "timestampSeconds": 9490
+      },
+      {
+        "timestamp": "03:03:12",
+        "timestampSeconds": 10992,
+        "consent": true
+      },
+      {
+        "timestamp": "03:03:07",
+        "timestampSeconds": 10987
+      }
     ]
   },
-  "cachedAt": "2026-12-01T18:14:30.636Z",
+  "cachedAt": "2026-12-02T06:18:02.397Z",
   "inputTokens": 37863,
-  "outputTokens": 1171
+  "outputTokens": 746
 }
