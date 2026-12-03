@@ -243,6 +243,9 @@ jobs:
           # wiped) for the consecutive-failure streak to mean anything;
           # asserted post-deploy by check-pipeline-health.mjs.
           if [ -e data/audio-health.json ]; then git add data/audio-health.json; fi
+          # Simbli block record must persist for its blockedSince clock to mean
+          # anything; asserted post-deploy by check-pipeline-health.mjs.
+          if [ -e data/simbli-health.json ]; then git add data/simbli-health.json; fi
           # ES translation outputs only exist after a full run; add them only if
           # present so quick runs (which skip translation) don't fail on a
           # pathspec that matches nothing.

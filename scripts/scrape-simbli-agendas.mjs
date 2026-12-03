@@ -32,11 +32,27 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { extractMemoLinks } from './lib/memo-links.mjs';
+import { SIMBLI_BLOCKED_EXIT, isIncapsulaBlock, nextSimbliHealth } from './lib/simbli-health.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 
 const SIMBLI_BASE = 'https://simbli.eboardsolutions.com';
+
+const SIMBLI_HEALTH_PATH = resolve(ROOT, 'data/simbli-health.json');
+
+/** Imperva served its block page instead of Simbli. See lib/simbli-health.mjs. */
+class SimbliBlocked extends Error {}
+
+/** Persist this run's discovery outcome; check-pipeline-health.mjs reads it. */
+function recordSimbliHealth(outcome, error = null) {
+  const prior = existsSync(SIMBLI_HEALTH_PATH)
+    ? JSON.parse(readFileSync(SIMBLI_HEALTH_PATH, 'utf-8'))
+    : null;
+  const next = nextSimbliHealth(prior, outcome, new Date().toISOString(), error);
+  writeFileSync(SIMBLI_HEALTH_PATH, JSON.stringify(next, null, 2) + '\n');
+}
+
 const SCHOOL_ID = '36030397';
 const LISTING_URL = `${SIMBLI_BASE}/SB_Meetings/SB_MeetingListing.aspx?S=${SCHOOL_ID}`;
 const MEMO_DIR = resolve(ROOT, 'data/board-memos');
@@ -185,9 +201,18 @@ async function discoverMeetingsWithRetry(browser) {
 async function discoverMeetings(page) {
   await page.goto(LISTING_URL, { waitUntil: 'domcontentloaded', timeout: NAV_TIMEOUT_MS });
   if (!(await waitForIncapsula(page))) {
-    throw new Error('Incapsula challenge did not clear on listing page');
+    throw new SimbliBlocked('Incapsula challenge did not clear on listing page');
   }
-  await page.waitForSelector('table tr a[onclick*="ViewMeeting"]', { timeout: 15000 });
+  try {
+    await page.waitForSelector('table tr a[onclick*="ViewMeeting"]', { timeout: 15000 });
+  } catch (err) {
+    // A listing that never renders because Imperva served its block page is a
+    // block, not a broken scraper; anything else stays a plain failure.
+    if (isIncapsulaBlock(await page.content())) {
+      throw new SimbliBlocked('Imperva Incapsula block page served instead of the meeting listing');
+    }
+    throw err;
+  }
   const rows = await page.evaluate(() => {
     const out = [];
     const trs = document.querySelectorAll('table tr');
@@ -481,6 +506,7 @@ async function main() {
     } else {
       console.log('Discovering meetings from Simbli listing...');
       const all = await discoverMeetingsWithRetry(browser);
+      recordSimbliHealth('ok');
       console.log(`Found ${all.length} meetings on Simbli listing.`);
       const known = loadKnownMids();
       // Simbli's listing extends back into 2020; we only track the
@@ -617,6 +643,12 @@ async function main() {
 }
 
 main().catch(e => {
+  if (e instanceof SimbliBlocked) {
+    recordSimbliHealth('blocked', e.message);
+    console.error(`\nBLOCKED: Simbli is behind bot protection (${e.message}). `
+      + `Nothing scraped; the pipeline continues with the agendas already on disk.`);
+    process.exit(SIMBLI_BLOCKED_EXIT);
+  }
   console.error('Fatal:', e);
   process.exit(1);
 });

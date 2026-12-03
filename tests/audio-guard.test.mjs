@@ -28,6 +28,8 @@ function makeRoot(scripts, dataFiles) {
   for (const s of scripts) copyFileSync(resolve(REPO, s), resolve(root, s));
   // Every script under test imports the shared retirement lookup.
   copyFileSync(resolve(REPO, 'scripts/lib/audio-retirement.mjs'), resolve(root, 'scripts/lib/audio-retirement.mjs'));
+  // The health guard also imports the Simbli block thresholds.
+  copyFileSync(resolve(REPO, 'scripts/lib/simbli-health.mjs'), resolve(root, 'scripts/lib/simbli-health.mjs'));
   for (const [name, value] of Object.entries(dataFiles)) {
     writeFileSync(resolve(root, 'data', name), `${JSON.stringify(value, null, 2)}\n`);
   }
