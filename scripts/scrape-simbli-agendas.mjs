@@ -44,8 +44,15 @@ const SIMBLI_HEALTH_PATH = resolve(ROOT, 'data/simbli-health.json');
 /** Imperva served its block page instead of Simbli. See lib/simbli-health.mjs. */
 class SimbliBlocked extends Error {}
 
+/**
+ * Only a full pipeline scrape records health. --json / --list-only are the
+ * watchdog's probes, run from a checkout that must stay clean so it can pull.
+ */
+const RECORDS_HEALTH = !process.argv.includes('--json') && !process.argv.includes('--list-only');
+
 /** Persist this run's discovery outcome; check-pipeline-health.mjs reads it. */
 function recordSimbliHealth(outcome, error = null) {
+  if (!RECORDS_HEALTH) return;
   const prior = existsSync(SIMBLI_HEALTH_PATH)
     ? JSON.parse(readFileSync(SIMBLI_HEALTH_PATH, 'utf-8'))
     : null;
@@ -150,8 +157,7 @@ async function newSimbliBrowser() {
 async function waitForIncapsula(page) {
   for (let attempt = 1; attempt <= INCAPSULA_MAX_TRIES; attempt++) {
     await delay(INCAPSULA_WAIT_MS);
-    const html = await page.content();
-    if (!html.includes('Request unsuccessful') && !html.includes('Incapsula incident')) return true;
+    if (!isIncapsulaBlock(await page.content())) return true;
   }
   return false;
 }

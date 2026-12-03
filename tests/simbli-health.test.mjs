@@ -6,12 +6,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync, mkdirSync, copyFileSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, copyFileSync, writeFileSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  isIncapsulaBlock, nextSimbliHealth, SIMBLI_BLOCKED_GRACE_DAYS, SIMBLI_BLOCKED_EXIT,
+  isIncapsulaBlock, nextSimbliHealth, mergeSimbliHealth, SIMBLI_BLOCKED_GRACE_DAYS, SIMBLI_BLOCKED_EXIT,
 } from '../scripts/lib/simbli-health.mjs';
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -41,6 +41,27 @@ test('the Imperva block page is recognised, and a real listing is not', () => {
   assert.equal(isIncapsulaBlock('<table><tr><td><a onclick="ViewMeeting(\'x\',\'77702\')">Regular</a></td></tr></table>'), false);
   assert.equal(isIncapsulaBlock(''), false);
   assert.equal(isIncapsulaBlock(undefined), false);
+});
+
+test('a real Simbli listing is not a block, even though it loads an Imperva script', () => {
+  // Captured from a successful listing load; it references /_Incapsula_Resource.
+  const listing = readFileSync(resolve(REPO, 'test-results/simbli-content.html'), 'utf-8');
+  assert.match(listing, /_Incapsula_Resource/);
+  assert.equal(isIncapsulaBlock(listing), false);
+  // ...and so a listing whose markup changed still reads as a scraper break.
+  assert.equal(isIncapsulaBlock(listing.replaceAll('ViewMeeting', 'OpenMeeting')), false);
+});
+
+test('overlapping runs merge: a recovery clears an upstream block, a block keeps upstream\'s start', () => {
+  const longBlock = { blockedSince: '2026-12-01T00:00:00Z', lastSuccessAt: '2026-11-30T00:00:00Z', lastCheckedAt: '2026-12-09T00:00:00Z', lastError: 'b' };
+  const recovered = { blockedSince: null, lastSuccessAt: '2026-12-09T01:00:00Z', lastCheckedAt: '2026-12-09T01:00:00Z', lastError: null };
+  assert.equal(mergeSimbliHealth(longBlock, recovered).blockedSince, null);
+  const staleBlock = { blockedSince: '2026-12-09T01:00:00Z', lastSuccessAt: null, lastCheckedAt: '2026-12-09T01:00:00Z', lastError: 'b' };
+  const m = mergeSimbliHealth(longBlock, staleBlock);
+  assert.deepEqual([m.blockedSince, m.lastSuccessAt], ['2026-12-01T00:00:00Z', '2026-11-30T00:00:00Z']);
+  // Upstream healthy, this run blocked: the block starts at this run.
+  const m2 = mergeSimbliHealth(recovered, staleBlock);
+  assert.equal(m2.blockedSince, '2026-12-09T01:00:00Z');
 });
 
 test('a block keeps the date it began; a successful read clears it', () => {

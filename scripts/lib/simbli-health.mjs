@@ -21,9 +21,24 @@ export const SIMBLI_BLOCKED_EXIT = 75;
  */
 export const SIMBLI_BLOCKED_GRACE_DAYS = 7;
 
-/** True when page HTML is Imperva's block/challenge page rather than Simbli. */
+/**
+ * True when page HTML is Imperva's block page rather than Simbli. Keyed on the
+ * incident message only: a normal Simbli page also loads a script from
+ * /_Incapsula_Resource, so that path alone proves nothing, and treating it as
+ * a block would turn a real scraper break into a week of green runs.
+ */
 export function isIncapsulaBlock(html) {
-  return /_Incapsula_Resource|Incapsula incident/i.test(html ?? '');
+  return /Incapsula incident ID/i.test(html ?? '');
+}
+
+/**
+ * Combine two records written by overlapping runs (a rebase conflict): apply
+ * this run's outcome on top of upstream's history, so a success clears the
+ * streak and a continued block keeps its real start date.
+ */
+export function mergeSimbliHealth(upstream, mine) {
+  const outcome = mine?.blockedSince ? 'blocked' : 'ok';
+  return nextSimbliHealth(upstream, outcome, mine.lastCheckedAt, mine.lastError);
 }
 
 /** The next health record after a run's discovery outcome ('ok' | 'blocked'). */
