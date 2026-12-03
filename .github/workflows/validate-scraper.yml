@@ -43,6 +43,7 @@ jobs:
           # a broken guard merges silently and is only noticed when the
           # scheduled pipeline stops catching things.
           npm run test:freshness
+          npm run test:simbli-health
           npm run validate:provenance -- --metadata-only
 
       - name: Verify Fail-Closed Multi-District Lab Build

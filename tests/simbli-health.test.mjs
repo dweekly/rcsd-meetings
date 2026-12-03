@@ -44,8 +44,8 @@ test('the Imperva block page is recognised, and a real listing is not', () => {
 });
 
 test('a real Simbli listing is not a block, even though it loads an Imperva script', () => {
-  // Captured from a successful listing load; it references /_Incapsula_Resource.
-  const listing = readFileSync(resolve(REPO, 'test-results/simbli-content.html'), 'utf-8');
+  // Trimmed from a successful listing load; it references /_Incapsula_Resource.
+  const listing = readFileSync(resolve(REPO, 'tests/fixtures/simbli-listing-ok.html'), 'utf-8');
   assert.match(listing, /_Incapsula_Resource/);
   assert.equal(isIncapsulaBlock(listing), false);
   // ...and so a listing whose markup changed still reads as a scraper break.
