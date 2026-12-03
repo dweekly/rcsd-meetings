@@ -21,8 +21,8 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Item 13.1 (Recognition of Classified Employees) moved from later in agenda to after oral communication (later clarified to before oral communication). Item 6.1 (Approval of Bond Program Consent Items) moved from consent to action due to public comments. Items 6.2 and 6.3 moved to action.",
-    "consent_vote_words": null,
+    "agenda_changes": "Item 13.1 (Recognition of Classified Employees) was moved from its original position to before Oral Communication. Item 6.1 (Approval of Bond Program Consent Items) was moved from Consent to Action due to public comments. Items 6.2 and 6.3 were moved to Action.",
+    "consent_vote_words": "All those in favor? Aye.",
     "items": [
       {
         "item": 1,
@@ -31,7 +31,7 @@
       },
       {
         "item": 2,
-        "intro_words": "Roll call, please. Evelyn. Trustee Weekley.",
+        "intro_words": "Roll call, please. Evelyn. Trustee Weekley. Present.",
         "status": "found"
       },
       {
@@ -46,82 +46,57 @@
       },
       {
         "item": 5,
-        "intro_words": "And are there any changes to the agenda? Yes, I was hoping.",
+        "intro_words": "And are there any changes to the agenda? Yes, I was hoping",
         "status": "found"
       },
       {
-        "item": 7,
-        "intro_words": "With that, if there's no other changes to the agenda, can I please get a motion to approve it?",
-        "status": "found"
-      },
-      {
-        "item": 13.1,
+        "item": 13,
         "intro_words": "Okay, so item 13.1 has been moved up to oral communication.",
         "status": "found"
       },
       {
-        "item": 8,
-        "intro_words": "Great. So I know it's been a long day, but I just want to say, Lupus and Fanny.",
+        "item": 6.2,
+        "intro_words": "Great with that then. Item 6.2, Approval of Measure T bond",
         "status": "found"
       },
       {
-        "item": "8.1",
+        "item": 6.3,
+        "intro_words": "6.3, approval of proposal for the furnishing and installation",
+        "status": "found"
+      },
+      {
+        "item": 7.1,
+        "intro_words": "And then bond program action items 7.1, approval of measure",
+        "status": "found"
+      },
+      {
+        "item": 7.2,
+        "intro_words": "7.2. Approval of amendment number two to the Program Management",
+        "status": "found"
+      },
+      {
+        "item": 8.1,
         "intro_words": "Okay, so item 8, school and community reports. 8.1.",
         "status": "found"
       },
       {
-        "item": "8.1_Henry_Ford",
-        "intro_words": "Good evening Superintendent, Dr. Baker, President Marquez, Vice President Lawson.",
-        "status": "found"
-      },
-      {
-        "item": "Mental_Health_Report",
-        "intro_words": "All right, so the first kind of set of data I'll share with you is we did a student counseling survey.",
+        "item": "Mental Health",
+        "intro_words": "All right, we have another one coming up. And she is ready.",
         "status": "found"
       },
       {
         "item": 9,
-        "intro_words": "All right. Thank you so much. And then I think we should vote because it's already past 10 o' clock just to extend the meeting so until 11 or.",
-        "status": "found"
-      },
-      {
-        "item": "9_Graduation_Assignments",
         "intro_words": "So moving along then, we're on to item nine, discussion items.",
         "status": "found"
       },
       {
-        "item": "11.1",
-        "intro_words": "And action. Item 11.1, approval of recruitment incentive stipend for hard to fill middle school.",
+        "item": 11.1,
+        "intro_words": "So we are midpoint in our hiring season and we still",
         "status": "found"
       },
       {
-        "item": "11.2",
-        "intro_words": "Next. Item 11.2, Adoption of Resolution 32 authorizing the establishment of a bank clearing account.",
-        "status": "found"
-      },
-      {
-        "item": "12_Superintendent_Reports",
-        "intro_words": "More super and superintendent reports. Wait, I'll go.",
-        "status": "found"
-      },
-      {
-        "item": "13_Information_Items",
-        "intro_words": "Okay, so information Items. We move 13.1.",
-        "status": "found"
-      },
-      {
-        "item": "14_Correspondence",
-        "intro_words": "Correspondence. Continue to get public records.",
-        "status": "found"
-      },
-      {
-        "item": "15_Other_Business",
-        "intro_words": "Any possible other business or suggested items.",
-        "status": "found"
-      },
-      {
-        "item": "16_Adjournment",
-        "intro_words": "so does somebody want to make a motion to adjourn them?",
+        "item": 11.2,
+        "intro_words": "Item 11.2, Adoption of Resolution 32 authorizing the establishment",
         "status": "found"
       }
     ]
@@ -150,17 +125,11 @@
         "timestampSeconds": 95
       },
       null,
+      null,
+      null,
       {
-        "timestamp": "00:02:23",
-        "timestampSeconds": 143
-      },
-      {
-        "timestamp": "01:28:30",
-        "timestampSeconds": 5310
-      },
-      {
-        "timestamp": "03:10:11",
-        "timestampSeconds": 11411
+        "timestamp": "03:10:21",
+        "timestampSeconds": 11421
       },
       null,
       null,
@@ -172,7 +141,7 @@
       null
     ]
   },
-  "cachedAt": "2026-12-03T06:19:18.398Z",
+  "cachedAt": "2026-12-03T18:14:12.124Z",
   "inputTokens": 43596,
-  "outputTokens": 1122
+  "outputTokens": 819
 }
