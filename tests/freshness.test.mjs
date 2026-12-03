@@ -22,6 +22,7 @@ import { fileURLToPath } from 'node:url';
 import { nameKey, sameName, displayName, decodeEntities } from '../scripts/lib/person-name.mjs';
 import { classifyAvailability, cyclesBehind, nextSchoolYear, datasetFor, hasDataRows } from '../scripts/lib/cde-datasets.mjs';
 import { evaluateSchedule, currentValues, todayInLA } from '../scripts/lib/refresh-schedule.mjs';
+import { isBotChallenge, blockedEntry, unverifiedState, BLOCKED_GRACE_DAYS } from '../scripts/lib/source-blocked.mjs';
 import { currentSchoolYear, loadYearScopedJson, cdeDatasetPath, SARC_YEAR, SPSA_YEAR, LCAP_YEAR, LCAP_PDF_URL, IREADY_YEAR, CDE_DATA_YEARS, priorSchoolYear } from '../scripts/lib/school-year.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -54,7 +55,7 @@ function runGuard({ freshness, schools, trustees, values = SATISFIED, today = SC
   writeFileSync(join(dir, 'data/trustees.json'), JSON.stringify(trustees, null, 2));
   writeFileSync(join(dir, 'schedule-values.json'), JSON.stringify(values));
   cpSync(GUARD, join(dir, 'scripts/check-freshness.mjs'));
-  for (const lib of ['person-name.mjs', 'cde-datasets.mjs', 'refresh-schedule.mjs']) {
+  for (const lib of ['person-name.mjs', 'cde-datasets.mjs', 'refresh-schedule.mjs', 'source-blocked.mjs']) {
     cpSync(resolve(ROOT, 'scripts/lib', lib), join(dir, 'scripts/lib', lib));
   }
   try {
@@ -146,6 +147,86 @@ test('fails when the probe could not read a source', () => {
   const r = runGuard({ freshness, schools: baseSchools, trustees: baseTrustees });
   assert.equal(r.code, 1);
   assert.match(r.stderr, /Source could not be probed.*taft/s);
+});
+
+test('a bot-protection challenge is advised, not failed, within the grace period', () => {
+  const since = new Date(Date.now() - 2 * 24 * 3600 * 1000).toISOString();
+  const freshness = baseFreshness({
+    lastRun: {
+      probedAt: NOW(), probed: 2, failed: 0, failures: [],
+      blocked: [{ id: 'principal:taft', source: 'https://taft.example.test/x', since, lastVerifiedAt: '2026-12-01T18:20:00Z' }],
+    },
+  });
+  const r = runGuard({ freshness, schools: baseSchools, trustees: baseTrustees });
+  assert.equal(r.code, 0, r.stderr);
+  assert.match(r.stdout, /principal:taft unverified .* last verified 2026-12-01/);
+});
+
+test('a bot-protection challenge fails the run once it outlasts the grace period', () => {
+  const since = new Date(Date.now() - (BLOCKED_GRACE_DAYS + 1) * 24 * 3600 * 1000).toISOString();
+  const freshness = baseFreshness({
+    lastRun: {
+      probedAt: NOW(), probed: 2, failed: 0, failures: [],
+      blocked: [{ id: 'principal:taft', source: 'https://taft.example.test/x', since, lastVerifiedAt: null }],
+    },
+  });
+  const r = runGuard({ freshness, schools: baseSchools, trustees: baseTrustees });
+  assert.equal(r.code, 1);
+  assert.match(r.stderr, /principal:taft unverified .*last verification date unknown.*Over the 14-day limit/s);
+});
+
+test('a blocked entry with an unparseable date fails rather than passing', () => {
+  const freshness = baseFreshness({
+    lastRun: { probedAt: NOW(), probed: 2, failed: 0, failures: [],
+      blocked: [{ id: 'principal:taft', source: 'x', since: 'garbage', lastVerifiedAt: null }] },
+  });
+  const r = runGuard({ freshness, schools: baseSchools, trustees: baseTrustees });
+  assert.equal(r.code, 1);
+});
+
+test('a failed read between two challenges does not restart the grace clock', () => {
+  const day = (n) => new Date(Date.UTC(2026, 11, 1 + n)).toISOString();
+  // Day 0 read fine; days 1-13 challenged; day 14 times out; day 15 challenged.
+  const read = { lastRun: { probedAt: day(0) }, observations: [{ id: 'principal:taft' }] };
+  const blocked1 = { lastRun: { probedAt: day(1),
+    blocked: [blockedEntry('principal:taft', 'u', read, day(1))],
+    unverified: { 'principal:taft': unverifiedState('principal:taft', read, day(1)) } }, observations: [] };
+  const timedOut = { lastRun: { probedAt: day(14), blocked: [],
+    unverified: { 'principal:taft': unverifiedState('principal:taft', blocked1, day(14)) } }, observations: [] };
+  const e = blockedEntry('principal:taft', 'u', timedOut, day(15));
+  assert.equal(e.since, day(1));
+  assert.equal(e.lastVerifiedAt, day(0));
+  // And the guard, given that day-15 entry with a real clock, fails it.
+  const since = new Date(Date.now() - 15 * 24 * 3600 * 1000).toISOString();
+  const r = runGuard({
+    freshness: baseFreshness({ lastRun: { probedAt: NOW(), probed: 2, failed: 0, failures: [],
+      blocked: [{ ...e, since }] } }),
+    schools: baseSchools, trustees: baseTrustees,
+  });
+  assert.equal(r.code, 1);
+});
+
+test('only a Cloudflare challenge counts as blocked; a plain 403 or 404 is a failure', () => {
+  assert.equal(isBotChallenge(403, { 'cf-mitigated': 'challenge' }), true);
+  assert.equal(isBotChallenge(403, new Headers({ 'cf-mitigated': 'challenge' })), true);
+  assert.equal(isBotChallenge(403, {}), false);
+  assert.equal(isBotChallenge(404, { 'cf-mitigated': 'challenge' }), false);
+  assert.equal(isBotChallenge(200, {}), false);
+});
+
+test('a block keeps the date it began and the last good read across runs', () => {
+  const t0 = '2026-12-02T06:24:00Z', t1 = '2026-12-02T18:12:00Z', t2 = '2026-12-03T06:27:00Z';
+  // Run 0 read Taft fine; run 1 is blocked.
+  const run0 = { lastRun: { probedAt: t0, blocked: [] }, observations: [{ id: 'principal:taft' }] };
+  const e1 = blockedEntry('principal:taft', 'u', run0, t1);
+  assert.deepEqual([e1.since, e1.lastVerifiedAt], [t1, t0]);
+  // Run 2 is still blocked: both dates carry forward unchanged.
+  const run1 = { lastRun: { probedAt: t1, blocked: [e1] }, observations: [] };
+  const e2 = blockedEntry('principal:taft', 'u', run1, t2);
+  assert.deepEqual([e2.since, e2.lastVerifiedAt], [t1, t0]);
+  // No history at all: blocked from now, last read unknown.
+  const e3 = blockedEntry('principal:taft', 'u', {}, t2);
+  assert.deepEqual([e3.since, e3.lastVerifiedAt], [t2, null]);
 });
 
 test('fails when observations have gone stale, i.e. the probe stopped running', () => {

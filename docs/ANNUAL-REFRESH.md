@@ -50,6 +50,17 @@ longer matches, exits non-zero and names the URL. An earlier draft of the superi
 probe scanned flattened page text and confidently returned "Trustees Meeting Calendar" out
 of the nav; extraction is structural now, and absence of the structure is loud.
 
+**A bot-protection challenge is "blocked", not failed, for 14 days.** Since 2026-12-02 the
+district's Cloudflare answers the probe with a challenge (`403`, `cf-mitigated: challenge`)
+on some or all of the pages above. That neither confirms nor contradicts anything, and
+getting past it would mean evading the district's bot protection, which we do not do. The
+probe records each such source in `lastRun.blocked` with the date the block began and the
+last successful read; the guard prints it as an "unverified" advisory and fails the run once
+a source has been blocked longer than `BLOCKED_GRACE_DAYS` (`scripts/lib/source-blocked.mjs`).
+The real fix is a Cloudflare skip rule for the probe's user-agent
+(`rcsd.info freshness probe`) or the runner's IP; until then, verify a blocked page by hand
+in a normal browser.
+
 ## Do not commit a locally-rebuilt `docs/`
 
 `artifacts/` is gitignored. Several builders read it and **degrade silently** when it is
