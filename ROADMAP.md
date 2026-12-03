@@ -86,6 +86,10 @@ in commit messages, `CHANGELOG.md`, and the project blog.
 
 Found while building the freshness guard (2026-08-19). See `docs/ANNUAL-REFRESH.md`.
 
+- [ ] **Get the freshness probe past the district's Cloudflare legitimately.** Since
+  2026-12-02 every rcsdk8.net leadership page can answer the probe with a bot challenge; the
+  guard tolerates that for 14 days (`lastRun.blocked`), after which runs go red. Ask the
+  district's site admin for a skip rule for the probe's user-agent or the runner's IP.
 - [ ] **`npm test` rewrites tracked files under `docs/`.** `test:discovery` regenerates
   `docs/catalog*`, `docs/.well-known/api-catalog` and `docs/agents/data-schema.md`, so a
   test run leaves a dirty tree, and a careless `git checkout -- docs/` to clean it also

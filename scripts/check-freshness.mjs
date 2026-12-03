@@ -32,6 +32,7 @@ import { fileURLToPath } from 'url';
 import { sameName, nameKey } from './lib/person-name.mjs';
 import { cyclesBehind } from './lib/cde-datasets.mjs';
 import { currentValues, evaluateSchedule, todayInLA } from './lib/refresh-schedule.mjs';
+import { BLOCKED_GRACE_DAYS } from './lib/source-blocked.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FRESHNESS_PATH = resolve(ROOT, 'data/freshness.json');
@@ -94,6 +95,21 @@ if (!hasRecord) {
 }
 for (const failure of lastRun.failures ?? []) {
   problems.push(`Source could not be probed: ${failure}`);
+}
+// A bot-protection challenge is not a broken probe, but it is not a check
+// either: the fact goes unverified. Say so every run, and fail once it has
+// lasted long enough that the gap needs fixing (allowlisting the probe), not
+// tolerating.
+for (const b of lastRun.blocked ?? []) {
+  const days = (Date.now() - Date.parse(b.since)) / MS_PER_DAY;
+  const verified = b.lastVerifiedAt ? `last verified ${b.lastVerifiedAt.slice(0, 10)}` : 'never verified';
+  const line = `${b.id} unverified — ${b.source} has served a bot-protection challenge since `
+    + `${b.since.slice(0, 10)} (${days.toFixed(1)} days; ${verified}).`;
+  if (Number.isNaN(days) || days > BLOCKED_GRACE_DAYS) {
+    problems.push(`${line} Over the ${BLOCKED_GRACE_DAYS}-day limit: get the probe allowlisted, or verify by hand.`);
+  } else {
+    advisories.push(line);
+  }
 }
 if (hasRecord && observations.length === 0) {
   problems.push('data/freshness.json contains no observations — nothing was checked.');
