@@ -243,6 +243,9 @@ jobs:
           # wiped) for the consecutive-failure streak to mean anything;
           # asserted post-deploy by check-pipeline-health.mjs.
           if [ -e data/audio-health.json ]; then git add data/audio-health.json; fi
+          # Simbli block record must persist for its blockedSince clock to mean
+          # anything; asserted post-deploy by check-pipeline-health.mjs.
+          if [ -e data/simbli-health.json ]; then git add data/simbli-health.json; fi
           # ES translation outputs only exist after a full run; add them only if
           # present so quick runs (which skip translation) don't fail on a
           # pathspec that matches nothing.
@@ -264,7 +267,8 @@ jobs:
             # When the run ahead of this one touched the same files (two runs
             # overlapped), the rebase stops on a conflict. data/freshness.json is a
             # snapshot that every probe recomputes in full, so this run's (newer)
-            # copy wins. Every other file here is an incremental cache, where
+            # copy wins. data/simbli-health.json is a streak, so the two copies are
+            # merged. Every other file here is an incremental cache, where
             # upstream may hold entries this run never saw, so upstream's copy wins
             # and this run's change to that file is redone on the next run.
             # In a rebase, --theirs is the commit being replayed (this run's) and
@@ -276,6 +280,13 @@ jobs:
                 for f in $conflicted; do
                   if [ "$f" = data/freshness.json ]; then
                     git checkout --theirs -- "$f" || { git rebase --abort; return 1; }
+                  elif [ "$f" = data/simbli-health.json ]; then
+                    # Neither copy alone is right: apply this run's outcome (:3)
+                    # on top of upstream's streak (:2). See mergeSimbliHealth.
+                    git show ":2:$f" > /tmp/simbli-upstream.json \
+                      && git show ":3:$f" > /tmp/simbli-mine.json \
+                      && node scripts/merge-simbli-health.mjs /tmp/simbli-upstream.json /tmp/simbli-mine.json > "$f" \
+                      || { git rebase --abort; return 1; }
                   else
                     echo "Overlapping run also changed $f; keeping upstream's copy (this run's change is redone next run)."
                     git checkout --ours -- "$f" || { git rebase --abort; return 1; }

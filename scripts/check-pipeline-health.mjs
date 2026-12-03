@@ -17,6 +17,10 @@
  * failure, returns 0, and a posted board meeting silently never gets a
  * transcript — the site keeps deploying, so nothing else notices.
  *
+ * Reads data/simbli-health.json, written by scrape-simbli-agendas.mjs, and
+ * exits non-zero once Simbli has served a bot-protection block for longer
+ * than SIMBLI_BLOCKED_GRACE_DAYS (lib/simbli-health.mjs); before that it warns.
+ *
  * A red scheduled run triggers GitHub's workflow-failure notification, which
  * is the alert channel. The condition re-fails on every run (including
  * --quick runs, which don't rewrite the file) until a healthy full run
@@ -29,10 +33,12 @@ import { readFileSync, existsSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { loadRetiredVideos } from './lib/audio-retirement.mjs';
+import { SIMBLI_BLOCKED_GRACE_DAYS } from './lib/simbli-health.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const HEALTH_PATH = resolve(ROOT, 'data/translation-health.json');
 const AUDIO_HEALTH_PATH = resolve(ROOT, 'data/audio-health.json');
+const SIMBLI_HEALTH_PATH = resolve(ROOT, 'data/simbli-health.json');
 const TRANSCRIPTS_DIR = resolve(ROOT, 'artifacts/transcripts-aai');
 
 const problems = [];
@@ -83,6 +89,27 @@ if (existsSync(AUDIO_HEALTH_PATH)) {
   }
 } else {
   console.log('No audio health record in this workspace — audio guard not evaluated.');
+}
+
+// Simbli blocked by bot protection. The pipeline carries on without new
+// agendas (run-pipeline.mjs), so say so on every run, and fail once it has
+// lasted long enough that a board meeting may go unpublished.
+if (existsSync(SIMBLI_HEALTH_PATH)) {
+  const simbli = JSON.parse(readFileSync(SIMBLI_HEALTH_PATH, 'utf-8'));
+  if (simbli.blockedSince) {
+    const days = (Date.now() - Date.parse(simbli.blockedSince)) / 86_400_000;
+    const last = simbli.lastSuccessAt ? `last read ${simbli.lastSuccessAt.slice(0, 10)}` : 'last successful read unknown';
+    const line = `Simbli blocked by bot protection since ${simbli.blockedSince.slice(0, 10)} `
+      + `(${Number.isNaN(days) ? '?' : days.toFixed(1)} days; ${last}): no new agendas or packets are being ingested. `
+      + `Last error: ${simbli.lastError}.`;
+    if (Number.isNaN(days) || days > SIMBLI_BLOCKED_GRACE_DAYS) {
+      problems.push(`${line} Over the ${SIMBLI_BLOCKED_GRACE_DAYS}-day limit: get the runner allowlisted (district / eBoard Solutions) or ingest agendas by hand.`);
+    } else {
+      console.warn(`WARNING (not build-failing yet): ${line}`);
+    }
+  }
+} else {
+  console.log('No Simbli health record in this workspace — Simbli block guard not evaluated.');
 }
 
 if (problems.length > 0) {

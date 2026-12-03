@@ -11,6 +11,7 @@
 import { execFileSync } from 'child_process';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { SIMBLI_BLOCKED_EXIT } from './lib/simbli-health.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -26,13 +27,20 @@ const deploy = process.argv.includes('--deploy');
 // refresh caps be the cost/runtime guardrail on scheduled runs.
 const STEP_TIMEOUT_MS = 6 * 60 * 60_000;
 
-function run(label, script, { nonFatal = false, args = [] } = {}) {
+function run(label, script, { nonFatal = false, blockedOk = false, args = [] } = {}) {
   console.log(`\n${'='.repeat(60)}`);
   console.log(`  ${label}`);
   console.log('='.repeat(60));
   try {
     execFileSync('node', [resolve(ROOT, 'scripts', script), ...args], { cwd: ROOT, stdio: 'inherit', timeout: STEP_TIMEOUT_MS });
+    return 'ok';
   } catch (err) {
+    // A source behind bot protection: the step recorded the block itself
+    // (see lib/simbli-health.mjs) and the health guard escalates it later.
+    if (blockedOk && err.status === SIMBLI_BLOCKED_EXIT) {
+      console.error(`\n  BLOCKED: ${label} — source is behind bot protection; continuing with data on disk.\n`);
+      return 'blocked';
+    }
     console.error(`\n  FAILED: ${label} (${script})`);
     console.error(`  ${err.message}\n`);
     // Some steps are best-effort enrichment (e.g. ES translation of agenda
@@ -40,7 +48,7 @@ function run(label, script, { nonFatal = false, args = [] } = {}) {
     // Their output is cached, so the next run resumes where this one stopped.
     if (nonFatal) {
       console.error(`  (non-fatal — continuing; cached output lets the next run resume.)\n`);
-      return;
+      return 'failed';
     }
     process.exit(1);
   }
@@ -51,12 +59,20 @@ console.log(`Mode: ${quick ? 'QUICK (skip transcription/translation)' : 'FULL'}\
 
 // Phase 0: Pull any newly-posted Simbli agendas (items + attachments) before
 // the build reads them. Idempotent — only fetches MIDs without a memo file.
-run('0. Scrape new Simbli agendas', 'scrape-simbli-agendas.mjs');
+// A Simbli bot-protection block is not fatal: the site still builds and deploys
+// from the agendas already on disk, and check-pipeline-health.mjs fails the run
+// once the block outlasts SIMBLI_BLOCKED_GRACE_DAYS.
+const simbli = run('0. Scrape new Simbli agendas', 'scrape-simbli-agendas.mjs', { blockedOk: true });
 run('0a. Scrape new YouTube videos', 'scrape-youtube-index.mjs');
 // Download packet PDFs for any attachment that has a Simbli AID but no filename
 // yet (idempotent — committed filenames are skipped). Without this, a newly
 // discovered meeting ships with board-packets/{date}/undefined dead links.
-run('0b. Download board packets', 'download-board-packets.mjs');
+// Packets come from Simbli too, so a blocked Simbli skips this step.
+if (simbli === 'blocked') {
+  console.log('\n  SKIPPED: 0b. Download board packets — Simbli is blocked this run.');
+} else {
+  run('0b. Download board packets', 'download-board-packets.mjs');
+}
 
 // Phase 1: Data assembly
 run('1. Build meetings data', 'build-meetings.mjs');
