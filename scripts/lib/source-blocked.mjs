@@ -28,22 +28,28 @@ export function isBotChallenge(status, headers) {
 }
 
 /**
- * Build this run's lastRun.blocked entry for one source, carrying forward when
- * the block began and when the source was last read successfully.
+ * When did this source stop being verified, and when was it last read? Carried
+ * in lastRun.unverified for every source that was blocked OR failed, and
+ * cleared only by a successful read. Tracking failures too matters: a timeout
+ * between two challenges must not restart the grace clock, or a source could
+ * stay unchecked forever while the guard stays green.
  *
  * @param {string} id       observation id, e.g. "principal:kennedy"
- * @param {string} source   URL that served the challenge
  * @param {object} prior    the previous data/freshness.json (may be {})
  * @param {string} probedAt this run's ISO timestamp
+ * @returns {{since: string, lastVerifiedAt: string|null}} null = date unknown
  */
-export function blockedEntry(id, source, prior, probedAt) {
-  const before = (prior.lastRun?.blocked ?? []).find(b => b.id === id);
-  const hadObservation = (prior.observations ?? []).some(o => o.id === id);
+export function unverifiedState(id, prior, probedAt) {
+  const carried = prior.lastRun?.unverified?.[id]
+    ?? (prior.lastRun?.blocked ?? []).find(b => b.id === id);
+  const readLastRun = (prior.observations ?? []).some(o => o.id === id);
   return {
-    id,
-    source,
-    since: before?.since ?? probedAt,
-    // Null means no record of it ever having been read.
-    lastVerifiedAt: hadObservation ? (prior.lastRun?.probedAt ?? null) : (before?.lastVerifiedAt ?? null),
+    since: readLastRun ? probedAt : (carried?.since ?? probedAt),
+    lastVerifiedAt: readLastRun ? (prior.lastRun?.probedAt ?? null) : (carried?.lastVerifiedAt ?? null),
   };
+}
+
+/** This run's lastRun.blocked entry for one source. */
+export function blockedEntry(id, source, prior, probedAt) {
+  return { id, source, ...unverifiedState(id, prior, probedAt) };
 }

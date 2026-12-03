@@ -102,7 +102,7 @@ for (const failure of lastRun.failures ?? []) {
 // tolerating.
 for (const b of lastRun.blocked ?? []) {
   const days = (Date.now() - Date.parse(b.since)) / MS_PER_DAY;
-  const verified = b.lastVerifiedAt ? `last verified ${b.lastVerifiedAt.slice(0, 10)}` : 'never verified';
+  const verified = b.lastVerifiedAt ? `last verified ${b.lastVerifiedAt.slice(0, 10)}` : 'last verification date unknown';
   const line = `${b.id} unverified — ${b.source} has served a bot-protection challenge since `
     + `${b.since.slice(0, 10)} (${days.toFixed(1)} days; ${verified}).`;
   if (Number.isNaN(days) || days > BLOCKED_GRACE_DAYS) {

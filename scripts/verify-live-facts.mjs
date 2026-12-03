@@ -44,7 +44,7 @@ import { fileURLToPath } from 'url';
 import { decodeEntities, displayName } from './lib/person-name.mjs';
 import { CDE_DATA_YEARS } from './lib/school-year.mjs';
 import { datasetFor, nextSchoolYear, CDE_DATASET_NAMES, classifyAvailability } from './lib/cde-datasets.mjs';
-import { isBotChallenge, blockedEntry } from './lib/source-blocked.mjs';
+import { isBotChallenge, blockedEntry, unverifiedState } from './lib/source-blocked.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const SCHOOLS_PATH = resolve(ROOT, 'data/schools.json');
@@ -150,6 +150,8 @@ function pickSuperintendent(people) {
 const observations = [];
 const failures = [];
 const blocked = [];
+/** id → {since, lastVerifiedAt} for every source not read this run. */
+const unverified = {};
 
 const prior = existsSync(FRESHNESS_PATH)
   ? JSON.parse(readFileSync(FRESHNESS_PATH, 'utf-8'))
@@ -158,6 +160,7 @@ const probedAt = new Date().toISOString();
 
 /** Record a probe error: a challenge is BLOCKED, anything else is a FAILURE. */
 function recordProbeError(id, url, label, err) {
+  unverified[id] = unverifiedState(id, prior, probedAt);
   if (err instanceof SourceBlocked) {
     blocked.push(blockedEntry(id, url, prior, probedAt));
     console.error(`  ${label.padEnd(16)} BLOCKED: ${err.message}`);
@@ -354,6 +357,10 @@ const record = {
     // Sources that answered with a bot-protection challenge: neither checked
     // nor failed. check-freshness.mjs advises until BLOCKED_GRACE_DAYS, then fails.
     blocked,
+    // Every source not read this run (blocked or failed), with when it stopped
+    // being verified. Carried across runs so a failure between two challenges
+    // does not restart the blocked grace clock; cleared by a successful read.
+    unverified,
   },
   observations,
 };
