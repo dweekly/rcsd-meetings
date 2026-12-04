@@ -17,7 +17,7 @@
     "Adjournment"
   ],
   "llmResponse": {
-    "agenda_changes": "Items 10.3, 10.4, 10.5, 10.6, and 10.7 were moved to consent. Items 10.5, 10.6, and 10.7 (the three measure U's) and items 10.3 and 10.4 were consolidated into a consent bundle.",
+    "agenda_changes": "Items 10.3, 10.4, 10.5, 10.6, and 10.7 moved to consent. Items 10.5, 10.6, 10.7 are the three measure U's moved to consent per motion. Items 10.3 and 10.4 also moved to consent.",
     "consent_vote_words": "Moving right along to the bond program consent items. Recommendation regarding approval of bundle program consent items.",
     "items": [
       {
@@ -27,12 +27,22 @@
       },
       {
         "item": 2,
-        "intro_words": "Roll call, please. Trustee McAvoy.",
+        "intro_words": "Roll call, please. Trustee McAvoy. Present. Trustee Wells.",
+        "status": "found"
+      },
+      {
+        "item": 3,
+        "intro_words": "Welcome, everybody. It's great to see you in person, although we're six feet apart,",
         "status": "found"
       },
       {
         "item": 5,
         "intro_words": "Are there any changes to the agenda this evening? I'd propose that we move the three measure U's.",
+        "status": "found"
+      },
+      {
+        "item": 7,
+        "intro_words": "All those in favor? Aye. Ali, do we have any oral communication this Evening?",
         "status": "found"
       },
       {
@@ -52,67 +62,7 @@
       },
       {
         "item": 13,
-        "intro_words": "On to eight discussion items. The first one is 8.1. COVID 19. Update for January 2022.",
-        "status": "found"
-      },
-      {
-        "item": 14,
-        "intro_words": "8.2 First Reading and Discussion of Board Policy 1240 Volunteer Assistance.",
-        "status": "found"
-      },
-      {
-        "item": 15,
-        "intro_words": "Moving on to 8.3. First reading and discussion of board policy 3555. Nutrition program compliance and Accountability.",
-        "status": "found"
-      },
-      {
-        "item": 16,
-        "intro_words": "8.4. First reading and discussion of board policy 0460 local control and accountability Plan.",
-        "status": "found"
-      },
-      {
-        "item": 17,
-        "intro_words": "Along to 8.5. First reading and discussion of board policy 5141.31.",
-        "status": "found"
-      },
-      {
-        "item": 18,
-        "intro_words": "Can I have a motion to move the consent items, which include action items 10.3, 10.4, 5, 6, and 7?",
-        "status": "consent_bundle"
-      },
-      {
-        "item": 19,
-        "intro_words": "Now on to 10.1 recommendation regarding revisiting the school board's March 11, 2020 vote on interdistrict transfers.",
-        "status": "found"
-      },
-      {
-        "item": 20,
-        "intro_words": "Moving on to 10.2. Recommendation. Adoption of Resolution 22, authorizing electronic meeting of the board of trustees during state of emergency pursuant to government code section 54 95.3E.",
-        "status": "found"
-      },
-      {
-        "item": 21,
-        "intro_words": "12.1. The quarterly Williams Report. Do we have any questions or comments on that?",
-        "status": "found"
-      },
-      {
-        "item": 22,
-        "intro_words": "Correspondence. We did have a email from a parent about North Star and schools of choice.",
-        "status": "found"
-      },
-      {
-        "item": 23,
-        "intro_words": "14.1 possible other business suggested items for future agendas. None.",
-        "status": "found"
-      },
-      {
-        "item": 24,
-        "intro_words": "15.1. Changes to the board agenda schedule. None this evening.",
-        "status": "found"
-      },
-      {
-        "item": 25,
-        "intro_words": "Can we have a motion to adjourn? So moved.",
+        "intro_words": "Okay, on to eight discussion items. The first one is 8.1. COVID 19. Update for January 2022.",
         "status": "found"
       }
     ]
@@ -128,14 +78,20 @@
         "timestamp": "00:00:16",
         "timestampSeconds": 16
       },
-      null,
+      {
+        "timestamp": "00:00:46",
+        "timestampSeconds": 46
+      },
       null,
       {
         "timestamp": "00:00:46",
         "timestampSeconds": 46
       },
       null,
-      null,
+      {
+        "timestamp": "00:01:48",
+        "timestampSeconds": 108
+      },
       null,
       {
         "timestamp": "00:01:42",
@@ -152,12 +108,12 @@
         "timestampSeconds": 165
       },
       {
-        "timestamp": "00:04:36",
-        "timestampSeconds": 276
+        "timestamp": "00:04:15",
+        "timestampSeconds": 255
       }
     ]
   },
-  "cachedAt": "2026-12-04T06:15:45.614Z",
+  "cachedAt": "2026-12-04T18:12:34.396Z",
   "inputTokens": 18781,
-  "outputTokens": 1149
+  "outputTokens": 616
 }
