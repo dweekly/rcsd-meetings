@@ -37,32 +37,32 @@
     "Adjournment (Action Required)"
   ],
   "llmResponse": {
-    "agenda_changes": "Item 'Staff Recognition' was added after item 5 (Oral Communication). No items were pulled or reordered from the posted agenda beyond this addition.",
+    "agenda_changes": "Staff recognition item added after oral communication (item 5). Item pulled from consent agenda per Brown Act announcement.",
     "consent_vote_words": "Okay, Cecilia was second. And a roll call vote, please.",
     "items": [
       {
         "item": 1,
-        "intro_words": "not found in transcript",
-        "status": "not found"
+        "intro_words": "Call to Order",
+        "status": "not_found_in_transcript"
       },
       {
         "item": 2,
-        "intro_words": "not found in transcript",
-        "status": "not found"
-      },
-      {
-        "item": 3,
-        "intro_words": "not found in transcript",
-        "status": "not found"
-      },
-      {
-        "item": 4,
-        "intro_words": "Welcome, everybody. It's good to see some familiar faces again.",
+        "intro_words": "Roll Call",
         "status": "found"
       },
       {
+        "item": 3,
+        "intro_words": "Welcome",
+        "status": "found"
+      },
+      {
+        "item": 4,
+        "intro_words": "Welcome by the School Board President",
+        "status": "not_found_verbatim"
+      },
+      {
         "item": 5,
-        "intro_words": "My name is Jude. I am in the second grade at Henry Ford School.",
+        "intro_words": "Pledge of Allegiance",
         "status": "found"
       },
       {
@@ -71,38 +71,138 @@
         "status": "found"
       },
       {
-        "item": "Staff Recognition (added)",
-        "intro_words": "So we are on to item six, the bond program consent items to approve.",
+        "item": 7,
+        "intro_words": "Changes to the Agenda",
+        "status": "not_found_verbatim"
+      },
+      {
+        "item": 8,
+        "intro_words": "Do we have a motion to approve the agenda?",
+        "status": "found"
+      },
+      {
+        "item": 9,
+        "intro_words": "Approval of Agenda",
+        "status": "not_found_verbatim"
+      },
+      {
+        "item": 10,
+        "intro_words": "so we will move on to the staff recognition",
         "status": "found"
       },
       {
         "item": 11,
-        "intro_words": "So we are on to item six, the bond program consent items to approve.",
+        "intro_words": "So we are on to item six, the bond program consent items",
+        "status": "found"
+      },
+      {
+        "item": 12,
+        "intro_words": "bond program consent items",
         "status": "consent_bundle"
       },
       {
-        "item": 20,
-        "intro_words": "All right, moving on to 7.1, which is a bond action item.",
+        "item": 13,
+        "intro_words": "bond program consent items",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 14,
+        "intro_words": "bond program consent items",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 15,
+        "intro_words": "bond program consent items",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 16,
+        "intro_words": "bond program consent items",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 17,
+        "intro_words": "bond program consent items",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 18,
+        "intro_words": "bond program consent items",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 19,
+        "intro_words": "moving on to 7.1, which is a bond action item",
         "status": "found"
+      },
+      {
+        "item": 20,
+        "intro_words": "Does anyone have any questions about the TAF construction agreement?",
+        "status": "found"
+      },
+      {
+        "item": 21,
+        "intro_words": "Discussion Items",
+        "status": "not_found_verbatim"
       },
       {
         "item": 22,
-        "intro_words": "So, John, did you want to go ahead and start?",
+        "intro_words": "okay, item 8.1, which I think is here for",
         "status": "found"
       },
       {
+        "item": 23,
+        "intro_words": "Consent Items (Action Required)",
+        "status": "not_found_verbatim"
+      },
+      {
+        "item": 24,
+        "intro_words": "Action Items (Action Required)",
+        "status": "not_found_verbatim"
+      },
+      {
         "item": 25,
-        "intro_words": "This is a resolution that. I think Elisa brought it to my attention.",
+        "intro_words": "moving on to item 10.1. Action item. This is the resolution",
         "status": "found"
       },
       {
         "item": 26,
-        "intro_words": "We are on 11.1. Report from board members and superintendent.",
+        "intro_words": "We are on 11.1. Report from board members and superintendent",
+        "status": "found"
+      },
+      {
+        "item": 27,
+        "intro_words": "Report from board members and superintendent",
+        "status": "found"
+      },
+      {
+        "item": 28,
+        "intro_words": "Information",
+        "status": "not_found_verbatim"
+      },
+      {
+        "item": 29,
+        "intro_words": "We have no information items, correspondence to share",
+        "status": "found"
+      },
+      {
+        "item": 30,
+        "intro_words": "Other business suggested items for future agenda",
+        "status": "found"
+      },
+      {
+        "item": 31,
+        "intro_words": "Board Agenda Calendar",
+        "status": "not_found_verbatim"
+      },
+      {
+        "item": 32,
+        "intro_words": "changes to the agenda, the board agenda, schedule",
         "status": "found"
       },
       {
         "item": 33,
-        "intro_words": "Is there a motion to adjourn. In unison?",
+        "intro_words": "Is there a motion to adjourn",
         "status": "found"
       }
     ]
@@ -110,41 +210,80 @@
   "result": {
     "videoId": "0cWwZ9lGR0U",
     "items": [
-      null,
-      null,
-      null,
       {
-        "timestamp": "00:00:00",
-        "timestampSeconds": 0
+        "timestamp": "00:00:27",
+        "timestampSeconds": 27
       },
+      null,
+      null,
+      null,
       {
-        "timestamp": "00:03:01",
-        "timestampSeconds": 181
+        "timestamp": "00:02:06",
+        "timestampSeconds": 126
       },
       {
         "timestamp": "00:03:28",
         "timestampSeconds": 208
       },
+      {
+        "timestamp": "00:01:30",
+        "timestampSeconds": 90
+      },
+      {
+        "timestamp": "00:03:46",
+        "timestampSeconds": 226
+      },
       null,
-      null,
-      null,
-      null,
+      {
+        "timestamp": "00:03:23",
+        "timestampSeconds": 203
+      },
+      {
+        "timestamp": "00:05:13",
+        "timestampSeconds": 313
+      },
       {
         "timestamp": "00:04:18",
         "timestampSeconds": 258,
         "consent": true
       },
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
       {
-        "timestamp": "00:05:53",
-        "timestampSeconds": 353
+        "timestamp": "00:04:18",
+        "timestampSeconds": 258,
+        "consent": true
+      },
+      {
+        "timestamp": "00:04:18",
+        "timestampSeconds": 258,
+        "consent": true
+      },
+      {
+        "timestamp": "00:04:18",
+        "timestampSeconds": 258,
+        "consent": true
+      },
+      {
+        "timestamp": "00:04:18",
+        "timestampSeconds": 258,
+        "consent": true
+      },
+      {
+        "timestamp": "00:04:18",
+        "timestampSeconds": 258,
+        "consent": true
+      },
+      {
+        "timestamp": "00:04:18",
+        "timestampSeconds": 258,
+        "consent": true
+      },
+      {
+        "timestamp": "00:06:12",
+        "timestampSeconds": 372
+      },
+      {
+        "timestamp": "00:06:22",
+        "timestampSeconds": 382
       },
       null,
       {
@@ -154,26 +293,38 @@
       null,
       null,
       {
-        "timestamp": "01:47:19",
-        "timestampSeconds": 6439
+        "timestamp": "01:47:14",
+        "timestampSeconds": 6434
+      },
+      {
+        "timestamp": "01:48:57",
+        "timestampSeconds": 6537
       },
       {
         "timestamp": "01:48:57",
         "timestampSeconds": 6537
       },
       null,
-      null,
-      null,
-      null,
-      null,
+      {
+        "timestamp": "01:59:55",
+        "timestampSeconds": 7195
+      },
+      {
+        "timestamp": "02:00:05",
+        "timestampSeconds": 7205
+      },
       null,
       {
-        "timestamp": "01:48:14",
-        "timestampSeconds": 6494
+        "timestamp": "02:03:42",
+        "timestampSeconds": 7422
+      },
+      {
+        "timestamp": "02:04:21",
+        "timestampSeconds": 7461
       }
     ]
   },
-  "cachedAt": "2026-12-04T18:14:13.054Z",
+  "cachedAt": "2026-12-05T06:27:55.210Z",
   "inputTokens": 24593,
-  "outputTokens": 655
+  "outputTokens": 1394
 }
