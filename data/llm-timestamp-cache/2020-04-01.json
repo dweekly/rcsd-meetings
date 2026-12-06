@@ -37,82 +37,167 @@
     "Adjournment (Action Required)"
   ],
   "llmResponse": {
-    "agenda_changes": "Staff recognition was added to the agenda after item 5 (Oral Communication). Dennis requested to add staff recognition after oral communication, and the board agreed to move it after item five.",
+    "agenda_changes": "Staff recognition was added to the agenda after item 5 (Oral Communication). No items were pulled or reordered otherwise.",
     "consent_vote_words": "And a roll call vote, please. Trustee McBride. Aye. Trustee Marquez. Aye. Trustee Diaz Locum. Aye. Trustee McAvoy. Aye. Trustee Lawson. Aye.",
     "items": [
       {
         "item": 1,
-        "intro_words": "Call to Order",
-        "status": "not_found_verbatim"
+        "intro_words": "Trustee McBride. Here. Trustee Marquez. Here. Trustee Diaz locum.",
+        "status": "found"
       },
       {
         "item": 2,
-        "intro_words": "Roll Call",
-        "status": "not_found_verbatim"
+        "intro_words": "Here. Trustee Marquez. Here. Trustee Diaz locum. Here. Trustee McAvoy.",
+        "status": "found"
       },
       {
         "item": 3,
-        "intro_words": "Welcome",
-        "status": "not_found_verbatim"
-      },
-      {
-        "item": 4,
         "intro_words": "Welcome, everybody. It's good to see some familiar faces again.",
         "status": "found"
       },
       {
-        "item": 5,
+        "item": 4,
         "intro_words": "My name is Jude. I am in the second grade at Henry Ford School.",
         "status": "found"
       },
       {
-        "item": "5a_added",
-        "intro_words": "Moving on. Are there any changes to the agenda? This is Dennis.",
+        "item": 5,
+        "intro_words": "Please join me in the Pledge of Allegiance. My Pledge of Allegiance.",
         "status": "found"
       },
       {
         "item": 6,
-        "intro_words": "So we are on to item six, the bond program consent items to approve.",
+        "intro_words": "Moving on. Are there any changes to the agenda? This is Dennis.",
         "status": "found"
       },
       {
         "item": 7,
-        "intro_words": "All right, moving on to 7.1, which is a bond action item.",
+        "intro_words": "Do we have a motion to approve the agenda? So moved. Is that Elisa?",
         "status": "found"
       },
       {
         "item": 8,
-        "intro_words": "Okay, item 8.1, which I think is here for. So, John, did you want to go ahead and start?",
+        "intro_words": "A roll call vote, please. Eliana. Trustee McBride. Aye. Trustee Marquez.",
         "status": "found"
       },
       {
-        "item": 10,
-        "intro_words": "Moving on to item 10.1. Action item. This is the resolution of emergency relating to COVID 19.",
+        "item": "Staff Recognition",
+        "intro_words": "So we will move on to the staff recognition. Stanley, thank you.",
         "status": "found"
       },
       {
         "item": 11,
-        "intro_words": "We are on 11.1. Report from board members and superintendent.",
+        "intro_words": "So we are on to item six, the bond program consent items to approve.",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 19,
+        "intro_words": "All right, moving on to 7.1, which is a bond action item.",
         "status": "found"
       },
       {
-        "item": 12,
-        "intro_words": "We have no information items, correspondence to share, Just email we've been getting.",
+        "item": 20,
+        "intro_words": "Do we know we have Will here? Does anyone have any questions about the TAF",
         "status": "found"
       },
       {
-        "item": 13,
-        "intro_words": "Other business suggested items for future agenda. Anybody have anything else?",
+        "item": 22,
+        "intro_words": "Okay, item 8.1, which I think is here for. So, John, did you want to go ahead and start?",
         "status": "found"
       },
       {
-        "item": 14,
-        "intro_words": "And then changes to the agenda, the board agenda, schedule. No.",
+        "item": "8.1 - COVID-19 Discussion",
+        "intro_words": "So good evening. So before I start and before I have cabinet members give",
         "status": "found"
       },
       {
-        "item": 15,
-        "intro_words": "Is there a motion to adjourn. In unison?",
+        "item": "Linda Montes Overview",
+        "intro_words": "Thank you, John. And you're welcome. Always a pleasure. I think we're very fortunate",
+        "status": "found"
+      },
+      {
+        "item": "Wendy Kelly Overview",
+        "intro_words": "So I'll leave it. Here's Linda. Thank you, John. And you're welcome. Always a pleasure.",
+        "status": "found"
+      },
+      {
+        "item": "Kyle Technology Update",
+        "intro_words": "I just want to remind. I know we're all considered essential employees in the school district",
+        "status": "found"
+      },
+      {
+        "item": "Patricia Palino Special Ed Update",
+        "intro_words": "So Dr. Baker, did you have more staff that you wanted to have speak?",
+        "status": "found"
+      },
+      {
+        "item": "Antonio Perez Foster/Homeless Youth Update",
+        "intro_words": "Thank you. So on the business and finance side, there's just so much apprehension",
+        "status": "found"
+      },
+      {
+        "item": "Pati Ortiz Community Services Update",
+        "intro_words": "Thank you. Patricia, any questions? It's a lot of work. Okay. Senor Perez, unmute.",
+        "status": "found"
+      },
+      {
+        "item": "Priscilla Business/Finance Update",
+        "intro_words": "Thank you, Pati, any questions for Pati, Priscilla? Oh, go ahead.",
+        "status": "found"
+      },
+      {
+        "item": "Andrea Garon Mental Health Update",
+        "intro_words": "Thank you, Priscilla. I'm sorry, I did. So you mentioned that the direction",
+        "status": "found"
+      },
+      {
+        "item": "Dawn Construction Update",
+        "intro_words": "And last but not least is Andrea Garon. Andrea, if you could give us just an update on",
+        "status": "found"
+      },
+      {
+        "item": "Child Nutrition Services",
+        "intro_words": "John, you're muted. Yeah, we also have that information on the, on our website.",
+        "status": "found"
+      },
+      {
+        "item": "Public Comment",
+        "intro_words": "Should we take our speakers cards now? Yes, that would be fine.",
+        "status": "found"
+      },
+      {
+        "item": 25,
+        "intro_words": "Okay, so we're going to move on. And that was our last speaker's card, so we're going to go back",
+        "status": "found"
+      },
+      {
+        "item": "10.1 COVID-19 Resolution",
+        "intro_words": "Moving on to item 10.1. Action item. This is the resolution of emergency relating to COVID 19.",
+        "status": "found"
+      },
+      {
+        "item": 27,
+        "intro_words": "Thank you. And I'll go ahead with the resolution. You. Let's see.",
+        "status": "found"
+      },
+      {
+        "item": "Board Reports",
+        "intro_words": "We are on 11.1. Report from board members and superintendent. Does anybody have anything they would like to.",
+        "status": "found"
+      },
+      {
+        "item": 30,
+        "intro_words": "Okay. We have no information items, correspondence to share, Just email we've been getting.",
+        "status": "found"
+      },
+      {
+        "item": 31,
+        "intro_words": "Okay. All right, then. Other business suggested items for future agenda. Anybody have anything else?",
+        "status": "found"
+      },
+      {
+        "item": 33,
+        "intro_words": "Is there a motion to adjourn. In unison? Okay, I heard a first and a second from all four.",
         "status": "found"
       }
     ]
@@ -120,12 +205,11 @@
   "result": {
     "videoId": "0cWwZ9lGR0U",
     "items": [
+      null,
       {
-        "timestamp": "00:00:27",
-        "timestampSeconds": 27
+        "timestamp": "00:00:00",
+        "timestampSeconds": 0
       },
-      null,
-      null,
       {
         "timestamp": "00:00:00",
         "timestampSeconds": 0
@@ -135,63 +219,77 @@
         "timestampSeconds": 181
       },
       {
-        "timestamp": "00:05:13",
-        "timestampSeconds": 313
+        "timestamp": "00:03:01",
+        "timestampSeconds": 181
       },
+      {
+        "timestamp": "00:03:28",
+        "timestampSeconds": 208
+      },
+      {
+        "timestamp": "00:03:46",
+        "timestampSeconds": 226
+      },
+      {
+        "timestamp": "00:04:18",
+        "timestampSeconds": 258
+      },
+      null,
+      null,
+      {
+        "timestamp": "00:04:18",
+        "timestampSeconds": 258,
+        "consent": true
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       {
         "timestamp": "00:05:53",
         "timestampSeconds": 353
       },
       {
+        "timestamp": "00:06:22",
+        "timestampSeconds": 382
+      },
+      null,
+      {
         "timestamp": "00:08:30",
         "timestampSeconds": 510
       },
       null,
+      null,
       {
-        "timestamp": "01:47:14",
-        "timestampSeconds": 6434
+        "timestamp": "01:46:29",
+        "timestampSeconds": 6389
       },
+      null,
       {
-        "timestamp": "01:48:57",
-        "timestampSeconds": 6537
+        "timestamp": "01:48:29",
+        "timestampSeconds": 6509
       },
+      null,
+      null,
       {
         "timestamp": "01:59:55",
         "timestampSeconds": 7195
       },
       {
-        "timestamp": "02:00:00",
-        "timestampSeconds": 7200
+        "timestamp": "01:59:50",
+        "timestampSeconds": 7190
       },
-      {
-        "timestamp": "02:00:00",
-        "timestampSeconds": 7200
-      },
+      null,
       {
         "timestamp": "02:04:16",
         "timestampSeconds": 7456
-      },
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
+      }
     ]
   },
-  "cachedAt": "2026-12-06T06:17:21.114Z",
+  "cachedAt": "2026-12-06T18:14:09.857Z",
   "inputTokens": 24593,
-  "outputTokens": 832
+  "outputTokens": 1848
 }

@@ -18,27 +18,27 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "No changes to agenda announced at start of meeting. Items proceeded in posted order with minor deviations in numbering/presentation.",
-    "consent_vote_words": "can I please get a motion to approve the consent bond program? I'll move to approve second. All those in favor? Aye.",
+    "agenda_changes": "No changes to agenda announced at start of meeting",
+    "consent_vote_words": "can I please get a motion to approve the consent bond program",
     "items": [
       {
         "item": 1,
-        "intro_words": "Great. At seven o'. Clock. Welcome, everyone. Roll call, please.",
+        "intro_words": "Great. At seven o' Clock. Welcome, everyone.",
         "status": "found"
       },
       {
         "item": 2,
-        "intro_words": "Trustee Weekley? Present. Trustee McAvoy? Present. Trustee Wells?",
+        "intro_words": "Roll call, please. Trustee Weekley? Present.",
         "status": "found"
       },
       {
         "item": 3,
-        "intro_words": "Again. Welcome, everyone, to another Redwood City School District board meeting.",
+        "intro_words": "Welcome, everyone, to another Redwood City School District board meeting.",
         "status": "found"
       },
       {
         "item": 4,
-        "intro_words": "Again. Welcome, everyone, to another Redwood City School District board meeting.",
+        "intro_words": "Welcome, everyone, to another Redwood City School District board meeting.",
         "status": "found"
       },
       {
@@ -53,12 +53,12 @@
       },
       {
         "item": 7,
-        "intro_words": "Can I please get a motion to approve the agenda? So moved.",
+        "intro_words": "Can I please get a motion to approve the agenda?",
         "status": "found"
       },
       {
         "item": 8,
-        "intro_words": "Can I please get a motion to approve the agenda? So moved.",
+        "intro_words": "Can I please get a motion to approve the agenda?",
         "status": "found"
       },
       {
@@ -73,22 +73,22 @@
       },
       {
         "item": 11,
-        "intro_words": "Moving along to board program consent items 6.1. Approval of.",
+        "intro_words": "Moving along to board program consent items 6.1.",
         "status": "found"
       },
       {
         "item": 12,
-        "intro_words": "can I please get a motion to approve the consent bond program? I'll",
-        "status": "found"
+        "intro_words": "can I please get a motion to approve the consent bond program?",
+        "status": "consent_bundle"
       },
       {
         "item": 13,
-        "intro_words": "I think moving on to obviously, adjournment. I would like to adjourn",
+        "intro_words": "I would like to adjourn the meeting and honor a woman's month.",
         "status": "found"
       },
       {
         "item": 14,
-        "intro_words": "I think moving on to obviously, adjournment. I would like to adjourn",
+        "intro_words": "I would like to adjourn the meeting and honor a woman's month.",
         "status": "found"
       }
     ]
@@ -142,19 +142,20 @@
       },
       {
         "timestamp": "00:01:19",
-        "timestampSeconds": 79
+        "timestampSeconds": 79,
+        "consent": true
       },
       {
-        "timestamp": "02:18:06",
-        "timestampSeconds": 8286
+        "timestamp": "02:17:50",
+        "timestampSeconds": 8270
       },
       {
-        "timestamp": "02:18:06",
-        "timestampSeconds": 8286
+        "timestamp": "02:17:50",
+        "timestampSeconds": 8270
       }
     ]
   },
-  "cachedAt": "2026-12-06T06:15:03.966Z",
+  "cachedAt": "2026-12-06T18:11:43.825Z",
   "inputTokens": 27924,
-  "outputTokens": 730
+  "outputTokens": 665
 }
