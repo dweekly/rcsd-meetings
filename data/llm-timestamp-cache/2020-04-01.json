@@ -37,8 +37,8 @@
     "Adjournment (Action Required)"
   ],
   "llmResponse": {
-    "agenda_changes": "Staff recognition was added after item 5 (Oral Communication). Item pulled from consent and moved to action per Brown Act procedures.",
-    "consent_vote_words": "And a roll call vote, please. Trustee McBride. Aye. Trustee Marquez. Aye. Trustee Diaz Locum. Aye. Trustee McAvoy. Aye. Trustee Lawson. Aye.",
+    "agenda_changes": "Item added after oral communication: Staff Recognition (moved to after item 5). No items were pulled or reordered from the posted consent/action items.",
+    "consent_vote_words": "And a roll call vote, please. Trustee McBride. Aye. Trustee Marquez. Aye. Trustee Diaz Locum. Aye.",
     "items": [
       {
         "item": 1,
@@ -48,12 +48,12 @@
       {
         "item": 2,
         "intro_words": "Roll Call",
-        "status": "not_found_in_transcript"
+        "status": "not_found_verbatim"
       },
       {
         "item": 3,
         "intro_words": "Welcome",
-        "status": "not_found_in_transcript"
+        "status": "not_found_verbatim"
       },
       {
         "item": 4,
@@ -77,13 +77,8 @@
       },
       {
         "item": 8,
-        "intro_words": "so we will move on to the staff recognition.",
+        "intro_words": "Staff Recognition (added item after oral communication)",
         "status": "found"
-      },
-      {
-        "item": 10,
-        "intro_words": "Oral Communication",
-        "status": "not_found_verbatim"
       },
       {
         "item": 11,
@@ -92,72 +87,57 @@
       },
       {
         "item": 12,
-        "intro_words": "bond program consent items",
+        "intro_words": "And a roll call vote, please. Trustee McBride. Aye.",
         "status": "consent_bundle"
       },
       {
         "item": 13,
-        "intro_words": "bond program consent items",
+        "intro_words": "And a roll call vote, please. Trustee McBride. Aye.",
         "status": "consent_bundle"
       },
       {
         "item": 14,
-        "intro_words": "bond program consent items",
+        "intro_words": "And a roll call vote, please. Trustee McBride. Aye.",
         "status": "consent_bundle"
       },
       {
         "item": 15,
-        "intro_words": "bond program consent items",
+        "intro_words": "And a roll call vote, please. Trustee McBride. Aye.",
         "status": "consent_bundle"
       },
       {
         "item": 16,
-        "intro_words": "bond program consent items",
+        "intro_words": "And a roll call vote, please. Trustee McBride. Aye.",
         "status": "consent_bundle"
       },
       {
         "item": 17,
-        "intro_words": "bond program consent items",
+        "intro_words": "And a roll call vote, please. Trustee McBride. Aye.",
         "status": "consent_bundle"
       },
       {
         "item": 18,
-        "intro_words": "bond program consent items",
+        "intro_words": "And a roll call vote, please. Trustee McBride. Aye.",
         "status": "consent_bundle"
       },
       {
-        "item": 19,
-        "intro_words": "moving on to 7.1, which is a bond action item. Do we know we have Will here?",
-        "status": "found"
-      },
-      {
         "item": 20,
-        "intro_words": "Does anyone have any questions about the TAF construction agreement?",
+        "intro_words": "All right, moving on to 7.1, which is a bond action item.",
         "status": "found"
       },
       {
         "item": 22,
-        "intro_words": "Okay, item 8.1, which I think is here for. So, John, did you want to go ahead and start?",
+        "intro_words": "Okay, item 8.1, which I think is here for.",
         "status": "found"
       },
       {
         "item": 25,
-        "intro_words": "So we are on 11.1. Action item. This is the resolution of emergency relating to COVID 19.",
+        "intro_words": "We are on 11.1. Action item. This is the resolution of emergency relating to COVID 19.",
         "status": "found"
       },
       {
         "item": 26,
         "intro_words": "We are on 11.1. Report from board members and superintendent.",
-        "status": "found"
-      },
-      {
-        "item": 30,
-        "intro_words": "Other business suggested items for future agenda.",
-        "status": "found"
-      },
-      {
-        "item": 33,
-        "intro_words": "Is there a motion to adjourn",
         "status": "found"
       }
     ]
@@ -187,10 +167,7 @@
         "timestamp": "00:03:46",
         "timestampSeconds": 226
       },
-      {
-        "timestamp": "00:03:23",
-        "timestampSeconds": 203
-      },
+      null,
       null,
       null,
       {
@@ -232,13 +209,10 @@
         "timestampSeconds": 258,
         "consent": true
       },
+      null,
       {
-        "timestamp": "00:06:12",
-        "timestampSeconds": 372
-      },
-      {
-        "timestamp": "00:06:22",
-        "timestampSeconds": 382
+        "timestamp": "00:05:53",
+        "timestampSeconds": 353
       },
       null,
       {
@@ -258,19 +232,13 @@
       null,
       null,
       null,
-      {
-        "timestamp": "02:00:05",
-        "timestampSeconds": 7205
-      },
       null,
       null,
-      {
-        "timestamp": "02:04:21",
-        "timestampSeconds": 7461
-      }
+      null,
+      null
     ]
   },
-  "cachedAt": "2026-12-07T18:16:05.573Z",
+  "cachedAt": "2026-12-08T06:19:22.111Z",
   "inputTokens": 24593,
-  "outputTokens": 1140
+  "outputTokens": 1040
 }

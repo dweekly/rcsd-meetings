@@ -21,17 +21,17 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Item 13.1 (Recognition of Classified Employees) was moved from its original position to before oral communication. Additionally, item 6.1 (Approval of Bond Program Consent Items) was moved from consent to action, and items 6.2 and 6.3 were moved to action items.",
-    "consent_vote_words": "All those in favor? Aye.",
+    "agenda_changes": "Item 13.1 (Recognition of classified employees) moved from later position to immediately before oral communication, then moved back to before oral communication instead of after. Item 6.1 (Approval of bond program consent items) moved from consent to action. Items 6.2 and 6.3 moved to action.",
+    "consent_vote_words": null,
     "items": [
       {
         "item": 1,
-        "intro_words": "Great. Good evening, everyone. Roll call, please.",
+        "intro_words": "Great. Good evening, everyone. Roll call, please. Evelyn.",
         "status": "found"
       },
       {
         "item": 2,
-        "intro_words": "Roll call, please. Evelyn. Trustee Weekley.",
+        "intro_words": "Trustee Weekley. Present. Trustee McEvoy. Present. Trustee Wells.",
         "status": "found"
       },
       {
@@ -41,62 +41,52 @@
       },
       {
         "item": 4,
-        "intro_words": "Again, welcome, everyone. Hablan espanol in interpretacion.",
+        "intro_words": "Again, welcome, everyone. Hablan espanol in interpretacion. Pueden marcar",
         "status": "found"
       },
       {
         "item": 5,
-        "intro_words": "And are there any changes to the agenda?",
+        "intro_words": "And are there any changes to the agenda? Yes, I was hoping",
+        "status": "found"
+      },
+      {
+        "item": 13,
+        "intro_words": "Okay, so item 13.1 has been moved up to oral communication. And this is recognition",
         "status": "found"
       },
       {
         "item": 6,
-        "intro_words": "And are there any changes to the agenda? Yes, I was hoping.",
+        "intro_words": "Great. Good evening, everyone. Roll call, please. Evelyn. Trustee Weekley. Present.",
         "status": "found"
       },
       {
         "item": 7,
-        "intro_words": "With that, if there's no other changes to the agenda, can I please get a motion to approve it?",
+        "intro_words": "Great. Good evening, everyone. Roll call, please. Evelyn. Trustee Weekley. Present.",
         "status": "found"
       },
       {
         "item": 8,
-        "intro_words": "Thank you. Okay, so item 13.1 has been moved up to oral communication.",
+        "intro_words": "Great. So I know it's been a long day, but I just want",
         "status": "found"
       },
       {
-        "item": 13.1,
-        "intro_words": "And this is recognition of classified employees. Thank you.",
+        "item": 9,
+        "intro_words": "Great. So I know it's been a long day, but I just want",
         "status": "found"
       },
       {
-        "item": 6.1,
-        "intro_words": "Great with that then. Item 6.2, Approval of Measure T bond program tracking list of items under 20,000.",
+        "item": 10,
+        "intro_words": "Great. So I know it's been a long day, but I just want",
         "status": "found"
       },
       {
-        "item": 6.2,
-        "intro_words": "Great with that then. Item 6.2, Approval of Measure T bond program tracking list of items under 20,000.",
+        "item": 11,
+        "intro_words": "Great. So I know it's been a long day, but I just want",
         "status": "found"
       },
       {
-        "item": 6.3,
-        "intro_words": "Thank you. 6.3, approval of proposal for the furnishing and installation of the water pump.",
-        "status": "found"
-      },
-      {
-        "item": 7.1,
-        "intro_words": "Thank you. And then bond program action items 7.1, approval of measure T final projects list.",
-        "status": "found"
-      },
-      {
-        "item": 7.2,
-        "intro_words": "Thank you. 7.2. Approval of amendment number two to the Program Management Services Agreement with RGMK.",
-        "status": "found"
-      },
-      {
-        "item": 8.1,
-        "intro_words": "Great. Thank you, guys. Thank you. Thank you, Will. Okay, so item 8, school and community reports. 8.1.",
+        "item": 12,
+        "intro_words": "Great. So I know it's been a long day, but I just want",
         "status": "found"
       }
     ]
@@ -125,21 +115,33 @@
         "timestampSeconds": 95
       },
       {
-        "timestamp": "00:01:35",
-        "timestampSeconds": 95
+        "timestamp": "00:00:05",
+        "timestampSeconds": 5
       },
       {
-        "timestamp": "00:02:23",
-        "timestampSeconds": 143
+        "timestamp": "00:00:05",
+        "timestampSeconds": 5
       },
       {
-        "timestamp": "00:02:18",
-        "timestampSeconds": 138
+        "timestamp": "01:03:53",
+        "timestampSeconds": 3833
       },
-      null,
-      null,
-      null,
-      null,
+      {
+        "timestamp": "01:03:53",
+        "timestampSeconds": 3833
+      },
+      {
+        "timestamp": "01:03:53",
+        "timestampSeconds": 3833
+      },
+      {
+        "timestamp": "01:03:53",
+        "timestampSeconds": 3833
+      },
+      {
+        "timestamp": "01:03:53",
+        "timestampSeconds": 3833
+      },
       null,
       null,
       null,
@@ -147,7 +149,7 @@
       null
     ]
   },
-  "cachedAt": "2026-12-07T18:13:32.512Z",
+  "cachedAt": "2026-12-08T06:16:47.155Z",
   "inputTokens": 43596,
-  "outputTokens": 881
+  "outputTokens": 747
 }
