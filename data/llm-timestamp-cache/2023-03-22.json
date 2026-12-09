@@ -18,27 +18,27 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "No changes to agenda announced at start of meeting",
-    "consent_vote_words": "can I please get a motion to approve the consent bond program",
+    "agenda_changes": "No changes to the agenda were announced. The board president asked 'are there any changes to the agenda having here?' and there was no response. The agenda proceeded as posted.",
+    "consent_vote_words": "can I please get a motion to approve the consent bond program? I'll move to approve second. All those in favor? Aye.",
     "items": [
       {
         "item": 1,
-        "intro_words": "Great. At seven o' Clock. Welcome, everyone.",
+        "intro_words": "Great. At seven o'. Clock. Welcome, everyone. Roll call, please.",
         "status": "found"
       },
       {
         "item": 2,
-        "intro_words": "Roll call, please. Trustee Weekley?",
+        "intro_words": "Roll call, please. Trustee Weekley? Present. Trustee McAvoy?",
         "status": "found"
       },
       {
         "item": 3,
-        "intro_words": "Again. Welcome, everyone, to another Redwood City",
+        "intro_words": "Again. Welcome, everyone, to another Redwood City School District board meeting.",
         "status": "found"
       },
       {
         "item": 4,
-        "intro_words": "Again. Welcome, everyone, to another Redwood City",
+        "intro_words": "Again. Welcome, everyone, to another Redwood City School District board meeting.",
         "status": "found"
       },
       {
@@ -53,32 +53,42 @@
       },
       {
         "item": 7,
-        "intro_words": "Can I please get a motion to approve the agenda?",
-        "status": "found"
-      },
-      {
-        "item": 9,
-        "intro_words": "Do we have any oral communication? No oral",
-        "status": "found"
-      },
-      {
-        "item": 11,
-        "intro_words": "Moving along to board program consent items 6.1.",
-        "status": "found"
-      },
-      {
-        "item": 12,
-        "intro_words": "Thank you, guys. Thank you. Item seven, we don't",
+        "intro_words": "Can I please get a motion to approve the agenda? So moved.",
         "status": "found"
       },
       {
         "item": 8,
-        "intro_words": "Item seven, we don't have any action items. Eight,",
+        "intro_words": "Can I please get a motion to approve the agenda? So moved.",
         "status": "found"
       },
       {
+        "item": 9,
+        "intro_words": "Do we have any oral communication? No oral communication. Great. Thank you.",
+        "status": "found"
+      },
+      {
+        "item": 10,
+        "intro_words": "Do we have any oral communication? No oral communication. Great. Thank you.",
+        "status": "found"
+      },
+      {
+        "item": 11,
+        "intro_words": "Moving along to board program consent items 6.1. Approval of.",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 12,
+        "intro_words": "Moving along to board program consent items 6.1. Approval of.",
+        "status": "consent_bundle"
+      },
+      {
         "item": 13,
-        "intro_words": "And so moving on to obviously, adjournment. I would",
+        "intro_words": "Item seven, we don't have any action items. Eight, community reports.",
+        "status": "found"
+      },
+      {
+        "item": 14,
+        "intro_words": "And so if you guys would like to step forward and introduce yourselves.",
         "status": "found"
       }
     ]
@@ -115,30 +125,38 @@
         "timestampSeconds": 79
       },
       {
-        "timestamp": "00:02:03",
-        "timestampSeconds": 123
+        "timestamp": "00:01:19",
+        "timestampSeconds": 79
       },
       {
         "timestamp": "00:01:14",
         "timestampSeconds": 74
       },
-      null,
       {
-        "timestamp": "00:01:33",
-        "timestampSeconds": 93
+        "timestamp": "00:01:14",
+        "timestampSeconds": 74
       },
       {
-        "timestamp": "00:01:58",
-        "timestampSeconds": 118
+        "timestamp": "00:01:19",
+        "timestampSeconds": 79,
+        "consent": true
       },
       {
-        "timestamp": "02:18:11",
-        "timestampSeconds": 8291
+        "timestamp": "00:01:19",
+        "timestampSeconds": 79,
+        "consent": true
       },
-      null
+      {
+        "timestamp": "00:02:03",
+        "timestampSeconds": 123
+      },
+      {
+        "timestamp": "00:02:36",
+        "timestampSeconds": 156
+      }
     ]
   },
-  "cachedAt": "2026-12-08T18:13:36.375Z",
+  "cachedAt": "2026-12-09T06:18:44.259Z",
   "inputTokens": 27924,
-  "outputTokens": 573
+  "outputTokens": 747
 }
