@@ -18,12 +18,22 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Multiple changes announced: Items 7.1, 7.2, and 7.3 moved to consent (section 6); 10.1 (grand jury response) moved to consent; continuation of study session discussion moved to after 8.2 as new item 8.2A or 8.3",
+    "agenda_changes": "Multiple changes announced: Items 7.1, 7.2, and 7.3 moved to consent (section 6); item 10.1 (grand jury response) moved to consent; continuation of study session discussion moved to after item 8.2",
     "consent_vote_words": "Roll call vote, please. Trustee Wells. Aye. Trustee Lawson. Aye. Tracy Marquez. Aye. Vice President Diasokum. Aye. President Macavoy. Aye.",
     "items": [
       {
         "item": 1,
-        "intro_words": "All right, roll call, please. Trustee Wells. Here. Trustee Lawson.",
+        "intro_words": "All right, roll call, please. Trustee Wells.",
+        "status": "found"
+      },
+      {
+        "item": 2,
+        "intro_words": "Let's see. I didn't mute myself, did I?",
+        "status": "found"
+      },
+      {
+        "item": 3,
+        "intro_words": "It's always nice to see you. All right, looks like.",
         "status": "found"
       },
       {
@@ -33,92 +43,52 @@
       },
       {
         "item": 5,
-        "intro_words": "All right, do I have any changes to the agenda? I have one three proposed changes.",
+        "intro_words": "All right, do I have any changes to the agenda?",
+        "status": "found"
+      },
+      {
+        "item": 6,
+        "intro_words": "Do I have a motion to approve? So moved.",
         "status": "found"
       },
       {
         "item": 7,
-        "intro_words": "Do I have a motion to approve? So moved. Second.",
+        "intro_words": "All right, I do not see any oral communication comments.",
         "status": "found"
+      },
+      {
+        "item": 8,
+        "intro_words": "All right, so we're on to the bond program consent items.",
+        "status": "consent_bundle"
       },
       {
         "item": 9,
-        "intro_words": "All right, I do not see any oral communication comments. All right, so we're on to",
-        "status": "found"
-      },
-      {
-        "item": 11,
         "intro_words": "All right, 7.4. Does anyone have any questions on this resolution?",
         "status": "found"
       },
       {
+        "item": 10,
+        "intro_words": "All right, thank you, bond team. Thank you, everybody.",
+        "status": "found"
+      },
+      {
+        "item": 11,
+        "intro_words": "Right, okay, so we're on to 8.1. Discussion of reconvening North Star Forward Committee.",
+        "status": "found"
+      },
+      {
         "item": 12,
-        "intro_words": "All right, so we're on to 8.1. Discussion of reconvening North Star Forward Committee.",
-        "status": "found"
-      },
-      {
-        "item": "8.2",
-        "intro_words": "All right, so we're on to 8.1. Discussion of reconvening North Star Forward Committee.",
-        "status": "found"
-      },
-      {
-        "item": "8.2",
-        "intro_words": "All right, so we're on to the bond program consent items. Do I have a motion to approve?",
-        "status": "found"
-      },
-      {
-        "item": "8.1 (actual)",
-        "intro_words": "Right, okay, so we're on to 8.1. Discussion of reconvening North Star Forward Committee. Yes,",
-        "status": "found"
-      },
-      {
-        "item": "8.1.5 (Trustee Areas)",
-        "intro_words": "All right, so we're on to 8.1. Discussion of reconvening North Star Forward Committee. Yes, and I",
-        "status": "found"
-      },
-      {
-        "item": "8.2A (Child Nutrition Continuation)",
-        "intro_words": "So back to the food service to kind of just close out that conversation because we had heard",
-        "status": "found"
-      },
-      {
-        "item": "8.3 (Uniform Complaint Procedures)",
-        "intro_words": "All right, so this is 8.3 regarding uniform complaint Procedures. And just for the audience and",
-        "status": "found"
-      },
-      {
-        "item": "8.4 (Staff Development)",
-        "intro_words": "Great. So the second.the second. This item 8.4 is regarding staff development. So this is",
-        "status": "found"
-      },
-      {
-        "item": "8.5 (Suspensions and Expulsions)",
-        "intro_words": "Okay, so I think no comments on that one or no questions, I guess. Okay. Moving ahead to 8.5.",
-        "status": "found"
-      },
-      {
-        "item": "8.6 (Child Find)",
-        "intro_words": "Okay, moving forward. 8.6. This actually is a new policy for the redwood City school district.",
-        "status": "found"
-      },
-      {
-        "item": "8.7 (Parentally Placed Private School)",
-        "intro_words": "And the next one goes hand in hand as well. This is 8.7. This is really a new policy",
-        "status": "found"
-      },
-      {
-        "item": "10.2 (Electronic Meetings Resolution)",
-        "intro_words": "And as a reminder, we had moved 10.1 to consent that we just approved. So 10.2 is resolution",
+        "intro_words": "Yes, we are. And welcome, everyone, and to our community members.",
         "status": "found"
       },
       {
         "item": 13,
-        "intro_words": "All right, board and superintendent reports. I have none. Since last week.",
+        "intro_words": "All right, so let's see. We are on to our 8.2",
         "status": "found"
       },
       {
         "item": 14,
-        "intro_words": "Do I have a motion to adjourn? Second. All right, Cecilia.",
+        "intro_words": "Yes, and I believe Joss Chisholm is with us now.",
         "status": "found"
       }
     ]
@@ -130,46 +100,62 @@
         "timestamp": "00:01:45",
         "timestampSeconds": 105
       },
-      null,
-      null,
+      {
+        "timestamp": "00:01:55",
+        "timestampSeconds": 115
+      },
+      {
+        "timestamp": "00:01:45",
+        "timestampSeconds": 105
+      },
       {
         "timestamp": "00:02:32",
         "timestampSeconds": 152
       },
       {
-        "timestamp": "00:03:53",
-        "timestampSeconds": 233
+        "timestamp": "00:02:12",
+        "timestampSeconds": 132
       },
-      null,
       {
         "timestamp": "00:04:36",
         "timestampSeconds": 276
       },
-      null,
       {
         "timestamp": "00:05:35",
         "timestampSeconds": 335
       },
-      null,
+      {
+        "timestamp": "00:05:40",
+        "timestampSeconds": 340,
+        "consent": true
+      },
       {
         "timestamp": "00:06:25",
         "timestampSeconds": 385
       },
       {
-        "timestamp": "00:07:12",
-        "timestampSeconds": 432
+        "timestamp": "00:07:27",
+        "timestampSeconds": 447
       },
       {
-        "timestamp": "02:12:50",
-        "timestampSeconds": 7970
+        "timestamp": "00:07:17",
+        "timestampSeconds": 437
       },
       {
-        "timestamp": "02:11:04",
-        "timestampSeconds": 7864
+        "timestamp": "00:07:44",
+        "timestampSeconds": 464
+      },
+      {
+        "timestamp": "00:37:06",
+        "timestampSeconds": 2226
+      },
+      {
+        "timestamp": "01:00:56",
+        "timestampSeconds": 3656
       }
     ]
   },
-  "cachedAt": "2026-12-09T18:15:56.342Z",
+  "cachedAt": "2026-12-10T18:15:34.666Z",
   "inputTokens": 25018,
-  "outputTokens": 1292
+  "outputTokens": 793
 }
