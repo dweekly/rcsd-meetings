@@ -17,8 +17,8 @@
     "Adjournment"
   ],
   "llmResponse": {
-    "agenda_changes": "President DS Locum proposed moving items 10.5, 10.6, 10.7 (three measure U's) to consent, and also proposed moving items 10.3 and 10.4 to consent. Motion made by one trustee, seconded by another (Mike and Cecilia), and approved unanimously.",
-    "consent_vote_words": "Moving right along to the bond program consent items. Recommendation regarding approval of bundle program consent items. Recommendation of approval measure T, bond program tracking list of items, and recommendation of approval of the MUB transfer switch installation proposal for various sites. Do I have a motion to approve all those three? Cecilia and second. Mike, all those in favor?",
+    "agenda_changes": "Items 10.5, 10.6, 10.7 (three measure U's) moved to consent. Items 10.3 and 10.4 moved to consent.",
+    "consent_vote_words": "Moving right along to the bond program consent items. Recommendation regarding approval of bundle program consent items.",
     "items": [
       {
         "item": 1,
@@ -31,14 +31,34 @@
         "status": "found"
       },
       {
+        "item": 3,
+        "intro_words": "Welcome, everybody. It's great to see you in person, although we're six feet apart, being cautious",
+        "status": "found"
+      },
+      {
+        "item": 4,
+        "intro_words": "Welcome, everybody. It's great to see you in person, although we're six feet apart, being cautious",
+        "status": "consent_bundle"
+      },
+      {
         "item": 5,
         "intro_words": "Are there any changes to the agenda this evening? I'd propose that we move the three measure U's.",
         "status": "found"
       },
       {
+        "item": 6,
+        "intro_words": "Are there any changes to the agenda this evening? I'd propose that we move the three measure U's.",
+        "status": "consent_bundle"
+      },
+      {
         "item": 7,
-        "intro_words": "So that was Mike and Cecilia. All those in favor? Aye. Ali, do we have any oral communication this Evening?",
+        "intro_words": "So moved. Second. That was Mike and Cecilia. All those in favor?",
         "status": "found"
+      },
+      {
+        "item": 8,
+        "intro_words": "So moved. Second. That was Mike and Cecilia. All those in favor?",
+        "status": "consent_bundle"
       },
       {
         "item": 9,
@@ -46,18 +66,23 @@
         "status": "found"
       },
       {
-        "item": 11,
-        "intro_words": "Moving right along to the bond program consent items. Recommendation regarding approval of bundle program consent items.",
-        "status": "consent_bundle"
-      },
-      {
-        "item": 12,
-        "intro_words": "Update on Workforce Housing at 750 Bradford Street. Eliana gave her the number of staff members we have.",
+        "item": 10,
+        "intro_words": "If you have public comment related to a study session item, please post it on:",
         "status": "found"
       },
       {
-        "item": 8,
-        "intro_words": "Okay, on to eight discussion items. The first one is 8.1. COVID 19. Update for January 2022.",
+        "item": 11,
+        "intro_words": "Moving right along to the bond program consent items. Recommendation regarding approval of bundle program",
+        "status": "found"
+      },
+      {
+        "item": 12,
+        "intro_words": "8.1. COVID 19. Update for January 2022. Again, good evening, everyone and also community",
+        "status": "found"
+      },
+      {
+        "item": 13,
+        "intro_words": "Adjournment. Thank you, everybody. It's been great to see you all.",
         "status": "found"
       }
     ]
@@ -73,36 +98,53 @@
         "timestamp": "00:00:16",
         "timestampSeconds": 16
       },
-      null,
-      null,
       {
-        "timestamp": "00:00:46",
-        "timestampSeconds": 46
+        "timestamp": "00:00:00",
+        "timestampSeconds": 0
       },
-      null,
-      {
-        "timestamp": "00:01:22",
-        "timestampSeconds": 82
-      },
-      {
-        "timestamp": "00:04:15",
-        "timestampSeconds": 255
-      },
-      {
-        "timestamp": "00:02:17",
-        "timestampSeconds": 137
-      },
-      null,
       {
         "timestamp": "00:02:22",
         "timestampSeconds": 142,
         "consent": true
       },
+      {
+        "timestamp": "00:00:46",
+        "timestampSeconds": 46
+      },
+      {
+        "timestamp": "00:02:22",
+        "timestampSeconds": 142,
+        "consent": true
+      },
+      {
+        "timestamp": "00:01:42",
+        "timestampSeconds": 102
+      },
+      {
+        "timestamp": "00:02:22",
+        "timestampSeconds": 142,
+        "consent": true
+      },
+      {
+        "timestamp": "00:01:42",
+        "timestampSeconds": 102
+      },
       null,
-      null
+      {
+        "timestamp": "00:02:22",
+        "timestampSeconds": 142
+      },
+      {
+        "timestamp": "00:05:06",
+        "timestampSeconds": 306
+      },
+      {
+        "timestamp": "01:38:09",
+        "timestampSeconds": 5889
+      }
     ]
   },
-  "cachedAt": "2026-12-10T18:15:04.180Z",
+  "cachedAt": "2026-12-11T06:21:53.036Z",
   "inputTokens": 18781,
-  "outputTokens": 622
+  "outputTokens": 771
 }
