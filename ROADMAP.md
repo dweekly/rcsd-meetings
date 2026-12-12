@@ -505,6 +505,17 @@ Filed by the per-meeting triage records in `data/triage/`. Each names the pull i
   data with per-cell source, show it on school pages (EN + ES), and add each year's review as
   it is presented.
 
+- [ ] **Re-extract planned topics from the 12/10/2026 Schedule, after two extractor fixes.**
+  The December 16 packet carries a 12/10 revision of the Schedule of Board Agenda Items;
+  `data/governance-calendar.json` is still built from the 11/05 revision. A trial run of
+  `extract-governance-calendar.py` on the 12/10 copy (2026-12-12) misread two things, so its
+  output was not kept: the heading "March 31, 2027: Board Study Session – 6:00 - 7:30 PM"
+  is not recognized as a meeting, so its one row (the technology committee's update and
+  draft framework) lands under March 24; and the footnote "*All Board Meetings are held in
+  the District Office Board Room unless otherwise noted." is read as a topic on June 23.
+  Real changes waiting on the fix: the trustee school-and-committee-assignments row leaves
+  January 13, and the March 31 study session is new to the site.
+
 - [ ] **Split PDF spans that cross a column boundary in the Schedule extractor.** PyMuPDF
   sometimes emits one span covering both the administrator and duration cells, and
   `extract-governance-calendar.py` assigns a whole span to the column it overlaps most —

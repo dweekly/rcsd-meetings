@@ -295,6 +295,8 @@ theme, route what is salient to the owning page, and record what was done.
 
 - [`data/triage/2026-08-26.md`](data/triage/2026-08-26.md) — Aug 26 2026 regular meeting; the Creative Learning Center lease extension routed to `properties.json`, the Cumming Group bond contract history filed. Fresh as of 2026-09-07.
 - [`data/triage/2026-09-09.md`](data/triage/2026-09-09.md) — Sept 9 2026 regular meeting; 26 proposed policy revisions, and the 2026-27 Schedule of Board Agenda Items that unblocks the governance-calendar work. Fresh as of 2026-09-07.
+- [Theme triage, December 9, 2026](data/triage/2026-12-09.md): where each attachment of the December 9 regular-meeting packet was routed (bond close-out of HVAC Phase 2, 15 policy and bylaw revisions, warrants, resolutions), with the dollar figures as posted. (updated 2026-12-12; update when: the December 9 minutes show an item changed at the meeting)
+- [Theme triage, December 16, 2026](data/triage/2026-12-16.md): where each attachment of the December 16 organizational-meeting packet was routed (First Interim, KIPP Excelencia renewal, HVAC Phase 3 lease-leaseback, developer fee report, trustee assignments), with the figures as posted and the follow-ups filed. (updated 2026-12-12; update when: the Board acts on December 16, or the budget page is refreshed from the First Interim)
 
 `scripts/check-triage.mjs` reports any pulled meeting with attachments and no triage
 record. `run-pipeline.mjs` prints outstanding meetings in its run summary, and
