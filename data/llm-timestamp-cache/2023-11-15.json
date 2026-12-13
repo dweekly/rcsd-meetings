@@ -18,17 +18,17 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Two changes announced: Item 10.1 pulled from agenda to obtain further information before board discussion; Item 9.3 moved from consent to action for elaboration",
-    "consent_vote_words": "I'll make a motion to approve. I'll second. All those in favor? Aye. Thank you.",
+    "agenda_changes": "Items 10.1 (pulled/held until further information) and 9.3 (moved from consent to action for discussion). No other changes announced.",
+    "consent_vote_words": null,
     "items": [
       {
         "item": 1,
         "intro_words": "Call to Order",
-        "status": "found"
+        "status": "not_found_in_transcript"
       },
       {
         "item": 2,
-        "intro_words": "Roll Call",
+        "intro_words": "Trustee Weekley. Present. Trustee McAvoy. Present.",
         "status": "found"
       },
       {
@@ -47,158 +47,68 @@
         "status": "found"
       },
       {
-        "item": 6,
-        "intro_words": "Changes to the Agenda",
-        "status": "consent_bundle"
-      },
-      {
         "item": 7,
         "intro_words": "And with that, does somebody want to make a motion to approve?",
         "status": "found"
       },
       {
-        "item": 8,
-        "intro_words": "Approval of the Agenda",
-        "status": "consent_bundle"
-      },
-      {
-        "item": 9,
-        "intro_words": "And do we have any oral communication? No oral communication.",
-        "status": "found"
-      },
-      {
-        "item": 10,
-        "intro_words": "Oral Communication on Closed Session Items Only",
-        "status": "consent_bundle"
-      },
-      {
         "item": 11,
-        "intro_words": "And moving on to bond program consent Items, again with 9.3.",
+        "intro_words": "moving on to our study session discussion on dyslexia. So, good evening, everyone,",
         "status": "found"
       },
       {
-        "item": 12,
-        "intro_words": "Thank you. And item 11. School. Yeah. So 9.3.",
+        "item": "11.1",
+        "intro_words": "moving to item 11.11.1 being Hoover and Henry Ford school presentations for the 2324 school year.",
         "status": "found"
       },
       {
-        "item": 13,
-        "intro_words": "Thank you, guys. Thank you. And item 11. School.",
+        "item": "12.1",
+        "intro_words": "moving to item 12 for discussion. 12.1 being first reading and discussion of board policy",
         "status": "found"
       },
       {
-        "item": 14,
-        "intro_words": "So again, moving to 11.11.1 being Hoover and Henry Ford school presentations for the 2324 school year.",
+        "item": "12.2",
+        "intro_words": "moving on to 12.2. Again, First Reading and Discussion of Foreign Policy and Administrative Regulation",
         "status": "found"
       },
       {
-        "item": 14.1,
-        "intro_words": "So we are going to begin to share information about our academics.",
+        "item": "12.3",
+        "intro_words": "moving on to 12.3, which is BP and AR 6020 parent involvement.",
         "status": "found"
       },
       {
-        "item": 14.2,
-        "intro_words": "Good evening trustees, Dr. Baker and cabinet members. I'm Mr. Fang.",
+        "item": "12.4",
+        "intro_words": "moving on to 12.4, first reading and discussion of BP and AR6171 Title 1 programs.",
         "status": "found"
       },
       {
-        "item": 14.3,
-        "intro_words": "All right, so my name is John Michael Gomez.",
+        "item": "12.5",
+        "intro_words": "with that 12.5 first reading of BP 6163.4 student use of technology.",
         "status": "found"
       },
       {
-        "item": 14.4,
-        "intro_words": "I'm shorter. So like Mr. Gomez emphasizes student voices.",
-        "status": "found"
-      },
-      {
-        "item": 15,
-        "intro_words": "Next. Okay, so next we have Henry 14, Ms. Knopf, and Hema.",
-        "status": "found"
-      },
-      {
-        "item": 15.1,
-        "intro_words": "All right, so good evening. President Marquez, Superintendent, Dr. Baker, board members, cabinet members, and all the teachers that are here tonight is very impressive.",
-        "status": "found"
-      },
-      {
-        "item": 15.2,
-        "intro_words": "Good evening. I'm just, I first want to say that I'm so happy to be part of Redwood City School District.",
-        "status": "found"
-      },
-      {
-        "item": 15.3,
-        "intro_words": "I'm going to speak briefly about the goal setting conferences.",
-        "status": "found"
-      },
-      {
-        "item": 15.4,
-        "intro_words": "Hi everybody. I'm so excited to be here in my Henry Court blue, representing my team out here.",
-        "status": "found"
-      },
-      {
-        "item": 16,
-        "intro_words": "And moving on to item 12 for discussion. 12.1 being first reading and discussion of board policy and Administrative Regulation 6173, Education for Homelessness, Homeless Children.",
-        "status": "found"
-      },
-      {
-        "item": 17,
-        "intro_words": "So with that we could move on to 12.2.",
-        "status": "found"
-      },
-      {
-        "item": 18,
-        "intro_words": "So this particular policy probably had the most discussion, or I should say, excuse me, the most inquiries and responses over the course of the week.",
-        "status": "found"
-      },
-      {
-        "item": 19,
-        "intro_words": "And moving on to 12.4, first reading and discussion of BP and AR6171 Title 1 programs.",
-        "status": "found"
-      },
-      {
-        "item": 20,
-        "intro_words": "So with that 12.5 first reading of BP 6163.4 student use of technology.",
-        "status": "found"
-      },
-      {
-        "item": 21,
+        "item": "12.6",
         "intro_words": "Moving on to 12.6 first reading and discussion of board policy. NAR 5144.1 Suspension and expulsion due process.",
         "status": "found"
       },
       {
-        "item": 22,
-        "intro_words": "And moving on to action items. 14.1 is adoption of resolution number five to approve continued funding application for the 24, 25 for district, state preschool programs.",
+        "item": 13,
+        "intro_words": "moving to item 13, consent items. If there are no questions, can I please get a motion to approve.",
         "status": "found"
       },
       {
-        "item": 23,
+        "item": "14.1",
+        "intro_words": "moving on to action items. 14.1 is adoption of resolution number five to approve continued funding",
+        "status": "found"
+      },
+      {
+        "item": "14.2",
         "intro_words": "14.2 Adoption of annual organizational meeting date set for December 6, 2023 at 7:00pm.",
         "status": "found"
       },
       {
-        "item": 24,
-        "intro_words": "Okay, so now on to board and superintendent report.",
-        "status": "found"
-      },
-      {
-        "item": 25,
-        "intro_words": "So moving on to item 16.1, information on San Mateo county investment fund.",
-        "status": "found"
-      },
-      {
-        "item": 26,
-        "intro_words": "And then I got a couple of different emails from a community member concerned about bond measure issues and workforce housing.",
-        "status": "found"
-      },
-      {
-        "item": 27,
-        "intro_words": "Okay, so moving on to item 18. Other business possible other business suggested items for future agendas.",
-        "status": "found"
-      },
-      {
-        "item": 28,
-        "intro_words": "And with that it is 9:15.",
+        "item": 16,
+        "intro_words": "moving on to item 16.1, information on San Mateo county investment fund.",
         "status": "found"
       }
     ]
@@ -207,7 +117,10 @@
     "videoId": "LPmyvuhgudA",
     "items": [
       null,
-      null,
+      {
+        "timestamp": "00:00:07",
+        "timestampSeconds": 7
+      },
       {
         "timestamp": "00:00:07",
         "timestampSeconds": 7
@@ -217,48 +130,24 @@
         "timestamp": "01:10:10",
         "timestampSeconds": 4210
       },
-      {
-        "timestamp": "01:10:59",
-        "timestampSeconds": 4259,
-        "consent": true
-      },
+      null,
       {
         "timestamp": "01:10:41",
         "timestampSeconds": 4241
       },
+      null,
+      null,
+      null,
+      null,
+      null,
       {
-        "timestamp": "01:10:59",
-        "timestampSeconds": 4259,
-        "consent": true
+        "timestamp": "03:03:35",
+        "timestampSeconds": 11015
       },
-      {
-        "timestamp": "01:11:15",
-        "timestampSeconds": 4275
-      },
-      {
-        "timestamp": "01:10:59",
-        "timestampSeconds": 4259,
-        "consent": true
-      },
-      {
-        "timestamp": "01:11:15",
-        "timestampSeconds": 4275
-      },
-      {
-        "timestamp": "01:11:21",
-        "timestampSeconds": 4281
-      },
-      {
-        "timestamp": "01:11:21",
-        "timestampSeconds": 4281
-      },
-      {
-        "timestamp": "01:13:31",
-        "timestampSeconds": 4411
-      }
+      null
     ]
   },
-  "cachedAt": "2026-12-13T06:20:17.719Z",
+  "cachedAt": "2026-12-13T18:12:23.813Z",
   "inputTokens": 37863,
-  "outputTokens": 1891
+  "outputTokens": 1006
 }
