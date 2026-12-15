@@ -18,8 +18,8 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Two changes to the posted agenda announced: 10.1 pulled (not to be discussed tonight, deferred to future meeting); 9.3 moved from consent to action for board discussion",
-    "consent_vote_words": "I'll make a motion to approve. I'll second. All those in favor? Aye. Thank you.",
+    "agenda_changes": "Two agenda changes announced: Item 10.1 pulled and will not be discussed tonight (will come forward at another time); Item 9.3 moved from consent to action for elaboration on the infrastructure proposal for Haas School.",
+    "consent_vote_words": "I'll make a motion to approve the agenda with the changes that we move 9.3 to action and that we do not hold 10.1.",
     "items": [
       {
         "item": 1,
@@ -33,12 +33,12 @@
       },
       {
         "item": 3,
-        "intro_words": "Welcome",
-        "status": "not_found"
+        "intro_words": "Welcome to another Redwood City School District study session.",
+        "status": "found"
       },
       {
         "item": 4,
-        "intro_words": "Thank you. Good evening, everyone. Welcome to another Redwood City",
+        "intro_words": "Welcome by the School Board President, Cecilia Marquez",
         "status": "found"
       },
       {
@@ -48,88 +48,113 @@
       },
       {
         "item": 6,
-        "intro_words": "Approval of the Agenda",
-        "status": "not_found_as_separate"
+        "intro_words": "not applicable - covered in item 5",
+        "status": "not_applicable"
+      },
+      {
+        "item": 7,
+        "intro_words": "Does somebody want to make a motion to approve? Yeah, I'll make a motion",
+        "status": "found"
       },
       {
         "item": 9,
-        "intro_words": "And do we have any oral communication? No oral communication.",
+        "intro_words": "Do we have any oral communication? No oral communication. Thank you.",
         "status": "found"
       },
       {
         "item": 11,
-        "intro_words": "And item 11. School. Yeah. So 9.3. Approval of proposal for the",
+        "intro_words": "Closed Session 5:30 p.m. (Closed to the Public)",
+        "status": "not_applicable"
+      },
+      {
+        "item": 12,
+        "intro_words": "The report and close session, it's the board anonymously approved a settlement",
         "status": "found"
       },
       {
-        "item": "11.1",
-        "intro_words": "So again, moving to 11.11.1 being Hoover and Henry Ford school",
+        "item": "study_session_dyslexia",
+        "intro_words": "moving on to our study session discussion on dyslexia. So, good evening",
         "status": "found"
       },
       {
-        "item": "12.1",
-        "intro_words": "So moving to item 12 for discussion. 12.1 being first reading",
+        "item": "11.1_Hoover",
+        "intro_words": "So 11.11.1 being Hoover and Henry Ford school presentations for the 2324 school year.",
         "status": "found"
       },
       {
-        "item": "12.2",
-        "intro_words": "So with that we could move on to 12.2. Again, First Reading",
+        "item": "11.2_Henry_Ford",
+        "intro_words": "Next. Okay, so next we have Henry 14, Ms. Knopf, and Hema.",
         "status": "found"
       },
       {
-        "item": "12.3",
+        "item": "12.1_Homeless",
+        "intro_words": "So moving to item 12 for discussion. 12.1 being first reading and discussion",
+        "status": "found"
+      },
+      {
+        "item": "12.2_Foster_Youth",
+        "intro_words": "we could move on to 12.2. Again, First Reading and Discussion of Foreign Policy",
+        "status": "found"
+      },
+      {
+        "item": "12.3_Parent_Involvement",
         "intro_words": "moving on to 12.3, which is BP and AR 6020 parent involvement.",
         "status": "found"
       },
       {
-        "item": "12.4",
-        "intro_words": "And moving on to 12.4, first reading and discussion of BP and AR6171",
+        "item": "12.4_Title1",
+        "intro_words": "And moving on to 12.4, first reading and discussion of BP and AR6171 Title 1",
         "status": "found"
       },
       {
-        "item": "12.5",
+        "item": "12.5_Student_Technology",
         "intro_words": "So with that 12.5 first reading of BP 6163.4 student use of technology.",
         "status": "found"
       },
       {
-        "item": "12.6",
+        "item": "12.6_Suspension",
         "intro_words": "Moving on to 12.6 first reading and discussion of board policy. NAR 5144.1",
         "status": "found"
       },
       {
-        "item": 13,
-        "intro_words": "And with that, it is 9:03. Okay, great. Okay, great. Yeah. Okay,",
+        "item": "13_Consent",
+        "intro_words": "And so moving to item 13, consent items. If there are no questions",
         "status": "found"
       },
       {
-        "item": "14.1",
+        "item": "14.1_Preschool",
         "intro_words": "And moving on to action items. 14.1 is adoption of resolution number five",
         "status": "found"
       },
       {
-        "item": "14.2",
+        "item": "14.2_Meeting_Date",
         "intro_words": "14.2 Adoption of annual organizational meeting date set for December 6, 2023",
         "status": "found"
       },
       {
-        "item": 15,
+        "item": "15_Board_Report",
         "intro_words": "Okay, so now on to board and superintendent report. I can go.",
         "status": "found"
       },
       {
-        "item": "16.1",
-        "intro_words": "Okay, so moving on to item 16.1, information on San Mateo county investment",
+        "item": "16.1_Investment",
+        "intro_words": "Okay, so moving on to item 16.1, information on San Mateo county investment fund.",
         "status": "found"
       },
       {
-        "item": 17,
-        "intro_words": "And moving on to corresponding correspondence. Yeah, I got a correspondence",
+        "item": "17_Correspondence",
+        "intro_words": "And moving on to corresponding correspondence. Yeah, I got a correspondence from.",
         "status": "found"
       },
       {
-        "item": 18,
-        "intro_words": "Okay, so moving on to item 18. Other business possible other business",
+        "item": "18_Other_Business",
+        "intro_words": "And moving on to item 18. Other business possible other business suggested items",
         "status": "found"
+      },
+      {
+        "item": "13_Adjournment",
+        "intro_words": "not explicitly marked but meeting concluded",
+        "status": "not_found"
       }
     ]
   },
@@ -141,36 +166,33 @@
         "timestamp": "00:00:07",
         "timestampSeconds": 7
       },
-      null,
       {
         "timestamp": "00:00:07",
         "timestampSeconds": 7
       },
+      null,
       {
         "timestamp": "01:10:10",
         "timestampSeconds": 4210
       },
-      {
-        "timestamp": "01:09:00",
-        "timestampSeconds": 4140
-      },
       null,
+      {
+        "timestamp": "01:10:41",
+        "timestampSeconds": 4241
+      },
       null,
       {
         "timestamp": "01:11:15",
         "timestampSeconds": 4275
       },
       null,
-      {
-        "timestamp": "01:11:26",
-        "timestampSeconds": 4286
-      },
+      null,
       null,
       null,
       null
     ]
   },
-  "cachedAt": "2026-12-15T06:17:02.832Z",
+  "cachedAt": "2026-12-15T18:15:32.105Z",
   "inputTokens": 37863,
-  "outputTokens": 1178
+  "outputTokens": 1510
 }

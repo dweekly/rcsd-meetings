@@ -21,23 +21,23 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Item 13.1 (Recognition of Classified Employees) was moved from its original position to before oral communication. Additionally, Bond Program Consent Items (6.1) were moved to action items, with 6.2 and 6.3 also moved to action.",
+    "agenda_changes": "Item 13.1 (Recognition of Classified Employees) moved from later in agenda to immediately before oral communication, then moved back to before oral communication. Item 6.1 (Approval of Bond Program Consent Items) moved from consent to action due to public comments received. Items 6.2 and 6.3 moved to action items.",
     "consent_vote_words": "All those in favor? Aye.",
     "items": [
       {
         "item": 1,
-        "intro_words": "Great. Good evening, everyone. Roll call, please.",
+        "intro_words": "Great. Good evening, everyone. Roll call, please. Evelyn.",
         "status": "found"
       },
       {
         "item": 2,
-        "intro_words": "Great. Good evening, everyone. Roll call, please.",
-        "status": "consent_bundle"
+        "intro_words": "Trustee Weekley. Present. Trustee McEvoy. Present. Trustee Wells.",
+        "status": "found"
       },
       {
         "item": 3,
-        "intro_words": "Great. Good evening, everyone. Roll call, please.",
-        "status": "consent_bundle"
+        "intro_words": "Thank you. Next item is 1.2 reported on closed session.",
+        "status": "found"
       },
       {
         "item": 4,
@@ -50,64 +50,44 @@
         "status": "found"
       },
       {
-        "item": 6,
-        "intro_words": "And are there any changes to the agenda? Yes, I was hoping",
-        "status": "consent_bundle"
-      },
-      {
-        "item": 7,
-        "intro_words": "With that, if there's no other changes to the agenda, can I please",
+        "item": 13.1,
+        "intro_words": "Okay, so item 13.1 has been moved up to oral communication.",
         "status": "found"
       },
       {
-        "item": 8,
-        "intro_words": "With that, if there's no other changes to the agenda, can I please",
-        "status": "consent_bundle"
+        "item": "8.1",
+        "intro_words": "Okay, so item 8, school and community reports. 8.1.",
+        "status": "found"
+      },
+      {
+        "item": "8.1_Henry_Ford",
+        "intro_words": "Great. So I know it's been a long day, but I just",
+        "status": "found"
+      },
+      {
+        "item": "Mental_Health",
+        "intro_words": "All right, we're gonna take a Five minute break.",
+        "status": "found"
       },
       {
         "item": 9,
-        "intro_words": "Okay, so item 13.1 has been moved up to oral communication. And this",
+        "intro_words": "All right. Thank you so much. And then I think we should",
         "status": "found"
       },
       {
-        "item": 10,
-        "intro_words": "Okay, so item 13.1 has been moved up to oral communication. And this",
-        "status": "consent_bundle"
-      },
-      {
-        "item": 11,
-        "intro_words": "pulled from the agenda",
-        "status": "pulled"
-      },
-      {
-        "item": 12,
-        "intro_words": "And then bond program action items 7.1, approval of measure T final",
+        "item": "11.1",
+        "intro_words": "And action. Item 11.1, approval of recruitment incentive stipend",
         "status": "found"
       },
       {
-        "item": 13,
-        "intro_words": "Conference with Labor Negotiators (§54957.6) Agency designated representative: Wendy Kelly Employee organization: RCTA",
+        "item": "11.2",
+        "intro_words": "Next. Item 11.2, Adoption of Resolution 32 authorizing the establishment",
         "status": "found"
       },
       {
-        "item": 14,
-        "intro_words": "Conference with Labor Negotiators (§54957.6) Agency designated representative: Wendy Kelly Employee organization: CSEA",
+        "item": "12_Reports",
+        "intro_words": "More super and superintendent reports. Wait, I'll go.",
         "status": "found"
-      },
-      {
-        "item": 15,
-        "intro_words": "RCAA Negotiations Update with District Representative, Superintendent Baker, (§54957.6)",
-        "status": "found"
-      },
-      {
-        "item": 16,
-        "intro_words": "Great. So I know it's been a long day, but I just want to say",
-        "status": "found"
-      },
-      {
-        "item": 17,
-        "intro_words": "Great. So I know it's been a long day, but I just want to say",
-        "status": "consent_bundle"
       }
     ]
   },
@@ -119,14 +99,12 @@
         "timestampSeconds": 5
       },
       {
-        "timestamp": "00:02:48",
-        "timestampSeconds": 168,
-        "consent": true
+        "timestamp": "00:00:05",
+        "timestampSeconds": 5
       },
       {
-        "timestamp": "00:02:48",
-        "timestampSeconds": 168,
-        "consent": true
+        "timestamp": "00:00:05",
+        "timestampSeconds": 5
       },
       {
         "timestamp": "00:00:30",
@@ -136,49 +114,24 @@
         "timestamp": "00:01:35",
         "timestampSeconds": 95
       },
-      {
-        "timestamp": "00:02:48",
-        "timestampSeconds": 168,
-        "consent": true
-      },
-      {
-        "timestamp": "00:02:28",
-        "timestampSeconds": 148
-      },
-      {
-        "timestamp": "00:02:48",
-        "timestampSeconds": 168,
-        "consent": true
-      },
-      {
-        "timestamp": "00:02:23",
-        "timestampSeconds": 143
-      },
-      {
-        "timestamp": "00:02:48",
-        "timestampSeconds": 168,
-        "consent": true
-      },
-      null,
-      {
-        "timestamp": "00:16:30",
-        "timestampSeconds": 990
-      },
       null,
       null,
       null,
       {
-        "timestamp": "01:20:05",
-        "timestampSeconds": 4805
+        "timestamp": "01:22:58",
+        "timestampSeconds": 4978
       },
-      {
-        "timestamp": "00:02:48",
-        "timestampSeconds": 168,
-        "consent": true
-      }
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   },
-  "cachedAt": "2026-12-15T06:17:46.501Z",
+  "cachedAt": "2026-12-15T18:16:53.348Z",
   "inputTokens": 43596,
-  "outputTokens": 923
+  "outputTokens": 745
 }
