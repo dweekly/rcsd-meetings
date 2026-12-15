@@ -18,12 +18,12 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Two items pulled from agenda: 10.1 (pulled, to be discussed at future meeting), and 9.3 moved from consent to action with elaboration requested",
+    "agenda_changes": "Two changes to the posted agenda announced: 10.1 pulled (not to be discussed tonight, deferred to future meeting); 9.3 moved from consent to action for board discussion",
     "consent_vote_words": "I'll make a motion to approve. I'll second. All those in favor? Aye. Thank you.",
     "items": [
       {
         "item": 1,
-        "intro_words": "Thank you. Good evening, everyone. Welcome to another Redwood City School District study",
+        "intro_words": "Call to Order",
         "status": "found"
       },
       {
@@ -33,102 +33,52 @@
       },
       {
         "item": 3,
-        "intro_words": "Welcome. Thank you. Good evening, everyone. Welcome to another Redwood City School District study",
-        "status": "found"
+        "intro_words": "Welcome",
+        "status": "not_found"
       },
       {
         "item": 4,
-        "intro_words": "Welcome by the School Board President, Cecilia Marquez. Good evening, everyone. Welcome to another",
+        "intro_words": "Thank you. Good evening, everyone. Welcome to another Redwood City",
         "status": "found"
       },
       {
         "item": 5,
-        "intro_words": "Changes to the Agenda. Yes, It is going to be 10.1. We are",
+        "intro_words": "Are there any changes to the agenda? Yes, It is going to be 10.1.",
         "status": "found"
       },
       {
         "item": 6,
-        "intro_words": "Additions, Deletions, or Modifications to the Agenda. And Mr. Weekly, I believe there",
-        "status": "found"
-      },
-      {
-        "item": 7,
-        "intro_words": "Approval of the Agenda. Does somebody want to make a motion to approve?",
-        "status": "found"
-      },
-      {
-        "item": 8,
-        "intro_words": "Approval of the Agenda. Does somebody want to make a motion to approve?",
-        "status": "found"
+        "intro_words": "Approval of the Agenda",
+        "status": "not_found_as_separate"
       },
       {
         "item": 9,
-        "intro_words": "Oral Communication on Closed Session Items Only. And with that, do we have",
-        "status": "found"
-      },
-      {
-        "item": 10,
-        "intro_words": "public comment related to a Closed Session item, please post it on the",
+        "intro_words": "And do we have any oral communication? No oral communication.",
         "status": "found"
       },
       {
         "item": 11,
-        "intro_words": "Closed Session 5:30 p.m. The report and close session, it's the board",
-        "status": "found"
-      },
-      {
-        "item": 12,
-        "intro_words": "CONFERENCE WITH LEGAL COUNSEL—EXISTING LITIGATION. The report and close session, it's the board",
-        "status": "consent_bundle"
-      },
-      {
-        "item": 13,
-        "intro_words": "Adjournment. I'll make a motion to close out this part of the study",
-        "status": "found"
-      },
-      {
-        "item": 14,
-        "intro_words": "Adjourn the Meeting. I'll make a motion to close out this part of the study",
-        "status": "found"
-      },
-      {
-        "item": 15,
-        "intro_words": "moving on to our study session discussion on dyslexia. So, good evening, everyone,",
-        "status": "found"
-      },
-      {
-        "item": 16,
-        "intro_words": "And so we have four speakers cards for the dyslexia discussion. Did. Do you",
+        "intro_words": "And item 11. School. Yeah. So 9.3. Approval of proposal for the",
         "status": "found"
       },
       {
         "item": "11.1",
-        "intro_words": "moving to 11.11.1 being Hoover and Henry Ford school presentations for the 2324",
-        "status": "found"
-      },
-      {
-        "item": "11.1a",
-        "intro_words": "Good. Good afternoon. Good evening, everyone. Trustee, please. Dr. Baker, cabinet. Thank you",
-        "status": "found"
-      },
-      {
-        "item": "11.1b",
-        "intro_words": "Good evening. I'm Jennifer Knopf, the principal at Henry Ford. Hi, I'm",
+        "intro_words": "So again, moving to 11.11.1 being Hoover and Henry Ford school",
         "status": "found"
       },
       {
         "item": "12.1",
-        "intro_words": "moving to item 12 for discussion. 12.1 being first reading and discussion of",
+        "intro_words": "So moving to item 12 for discussion. 12.1 being first reading",
         "status": "found"
       },
       {
         "item": "12.2",
-        "intro_words": "we could move on to 12.2. Again, First Reading and Discussion of Foreign",
+        "intro_words": "So with that we could move on to 12.2. Again, First Reading",
         "status": "found"
       },
       {
         "item": "12.3",
-        "intro_words": "moving on to 12.3, which is BP and AR 6020 parent involvement. So",
+        "intro_words": "moving on to 12.3, which is BP and AR 6020 parent involvement.",
         "status": "found"
       },
       {
@@ -147,23 +97,38 @@
         "status": "found"
       },
       {
-        "item": "13",
-        "intro_words": "And with that, it is 9:03. Do we want to take a",
+        "item": 13,
+        "intro_words": "And with that, it is 9:03. Okay, great. Okay, great. Yeah. Okay,",
         "status": "found"
       },
       {
         "item": "14.1",
-        "intro_words": "Okay, great. Thank you. Yeah. And so moving to item 13, consent items.",
+        "intro_words": "And moving on to action items. 14.1 is adoption of resolution number five",
         "status": "found"
       },
       {
         "item": "14.2",
-        "intro_words": "14.2 Adoption of annual organizational meeting date set for December 6, 2023 at",
+        "intro_words": "14.2 Adoption of annual organizational meeting date set for December 6, 2023",
+        "status": "found"
+      },
+      {
+        "item": 15,
+        "intro_words": "Okay, so now on to board and superintendent report. I can go.",
         "status": "found"
       },
       {
         "item": "16.1",
-        "intro_words": "so moving on to item 16.1, information on San Mateo county investment fund.",
+        "intro_words": "Okay, so moving on to item 16.1, information on San Mateo county investment",
+        "status": "found"
+      },
+      {
+        "item": 17,
+        "intro_words": "And moving on to corresponding correspondence. Yeah, I got a correspondence",
+        "status": "found"
+      },
+      {
+        "item": 18,
+        "intro_words": "Okay, so moving on to item 18. Other business possible other business",
         "status": "found"
       }
     ]
@@ -171,48 +136,41 @@
   "result": {
     "videoId": "LPmyvuhgudA",
     "items": [
+      null,
+      {
+        "timestamp": "00:00:07",
+        "timestampSeconds": 7
+      },
+      null,
       {
         "timestamp": "00:00:07",
         "timestampSeconds": 7
       },
       {
-        "timestamp": "00:00:07",
-        "timestampSeconds": 7
+        "timestamp": "01:10:10",
+        "timestampSeconds": 4210
       },
       {
-        "timestamp": "01:10:00",
-        "timestampSeconds": 4200
-      },
-      null,
-      {
-        "timestamp": "01:09:55",
-        "timestampSeconds": 4195
-      },
-      {
-        "timestamp": "01:10:05",
-        "timestampSeconds": 4205
-      },
-      {
-        "timestamp": "03:04:44",
-        "timestampSeconds": 11084
-      },
-      {
-        "timestamp": "03:04:44",
-        "timestampSeconds": 11084
+        "timestamp": "01:09:00",
+        "timestampSeconds": 4140
       },
       null,
       null,
+      {
+        "timestamp": "01:11:15",
+        "timestampSeconds": 4275
+      },
       null,
       {
-        "timestamp": "03:03:46",
-        "timestampSeconds": 11026,
-        "consent": true
+        "timestamp": "01:11:26",
+        "timestampSeconds": 4286
       },
+      null,
       null,
       null
     ]
   },
-  "cachedAt": "2026-12-14T18:12:42.907Z",
+  "cachedAt": "2026-12-15T06:17:02.832Z",
   "inputTokens": 37863,
-  "outputTokens": 1607
+  "outputTokens": 1178
 }
