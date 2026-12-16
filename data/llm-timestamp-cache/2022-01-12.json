@@ -32,7 +32,12 @@
       },
       {
         "item": 3,
-        "intro_words": "Welcome, everybody. It's great to see you in person, although we're six feet apart, being cautious",
+        "intro_words": "Welcome, everybody. It's great to see you in person, although we're six feet apart,",
+        "status": "found"
+      },
+      {
+        "item": 4,
+        "intro_words": "Welcome, everybody. It's great to see you in person, although we're six feet apart,",
         "status": "found"
       },
       {
@@ -41,14 +46,29 @@
         "status": "found"
       },
       {
+        "item": 6,
+        "intro_words": "Are there any changes to the agenda this evening? I'd propose that we move the three measure U's.",
+        "status": "found"
+      },
+      {
         "item": 7,
-        "intro_words": "All those in favor? Aye. Ali, do we have any oral communication this Evening?",
+        "intro_words": "So that was Mike and Cecilia. All those in favor? Aye. Ali, do we have any oral communication this Evening?",
+        "status": "found"
+      },
+      {
+        "item": 8,
+        "intro_words": "So that was Mike and Cecilia. All those in favor? Aye. Ali, do we have any oral communication this Evening?",
         "status": "found"
       },
       {
         "item": 9,
-        "intro_words": "Moving right along to the bond program consent items. Recommendation regarding approval of bundle program consent items.",
-        "status": "consent_bundle"
+        "intro_words": "Ali, do we have any oral communication this Evening? We have three speakers cards, but they are for our discussion item 8.1.",
+        "status": "found"
+      },
+      {
+        "item": 10,
+        "intro_words": "If you have public comment related to a study session item, please post it on:",
+        "status": "found"
       },
       {
         "item": 11,
@@ -57,7 +77,12 @@
       },
       {
         "item": 12,
-        "intro_words": "8.2 First Reading and Discussion of Board Policy 1240 Volunteer Assistance. Thank you.",
+        "intro_words": "12.1. The quarterly Williams Report. Do we have any questions or comments on that?",
+        "status": "found"
+      },
+      {
+        "item": 13,
+        "intro_words": "Can we have a motion to adjourn? So moved. Second. All in favor? Aye.",
         "status": "found"
       }
     ]
@@ -74,24 +99,32 @@
         "timestampSeconds": 16
       },
       {
-        "timestamp": "00:00:00",
-        "timestampSeconds": 0
+        "timestamp": "00:00:46",
+        "timestampSeconds": 46
       },
-      null,
       {
         "timestamp": "00:00:46",
         "timestampSeconds": 46
       },
-      null,
       {
-        "timestamp": "00:01:48",
-        "timestampSeconds": 108
+        "timestamp": "00:00:46",
+        "timestampSeconds": 46
       },
-      null,
       {
-        "timestamp": "00:02:22",
-        "timestampSeconds": 142,
-        "consent": true
+        "timestamp": "00:00:46",
+        "timestampSeconds": 46
+      },
+      {
+        "timestamp": "00:01:22",
+        "timestampSeconds": 82
+      },
+      {
+        "timestamp": "00:01:22",
+        "timestampSeconds": 82
+      },
+      {
+        "timestamp": "00:01:42",
+        "timestampSeconds": 102
       },
       null,
       {
@@ -99,13 +132,16 @@
         "timestampSeconds": 276
       },
       {
-        "timestamp": "00:50:20",
-        "timestampSeconds": 3020
+        "timestamp": "00:04:26",
+        "timestampSeconds": 266
       },
-      null
+      {
+        "timestamp": "00:03:38",
+        "timestampSeconds": 218
+      }
     ]
   },
-  "cachedAt": "2026-12-16T06:15:08.149Z",
+  "cachedAt": "2026-12-16T18:12:59.889Z",
   "inputTokens": 18781,
-  "outputTokens": 509
+  "outputTokens": 781
 }
