@@ -21,23 +21,23 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Item 13.1 (Recognition of Classified Employees) moved from later in agenda to immediately before oral communication, then moved back to before oral communication. Item 6.1 (Approval of Bond Program Consent Items) moved from consent to action due to public comments received. Items 6.2 and 6.3 moved to action items.",
+    "agenda_changes": "Item 13.1 (Recognition of classified employees) was moved from its posted position to before oral communication. Additionally, Item 6.1 (Approval of bond program consent items) was moved to action items, and Items 6.2 and 6.3 were also moved to action items to allow for public comment.",
     "consent_vote_words": "All those in favor? Aye.",
     "items": [
       {
         "item": 1,
-        "intro_words": "Great. Good evening, everyone. Roll call, please. Evelyn.",
+        "intro_words": "Great. Good evening, everyone. Roll call, please.",
         "status": "found"
       },
       {
         "item": 2,
-        "intro_words": "Trustee Weekley. Present. Trustee McEvoy. Present. Trustee Wells.",
-        "status": "found"
+        "intro_words": "Great. Good evening, everyone. Roll call, please.",
+        "status": "consent_bundle"
       },
       {
         "item": 3,
-        "intro_words": "Thank you. Next item is 1.2 reported on closed session.",
-        "status": "found"
+        "intro_words": "Great. Good evening, everyone. Roll call, please.",
+        "status": "consent_bundle"
       },
       {
         "item": 4,
@@ -46,48 +46,62 @@
       },
       {
         "item": 5,
-        "intro_words": "And are there any changes to the agenda? Yes, I was hoping",
+        "intro_words": "And are there any changes to the agenda?",
         "status": "found"
       },
       {
-        "item": 13.1,
+        "item": 6,
+        "intro_words": "And are there any changes to the agenda?",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 7,
+        "intro_words": "With that, if there's no other changes to the agenda, can I please get a motion",
+        "status": "found"
+      },
+      {
+        "item": 8,
+        "intro_words": "With that, if there's no other changes to the agenda, can I please get a motion",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 9,
         "intro_words": "Okay, so item 13.1 has been moved up to oral communication.",
         "status": "found"
       },
       {
-        "item": "8.1",
-        "intro_words": "Okay, so item 8, school and community reports. 8.1.",
+        "item": 10,
+        "intro_words": "Thank you. Okay. And with that everything under the bond program consent items was moved under action.",
         "status": "found"
       },
       {
-        "item": "8.1_Henry_Ford",
-        "intro_words": "Great. So I know it's been a long day, but I just",
+        "item": 11,
+        "intro_words": "Great with that then. Item 6.2, Approval of Measure T bond program tracking list of items under",
         "status": "found"
       },
       {
-        "item": "Mental_Health",
-        "intro_words": "All right, we're gonna take a Five minute break.",
+        "item": 12,
+        "intro_words": "And then bond program action items 7.1, approval of measure T final projects list.",
         "status": "found"
       },
       {
-        "item": 9,
-        "intro_words": "All right. Thank you so much. And then I think we should",
+        "item": 13,
+        "intro_words": "7.2. Approval of amendment number two to the Program Management Services Agreement with RGMK.",
         "status": "found"
       },
       {
-        "item": "11.1",
-        "intro_words": "And action. Item 11.1, approval of recruitment incentive stipend",
+        "item": 14,
+        "intro_words": "Great. I appreciate the comments. And for sure, our GMK and all your staff, for all your knowledge",
         "status": "found"
       },
       {
-        "item": "11.2",
-        "intro_words": "Next. Item 11.2, Adoption of Resolution 32 authorizing the establishment",
+        "item": 15,
+        "intro_words": "Okay, so item 8, school and community reports. 8.1. School plans for student achievement reports",
         "status": "found"
       },
       {
-        "item": "12_Reports",
-        "intro_words": "More super and superintendent reports. Wait, I'll go.",
-        "status": "found"
+        "item": 16,
+        "intro_words": "pulled"
       }
     ]
   },
@@ -99,12 +113,14 @@
         "timestampSeconds": 5
       },
       {
-        "timestamp": "00:00:05",
-        "timestampSeconds": 5
+        "timestamp": "00:02:48",
+        "timestampSeconds": 168,
+        "consent": true
       },
       {
-        "timestamp": "00:00:05",
-        "timestampSeconds": 5
+        "timestamp": "00:02:48",
+        "timestampSeconds": 168,
+        "consent": true
       },
       {
         "timestamp": "00:00:30",
@@ -114,24 +130,53 @@
         "timestamp": "00:01:35",
         "timestampSeconds": 95
       },
-      null,
-      null,
-      null,
       {
-        "timestamp": "01:22:58",
-        "timestampSeconds": 4978
+        "timestamp": "00:02:48",
+        "timestampSeconds": 168,
+        "consent": true
       },
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      {
+        "timestamp": "00:02:23",
+        "timestampSeconds": 143
+      },
+      {
+        "timestamp": "00:02:48",
+        "timestampSeconds": 168,
+        "consent": true
+      },
+      {
+        "timestamp": "00:02:23",
+        "timestampSeconds": 143
+      },
+      {
+        "timestamp": "00:12:48",
+        "timestampSeconds": 768
+      },
+      {
+        "timestamp": "00:12:58",
+        "timestampSeconds": 778
+      },
+      {
+        "timestamp": "00:16:30",
+        "timestampSeconds": 990
+      },
+      {
+        "timestamp": "00:17:44",
+        "timestampSeconds": 1064
+      },
+      {
+        "timestamp": "00:19:56",
+        "timestampSeconds": 1196
+      },
+      {
+        "timestamp": "00:20:22",
+        "timestampSeconds": 1222
+      },
       null,
       null
     ]
   },
-  "cachedAt": "2026-12-15T18:16:53.348Z",
+  "cachedAt": "2026-12-16T06:14:08.766Z",
   "inputTokens": 43596,
-  "outputTokens": 745
+  "outputTokens": 865
 }
