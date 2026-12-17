@@ -18,137 +18,87 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Two changes announced during approval of agenda: (1) Item 10.1 pulled from agenda - will not be discussed tonight, to be brought forward at another time; (2) Item 9.3 moved from consent to action for board discussion",
+    "agenda_changes": "Two changes to the posted agenda announced: Item 10.1 pulled (not to be discussed tonight, deferred to future meeting); Item 9.3 moved from consent to action",
     "consent_vote_words": "I'll make a motion to approve. I'll second. All those in favor? Aye.",
     "items": [
       {
         "item": 1,
-        "intro_words": "Thank you. Good evening, everyone. Welcome to another Redwood City School District study session.",
-        "status": "found"
+        "intro_words": "Call to Order",
+        "status": "not_found_in_transcript"
       },
       {
         "item": 2,
-        "intro_words": "Trustee Weekley. Present. Trustee McAvoy. Present. Trustee Wild. Here.",
+        "intro_words": "Trustee Weekley. Present. Trustee McAvoy. Present.",
         "status": "found"
       },
       {
         "item": 3,
-        "intro_words": "Thank you. Good evening, everyone. Welcome to another Redwood City School District study session.",
-        "status": "consent_bundle"
+        "intro_words": "Welcome to another Redwood City School District study session.",
+        "status": "found"
       },
       {
         "item": 4,
-        "intro_words": "Thank you. Good evening, everyone. Welcome to another Redwood City School District study session.",
-        "status": "consent_bundle"
+        "intro_words": "Welcome by the School Board President, Cecilia Marquez",
+        "status": "found"
       },
       {
         "item": 5,
-        "intro_words": "And with that, is there any oral communication? We have four speakers cards for the dyslexia discussion.",
+        "intro_words": "Are there any changes to the agenda? Yes, It is going to be 10.1.",
         "status": "found"
       },
       {
         "item": 6,
-        "intro_words": "And with that, is there any oral communication? We have four speakers cards for the dyslexia discussion.",
-        "status": "consent_bundle"
+        "intro_words": "not applicable - covered under item 5",
+        "status": "combined_with_item_5"
       },
       {
         "item": 7,
-        "intro_words": "Thank you. Good evening, everyone. Welcome to another Redwood City School District study session.",
-        "status": "consent_bundle"
-      },
-      {
-        "item": 9,
-        "intro_words": "And with that, moving on to our study session discussion on dyslexia. So, good evening, everyone, and before we begin this study session",
+        "intro_words": "And with that, does somebody want to make a motion to approve?",
         "status": "found"
       },
       {
+        "item": 8,
+        "intro_words": "not applicable - duplicate of item 7",
+        "status": "duplicate"
+      },
+      {
+        "item": 9,
+        "intro_words": "Do we have any oral communication? No oral communication.",
+        "status": "found"
+      },
+      {
+        "item": 10,
+        "intro_words": "not applicable - informational item",
+        "status": "not_applicable"
+      },
+      {
         "item": 11,
-        "intro_words": "Good evening everyone. Evelyn, can you please do roll call? Trustee weekly. Present.",
+        "intro_words": "And with that, moving on to bond program consent Items, again with 9.3.",
         "status": "found"
       },
       {
         "item": 12,
-        "intro_words": "The report and close session, it's the board anonymously approved a settlement agreement in OAH.",
-        "status": "found"
+        "intro_words": "not applicable - closed session, no verbatim sequence in transcript",
+        "status": "closed_session_not_found"
+      },
+      {
+        "item": 13,
+        "intro_words": "Adjournment",
+        "status": "not_found_in_transcript"
+      },
+      {
+        "item": 14,
+        "intro_words": "not applicable - duplicate of item 13",
+        "status": "duplicate"
       },
       {
         "item": "11.1",
-        "intro_words": "So, again, moving to 11.11.1 being Hoover and Henry Ford school presentations for the 2324 school year.",
-        "status": "found"
-      },
-      {
-        "item": "11.1 Hoover",
-        "intro_words": "And I forgot my speech, so I'll just do it for my. My. My mind. Good afternoon. Good evening, everyone.",
-        "status": "found"
-      },
-      {
-        "item": "11.1 Henry Ford",
-        "intro_words": "Okay, so next we have Henry 14, Ms. Knopf, and Hema. All right, so good evening.",
+        "intro_words": "So again, moving to 11.11.1 being Hoover and Henry Ford school presentations",
         "status": "found"
       },
       {
         "item": "12.1",
-        "intro_words": "So moving to item 12 for discussion. 12.1 being first reading and discussion of board policy and Administrative Regulation 6173",
-        "status": "found"
-      },
-      {
-        "item": "12.2",
-        "intro_words": "Well, we can, why don't, we can talk about it as a board policy committee and also taking in the input, what you said about staff and. Well, it's good to have everybody engaged in policy. Well, thank you. So with that we could move on to 12.2.",
-        "status": "found"
-      },
-      {
-        "item": "12.3",
-        "intro_words": "So with that, moving on to 12.3, which is BP and AR 6020 parent involvement.",
-        "status": "found"
-      },
-      {
-        "item": "12.4",
-        "intro_words": "And moving on to 12.4, first reading and discussion of BP and AR6171 Title 1 programs.",
-        "status": "found"
-      },
-      {
-        "item": "12.5",
-        "intro_words": "So with that 12.5 first reading of BP 6163.4 student use of technology.",
-        "status": "found"
-      },
-      {
-        "item": "12.6",
-        "intro_words": "Moving on to 12.6 first reading and discussion of board policy. NAR 5144.1 Suspension and expulsion due process.",
-        "status": "found"
-      },
-      {
-        "item": 13,
-        "intro_words": "Okay, great. Thank you. Yeah. And so moving to item 13, consent items.",
-        "status": "found"
-      },
-      {
-        "item": "14.1",
-        "intro_words": "And moving on to action items. 14.1 is adoption of resolution number five to approve continued funding application",
-        "status": "found"
-      },
-      {
-        "item": "14.2",
-        "intro_words": "Thank you. 14.2 Adoption of annual organizational meeting date set for December 6, 2023 at 7:00pm.",
-        "status": "found"
-      },
-      {
-        "item": "15",
-        "intro_words": "Okay, so now on to board and superintendent report. I can go.",
-        "status": "found"
-      },
-      {
-        "item": "16.1",
-        "intro_words": "Okay, so moving on to item 16.1, information on San Mateo county investment fund.",
-        "status": "found"
-      },
-      {
-        "item": 17,
-        "intro_words": "Okay, so moving on to corresponding correspondence. Yeah, I got a correspondence from.",
-        "status": "found"
-      },
-      {
-        "item": 18,
-        "intro_words": "Okay. With that, moving on to item 18. Other business possible other business suggested items for future agendas.",
+        "intro_words": "So with that we could move on to 12.2. Again, First Reading and Discussion",
         "status": "found"
       }
     ]
@@ -156,6 +106,7 @@
   "result": {
     "videoId": "LPmyvuhgudA",
     "items": [
+      null,
       {
         "timestamp": "00:00:07",
         "timestampSeconds": 7
@@ -164,52 +115,32 @@
         "timestamp": "00:00:07",
         "timestampSeconds": 7
       },
+      null,
       {
-        "timestamp": "01:01:20",
-        "timestampSeconds": 3680,
-        "consent": true
-      },
-      {
-        "timestamp": "01:01:20",
-        "timestampSeconds": 3680,
-        "consent": true
-      },
-      {
-        "timestamp": "00:00:49",
-        "timestampSeconds": 49
-      },
-      {
-        "timestamp": "01:01:20",
-        "timestampSeconds": 3680,
-        "consent": true
-      },
-      {
-        "timestamp": "01:01:20",
-        "timestampSeconds": 3680,
-        "consent": true
+        "timestamp": "01:10:10",
+        "timestampSeconds": 4210
       },
       null,
       {
-        "timestamp": "00:00:49",
-        "timestampSeconds": 49
+        "timestamp": "01:10:41",
+        "timestampSeconds": 4241
       },
       null,
       {
-        "timestamp": "01:01:53",
-        "timestampSeconds": 3713
+        "timestamp": "01:11:15",
+        "timestampSeconds": 4275
       },
+      null,
       {
-        "timestamp": "01:08:20",
-        "timestampSeconds": 4100
+        "timestamp": "01:11:15",
+        "timestampSeconds": 4275
       },
-      {
-        "timestamp": "03:03:30",
-        "timestampSeconds": 11010
-      },
+      null,
+      null,
       null
     ]
   },
-  "cachedAt": "2026-12-16T18:11:01.889Z",
+  "cachedAt": "2026-12-17T06:13:09.960Z",
   "inputTokens": 37863,
-  "outputTokens": 1605
+  "outputTokens": 817
 }
