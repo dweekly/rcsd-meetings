@@ -18,8 +18,8 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "No formal changes to agenda announced during 'Changes to the Agenda' section. President Marquez asked 'are there any changes to the agenda having here?' and received no response before proceeding to consent items.",
-    "consent_vote_words": "can I please get a motion to approve the consent bond program? I'll move to approve second. All those in favor?",
+    "agenda_changes": "No formal agenda changes announced during 'Changes to the Agenda' section. President Márquez asked 'are there any changes to the agenda having here?' and received no response. Agenda proceeded as posted.",
+    "consent_vote_words": "can I please get a motion to approve the consent bond program? I'll move to approve second. All those in favor? Aye.",
     "items": [
       {
         "item": 1,
@@ -28,18 +28,18 @@
       },
       {
         "item": 2,
-        "intro_words": "Roll call, please. Trustee Weekley? Present. Trustee McAvoy? Present.",
+        "intro_words": "Trustee Weekley? Present. Trustee McAvoy? Present. Trustee Wells?",
         "status": "found"
       },
       {
         "item": 3,
-        "intro_words": "Again. Welcome, everyone, to another Redwood City School District board meeting.",
+        "intro_words": "Again. Welcome, everyone, to another Redwood City School District board",
         "status": "found"
       },
       {
         "item": 4,
-        "intro_words": "Again. Welcome, everyone, to another Redwood City School District board meeting.",
-        "status": "found"
+        "intro_words": "Again. Welcome, everyone, to another Redwood City School District board",
+        "status": "consent_bundle"
       },
       {
         "item": 5,
@@ -49,32 +49,32 @@
       {
         "item": 6,
         "intro_words": "And are there any changes to the agenda having here?",
-        "status": "found"
+        "status": "consent_bundle"
       },
       {
         "item": 7,
-        "intro_words": "Can I please get a motion to approve the agenda? So moved. Seconded.",
+        "intro_words": "Can I please get a motion to approve the agenda?",
         "status": "found"
       },
       {
         "item": 8,
-        "intro_words": "Can I please get a motion to approve the agenda? So moved. Seconded.",
-        "status": "found"
+        "intro_words": "Can I please get a motion to approve the agenda?",
+        "status": "consent_bundle"
       },
       {
         "item": 9,
-        "intro_words": "Do we have any oral communication? No oral communication. Great. Thank you.",
+        "intro_words": "Do we have any oral communication? No oral communication. Great.",
         "status": "found"
       },
       {
         "item": 10,
-        "intro_words": "Do we have any oral communication? No oral communication. Great. Thank you.",
-        "status": "found"
+        "intro_words": "Do we have any oral communication? No oral communication. Great.",
+        "status": "consent_bundle"
       },
       {
         "item": 11,
         "intro_words": "Moving along to board program consent items 6.1. Approval of.",
-        "status": "consent_bundle"
+        "status": "found"
       },
       {
         "item": 12,
@@ -83,13 +83,13 @@
       },
       {
         "item": 13,
-        "intro_words": "I would like to adjourn the meeting and honor a woman's month.",
+        "intro_words": "Thank you, guys. Thank you. Item seven, we don't have any",
         "status": "found"
       },
       {
         "item": 14,
-        "intro_words": "I would like to adjourn the meeting and honor a woman's month.",
-        "status": "found"
+        "intro_words": "Thank you, guys. Thank you. Item seven, we don't have any",
+        "status": "consent_bundle"
       }
     ]
   },
@@ -109,12 +109,9 @@
         "timestampSeconds": 5
       },
       {
-        "timestamp": "00:00:05",
-        "timestampSeconds": 5
-      },
-      {
-        "timestamp": "00:01:09",
-        "timestampSeconds": 69
+        "timestamp": "00:01:19",
+        "timestampSeconds": 79,
+        "consent": true
       },
       {
         "timestamp": "00:01:09",
@@ -122,15 +119,17 @@
       },
       {
         "timestamp": "00:01:19",
-        "timestampSeconds": 79
+        "timestampSeconds": 79,
+        "consent": true
       },
       {
         "timestamp": "00:01:19",
         "timestampSeconds": 79
       },
       {
-        "timestamp": "00:01:14",
-        "timestampSeconds": 74
+        "timestamp": "00:01:19",
+        "timestampSeconds": 79,
+        "consent": true
       },
       {
         "timestamp": "00:01:14",
@@ -142,21 +141,26 @@
         "consent": true
       },
       {
+        "timestamp": "00:01:33",
+        "timestampSeconds": 93
+      },
+      {
         "timestamp": "00:01:19",
         "timestampSeconds": 79,
         "consent": true
       },
       {
-        "timestamp": "02:17:50",
-        "timestampSeconds": 8270
+        "timestamp": "00:01:58",
+        "timestampSeconds": 118
       },
       {
-        "timestamp": "02:17:50",
-        "timestampSeconds": 8270
+        "timestamp": "00:01:19",
+        "timestampSeconds": 79,
+        "consent": true
       }
     ]
   },
-  "cachedAt": "2026-12-17T06:14:17.540Z",
+  "cachedAt": "2026-12-17T18:14:32.909Z",
   "inputTokens": 27924,
-  "outputTokens": 761
+  "outputTokens": 756
 }

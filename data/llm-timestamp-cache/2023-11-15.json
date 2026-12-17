@@ -18,87 +18,307 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "Two changes to the posted agenda announced: Item 10.1 pulled (not to be discussed tonight, deferred to future meeting); Item 9.3 moved from consent to action",
-    "consent_vote_words": "I'll make a motion to approve. I'll second. All those in favor? Aye.",
+    "agenda_changes": "Two changes announced: (1) Item 10.1 pulled from agenda, to be discussed at a future meeting; (2) Item 9.3 moved from consent to action for discussion",
+    "consent_vote_words": "I'll make a motion to approve the agenda with the changes that we move 9.3 to action and that we, I guess, do not hold. Hold 10.1",
     "items": [
       {
         "item": 1,
         "intro_words": "Call to Order",
-        "status": "not_found_in_transcript"
+        "status": "not_found"
       },
       {
         "item": 2,
-        "intro_words": "Trustee Weekley. Present. Trustee McAvoy. Present.",
-        "status": "found"
+        "intro_words": "Roll Call",
+        "status": "not_found"
       },
       {
         "item": 3,
-        "intro_words": "Welcome to another Redwood City School District study session.",
+        "intro_words": "Trustee Weekley. Present. Trustee McAvoy. Present. Trustee Wild. Here.",
         "status": "found"
       },
       {
         "item": 4,
-        "intro_words": "Welcome by the School Board President, Cecilia Marquez",
+        "intro_words": "Thank you. Good evening, everyone. Welcome to another Redwood City School District study session.",
         "status": "found"
       },
       {
         "item": 5,
-        "intro_words": "Are there any changes to the agenda? Yes, It is going to be 10.1.",
+        "intro_words": "And with that, is there any oral communication? We have four speakers cards for the dyslexia discussion.",
         "status": "found"
-      },
-      {
-        "item": 6,
-        "intro_words": "not applicable - covered under item 5",
-        "status": "combined_with_item_5"
       },
       {
         "item": 7,
-        "intro_words": "And with that, does somebody want to make a motion to approve?",
+        "intro_words": "moving on to our study session discussion on dyslexia. So, good evening, everyone, and before we begin",
         "status": "found"
-      },
-      {
-        "item": 8,
-        "intro_words": "not applicable - duplicate of item 7",
-        "status": "duplicate"
-      },
-      {
-        "item": 9,
-        "intro_words": "Do we have any oral communication? No oral communication.",
-        "status": "found"
-      },
-      {
-        "item": 10,
-        "intro_words": "not applicable - informational item",
-        "status": "not_applicable"
       },
       {
         "item": 11,
-        "intro_words": "And with that, moving on to bond program consent Items, again with 9.3.",
+        "intro_words": "Good evening everyone. Evelyn, can you please do roll call? Trustee weekly. Present.",
         "status": "found"
       },
       {
         "item": 12,
-        "intro_words": "not applicable - closed session, no verbatim sequence in transcript",
-        "status": "closed_session_not_found"
-      },
-      {
-        "item": 13,
-        "intro_words": "Adjournment",
-        "status": "not_found_in_transcript"
-      },
-      {
-        "item": 14,
-        "intro_words": "not applicable - duplicate of item 13",
-        "status": "duplicate"
-      },
-      {
-        "item": "11.1",
-        "intro_words": "So again, moving to 11.11.1 being Hoover and Henry Ford school presentations",
+        "intro_words": "And with that, moving on just to the agenda really quick for those that need Spanish interpretations.",
         "status": "found"
       },
       {
-        "item": "12.1",
-        "intro_words": "So with that we could move on to 12.2. Again, First Reading and Discussion",
+        "item": 13,
+        "intro_words": "Are there any changes to the agenda? Yes, It is going to be 10.1.",
+        "status": "found"
+      },
+      {
+        "item": 14,
+        "intro_words": "And with that, does somebody want to make a motion to approve? Yeah, I'll make a motion to approve",
+        "status": "found"
+      },
+      {
+        "item": 15,
+        "intro_words": "And do we have any oral communication? No oral communication. Thank you.",
+        "status": "found"
+      },
+      {
+        "item": 16,
+        "intro_words": "And with that, moving on to bond program consent Items, again with 9.3.",
+        "status": "found"
+      },
+      {
+        "item": 17,
+        "intro_words": "And item 11. School. Yeah. So 9.3. Approval of proposal for the infrastructure of two",
+        "status": "found"
+      },
+      {
+        "item": 18,
+        "intro_words": "I'll move to approve. Second. All those in favor? I thank you. Thank you, guys.",
+        "status": "found"
+      },
+      {
+        "item": 19,
+        "intro_words": "And item 11. School. Yeah. So 9.3. Approval of proposal for the infrastructure of two video",
+        "status": "found"
+      },
+      {
+        "item": 20,
+        "intro_words": "Thank you, guys. Thank you. So again, moving to 11.11.1 being Hoover and Henry Ford school",
+        "status": "found"
+      },
+      {
+        "item": 21,
+        "intro_words": "So we want to welcome the Hoover team to the podium. I'm not sure if all of them",
+        "status": "found"
+      },
+      {
+        "item": 22,
+        "intro_words": "Good. Good afternoon. Good evening, everyone. Trustee, please. Dr. Baker, cabinet. Thank you very much",
+        "status": "found"
+      },
+      {
+        "item": 23,
+        "intro_words": "So we are going to begin to share information about our academics. We started the year with",
+        "status": "found"
+      },
+      {
+        "item": 24,
+        "intro_words": "Good evening trustees, Dr. Baker and cabinet members. I'm Mr. Fang. I am the new assistant principal",
+        "status": "found"
+      },
+      {
+        "item": 25,
+        "intro_words": "All right, so my name is John Michael Gomez. Good evening everyone. This is my second year",
+        "status": "found"
+      },
+      {
+        "item": 26,
+        "intro_words": "So like Mr. Gomez emphasizes student voices. We heard them and now we have a variety of",
+        "status": "found"
+      },
+      {
+        "item": 27,
+        "intro_words": "I'll go ahead and open it up for you guys to have any questions or comments.",
+        "status": "found"
+      },
+      {
+        "item": 28,
+        "intro_words": "All right, so good evening. President Marquez, Superintendent, Dr. Baker, board members, cabinet members, and all",
+        "status": "found"
+      },
+      {
+        "item": 29,
+        "intro_words": "All right, so we actually did our presentation last. Last year. And so I was like, guy,",
+        "status": "found"
+      },
+      {
+        "item": 30,
+        "intro_words": "Good evening. I'm just, I first want to say that I'm so happy to be part of Redwood",
+        "status": "found"
+      },
+      {
+        "item": 31,
+        "intro_words": "Okay, so next slide. Can I just say one? Sure, go ahead. Because it came up, I think",
+        "status": "found"
+      },
+      {
+        "item": 32,
+        "intro_words": "All right. I'm going to speak briefly about the goal setting conferences. The teachers at Henry",
+        "status": "found"
+      },
+      {
+        "item": 33,
+        "intro_words": "Hi everybody. I'm so excited to be here in my Henry Court blue, representing my team",
+        "status": "found"
+      },
+      {
+        "item": 34,
+        "intro_words": "Are we okay on time? This last one's short. Okay, so the last one is parent outreach.",
+        "status": "found"
+      },
+      {
+        "item": 35,
+        "intro_words": "Thank you so much. Go ahead. There's so much I loved in that presentation.",
+        "status": "found"
+      },
+      {
+        "item": 36,
+        "intro_words": "I think, too, it's the loss of instruction. Like, you know, we look at absenteeism. Teacher absences",
+        "status": "found"
+      },
+      {
+        "item": 37,
+        "intro_words": "Thank you, the staff, for being here. Where was I going to start? I don't even know.",
+        "status": "found"
+      },
+      {
+        "item": 38,
+        "intro_words": "I do not want to repeat what everyone said. I did want to just to touch base",
+        "status": "found"
+      },
+      {
+        "item": 39,
+        "intro_words": "Great. Thanks for the presentation. It was great to hear about Henry Ford and everything that's",
+        "status": "found"
+      },
+      {
+        "item": 40,
+        "intro_words": "I won't repeat what everybody said. I do want to say, obviously, thank you to all the",
+        "status": "found"
+      },
+      {
+        "item": 41,
+        "intro_words": "Jennifer and team, thanks so much. And we know it's a. It's a school night, so you're",
+        "status": "found"
+      },
+      {
+        "item": 42,
+        "intro_words": "I think Elisa's visiting tomorrow. Is tomorrow. Yeah, that's what I thought. You are. You want me",
+        "status": "found"
+      },
+      {
+        "item": 43,
+        "intro_words": "So moving to item 12 for discussion. 12.1 being first reading and discussion of board policy",
+        "status": "found"
+      },
+      {
+        "item": 44,
+        "intro_words": "Good evening. Well, we are here tonight with a variety of board policies and, and their",
+        "status": "found"
+      },
+      {
+        "item": 45,
+        "intro_words": "My only question was about the language, about the being able to use person first language",
+        "status": "found"
+      },
+      {
+        "item": 46,
+        "intro_words": "So in the future, is that what you're saying, when the board policies come through, it would",
+        "status": "found"
+      },
+      {
+        "item": 47,
+        "intro_words": "I will say one of the things that I personally am a little annoyed with with the requirements",
+        "status": "found"
+      },
+      {
+        "item": 48,
+        "intro_words": "No question. I mean i did have a question and the question was answered and it was are",
+        "status": "found"
+      },
+      {
+        "item": 49,
+        "intro_words": "We're talking about 12.2 now. And then parent involvement was the one with the questions.",
+        "status": "found"
+      },
+      {
+        "item": 50,
+        "intro_words": "Please know that for many years there has been a parent involvement policy. We use the word",
+        "status": "found"
+      },
+      {
+        "item": 51,
+        "intro_words": "Looks like none. Thank you again for all the responses. And moving on to 12.4, first reading",
+        "status": "found"
+      },
+      {
+        "item": 52,
+        "intro_words": "No, again, you know, just thanks for answering the questions. I think that was the big one",
+        "status": "found"
+      },
+      {
+        "item": 53,
+        "intro_words": "So with that 12.5 first reading of BP 6163.4 student use of technology. The primary change",
+        "status": "found"
+      },
+      {
+        "item": 54,
+        "intro_words": "And if there is no questions, Moving on to 12.6 first reading and discussion of board policy.",
+        "status": "found"
+      },
+      {
+        "item": 55,
+        "intro_words": "I'll just say that this one made me the most uncomfortable to read. I realize that we have",
+        "status": "found"
+      },
+      {
+        "item": 56,
+        "intro_words": "Okay. All right. Yep. Okay, great. Thank you. Yeah. And so moving to item 13, consent items.",
+        "status": "found"
+      },
+      {
+        "item": 57,
+        "intro_words": "And moving on to action items. 14.1 is adoption of resolution number five to approve continued",
+        "status": "found"
+      },
+      {
+        "item": 58,
+        "intro_words": "And with that, does somebody want to make a motion to approve? I'll move to approve.",
+        "status": "found"
+      },
+      {
+        "item": 59,
+        "intro_words": "14.2 Adoption of annual organizational meeting date set for December 6, 2023 at 7:00pm.",
+        "status": "found"
+      },
+      {
+        "item": 60,
+        "intro_words": "Okay, so now on to board and superintendent report. I can go. Just two things we had.",
+        "status": "found"
+      },
+      {
+        "item": 61,
+        "intro_words": "And moving on to item 16.1, information on San Mateo county investment fund. Are there any questions?",
+        "status": "found"
+      },
+      {
+        "item": 62,
+        "intro_words": "Yeah, I got a correspondence from. I don't know who all was on that email. A parent with",
+        "status": "found"
+      },
+      {
+        "item": 63,
+        "intro_words": "Okay, so moving on to item 18. Other business possible other business suggested items for future",
+        "status": "found"
+      },
+      {
+        "item": 64,
+        "intro_words": "Okay, so moving on to board meeting calendar. Are there any changes to the board meeting calendar?",
         "status": "found"
       }
     ]
@@ -107,6 +327,7 @@
     "videoId": "LPmyvuhgudA",
     "items": [
       null,
+      null,
       {
         "timestamp": "00:00:07",
         "timestampSeconds": 7
@@ -114,33 +335,38 @@
       {
         "timestamp": "00:00:07",
         "timestampSeconds": 7
+      },
+      {
+        "timestamp": "00:00:49",
+        "timestampSeconds": 49
       },
       null,
+      {
+        "timestamp": "00:00:59",
+        "timestampSeconds": 59
+      },
+      null,
+      null,
+      null,
+      {
+        "timestamp": "01:01:53",
+        "timestampSeconds": 3713
+      },
+      {
+        "timestamp": "01:08:25",
+        "timestampSeconds": 4105
+      },
       {
         "timestamp": "01:10:10",
         "timestampSeconds": 4210
       },
-      null,
       {
-        "timestamp": "01:10:41",
-        "timestampSeconds": 4241
-      },
-      null,
-      {
-        "timestamp": "01:11:15",
-        "timestampSeconds": 4275
-      },
-      null,
-      {
-        "timestamp": "01:11:15",
-        "timestampSeconds": 4275
-      },
-      null,
-      null,
-      null
+        "timestamp": "01:10:21",
+        "timestampSeconds": 4221
+      }
     ]
   },
-  "cachedAt": "2026-12-17T06:13:09.960Z",
+  "cachedAt": "2026-12-17T18:13:08.317Z",
   "inputTokens": 37863,
-  "outputTokens": 817
+  "outputTokens": 3253
 }
