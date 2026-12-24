@@ -206,6 +206,50 @@ describe('Stage 1 — Immediate RCSD Participation Utility & Unified ICS', () =>
   });
 });
 
+describe('Meeting detail pages — each page carries its own summary', () => {
+  const strip = (s) => s.replace(/<[^>]+>/g, '');
+  const decode = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
+    .replace(/&#0?39;/g, "'").replace(/&amp;/g, '&');
+
+  /** The summary a built page shows, and the one its Event structured data describes. */
+  function builtSummaries(prefix, pagePath) {
+    const html = readFileSync(resolve(ROOT, `docs/${prefix}/${pagePath}/index.html`), 'utf-8');
+    const shown = html.match(/<p class="tv-summary">([\s\S]*?)<\/p>/)?.[1];
+    const page = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .map(([, json]) => JSON.parse(json))
+      .find((node) => node['@type'] === 'ItemPage');
+    return {
+      shown: shown && decode(strip(shown)),
+      structured: page?.about?.description,
+    };
+  }
+
+  const meetingsOnDate = Map.groupBy(meetingsData.meetings, (m) => m.date);
+  const shared = meetingsData.meetings.filter((m) => meetingsOnDate.get(m.date).length > 1);
+  const ordinary = meetingsData.meetings.find((m) => m.date === '2025-08-19');
+
+  for (const [prefix, file] of [['meetings', 'meeting-summaries.json'], ['reuniones', 'meeting-summaries-es.json']]) {
+    const summaries = JSON.parse(readFileSync(resolve(ROOT, 'data', file), 'utf-8'));
+
+    it(`shows the slug-keyed summary on /${prefix}/ pages that share a date`, () => {
+      assert.ok(shared.length > 0, 'the archive has dates with two meetings');
+      for (const m of shared) {
+        // No summary yet is legitimate for a new meeting; another meeting's is not.
+        const expected = summaries[m.slug] && strip(summaries[m.slug]);
+        const { shown, structured } = builtSummaries(prefix, m.slug);
+        assert.equal(shown, expected, `${prefix}/${m.slug}: page body`);
+        if (expected) assert.equal(structured, expected, `${prefix}/${m.slug}: structured data`);
+      }
+      assert.ok(summaries['2020-04-01-board-meeting'], 'at least one shared-date summary was compared');
+    });
+
+    it(`shows the date-keyed summary on an ordinary /${prefix}/ page`, () => {
+      const expected = strip(summaries[ordinary.date]);
+      assert.deepEqual(builtSummaries(prefix, ordinary.date), { shown: expected, structured: expected });
+    });
+  }
+});
+
 describe('Stage 2 — Pre-Meeting Packet Digest & 100% Consent Calendar Screening', () => {
   it('screens 100% of consent items and flags dollar thresholds, policy revisions, and charter/parcel tax items', () => {
     const m20261028 = meetingsByDate.get('2026-10-28');

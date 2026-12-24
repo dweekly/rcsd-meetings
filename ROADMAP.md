@@ -22,10 +22,6 @@ in commit messages, `CHANGELOG.md`, and the project blog.
   summary is for; nine board transcripts since July 2025 exceed it. The board path now
   sends the whole transcript (the largest is ~52,000 tokens, well within context). Apply
   the same to committees, or state per-committee why a cap is safe there.
-- [ ] **Meeting detail pages drop the summary when two meetings share a date.**
-  `scripts/build-meeting-pages.mjs` reads `summaries[m.date]`, but summaries for such
-  meetings are keyed by slug (see `scripts/lib/meeting-summary-key.mjs`), so those pages
-  render no summary at all. Use the shared lookup rather than the raw date.
 - [ ] **Make generated-site changes small and reviewable before the next bulk
   regeneration.** Extract the remaining shared policy CSS and stable page chrome into
   release-managed assets or partials, keep authored sources distinct from generated

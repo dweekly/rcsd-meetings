@@ -28,9 +28,14 @@ export function getSummaryKey(meeting, allMeetings) {
  * Read a summary for a meeting, tolerating the older files that keyed some
  * entries by date and others by slug.
  *
+ * On a shared date only the slug is trusted. A date key there is left over from
+ * before the second meeting was added; it does not say which meeting it
+ * describes, and falling back to it would show one meeting's summary on both.
+ *
  * @returns {string|undefined}
  */
 export function lookupSummary(summaries, meeting, allMeetings) {
   const key = getSummaryKey(meeting, allMeetings);
-  return summaries[key] ?? summaries[meeting.date] ?? summaries[meeting.slug];
+  if (key === meeting.slug) return summaries[key];
+  return summaries[key] ?? summaries[meeting.slug];
 }

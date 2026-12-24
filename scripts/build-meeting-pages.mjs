@@ -20,6 +20,7 @@ import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { headMeta, siteNav, siteFooter } from './html-parts.mjs';
 import { expandItemLabels } from './lib/docket-brief.mjs';
+import { lookupSummary } from './lib/meeting-summary-key.mjs';
 
 // Agenda items covered by spotlight cards: one card can cover a range such as
 // "10.12–10.22", so count distinct item labels, not cards.
@@ -428,7 +429,7 @@ function stripTags(s) {
 function meetingJsonLd(m, lang) {
   const isEs = lang === 'es';
   const summaries = summariesByLang[lang] || summariesByLang.en || {};
-  const summary = summaries[m.date] || '';
+  const summary = lookupSummary(summaries, m, data.meetings) || '';
   const cleanSummary = stripTags(summary);
 
   const memo = participationCtx.memosByDate[m.date] || null;
@@ -1888,7 +1889,7 @@ function generateMeetingPage(m, L) {
   // Summary for this meeting (Claude-written prose from
   // generate-meeting-summaries.mjs — must carry a visible AI label)
   const summaries = summariesByLang[L.lang] || summariesByLang.en || {};
-  const summary = summaries[m.date] || null;
+  const summary = lookupSummary(summaries, m, data.meetings) || null;
   const summaryHtml = summary
     ? `<p class="tv-summary">${escapeHtml(summary).replace(/&lt;(\/?strong)&gt;/g, '<$1>')}</p>
     <p class="ai-label">${L.aiSummaryNote}</p>`

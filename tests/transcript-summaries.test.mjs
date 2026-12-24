@@ -34,6 +34,22 @@ test('a summary is found whether it was stored under the date or the slug', () =
   assert.equal(lookupSummary({}, meetings[0], meetings), undefined);
 });
 
+test('on a shared date, a meeting never receives another meeting\'s summary', () => {
+  const [first, second] = [
+    { date: '2020-04-01', slug: '2020-04-01-board-meeting' },
+    { date: '2020-04-01', slug: '2020-04-01-board-meeting-2' },
+  ];
+  const meetings = [first, second];
+  const bySlug = { [first.slug]: 'first', [second.slug]: 'second' };
+  assert.equal(lookupSummary(bySlug, first, meetings), 'first');
+  assert.equal(lookupSummary(bySlug, second, meetings), 'second');
+
+  assert.equal(lookupSummary({ [first.slug]: 'first' }, second, meetings), undefined,
+    'a missing summary stays missing rather than borrowing its neighbour\'s');
+  assert.equal(lookupSummary({ '2020-04-01': 'ambiguous' }, second, meetings), undefined,
+    'a leftover date key does not say which meeting it describes');
+});
+
 test('a transcript-derived summary is protected from the agenda generator', () => {
   const provenance = {
     '2026-09-09': { source: 'transcript', model: 'claude-sonnet-4-6' },
