@@ -21,19 +21,21 @@ import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
 import Anthropic from '@anthropic-ai/sdk';
+import { finishedText } from './lib/claude-response.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const CALENDAR = resolve(ROOT, 'data/governance-calendar.json');
 
 // No date suffix on Claude model ids (claude-api skill). Matches the model the
 // rest of the repo's translation scripts pin.
-const MODEL = 'claude-sonnet-5';
+const MODEL = 'claude-sonnet-5-6';
 // A meeting's topic line can run past 200 characters and Spanish runs longer than
 // English, so a whole school year in one request overruns the output budget. It
 // truncates mid-array, which is why the response is checked for truncation before
 // it is parsed: a cut-off array has no closing bracket and would otherwise surface
 // as a confusing "no JSON array" error.
-const MAX_TOKENS = 8192;
+// Sonnet 5.6 always thinks, and thinking counts toward this limit.
+const MAX_TOKENS = 16000;
 const BATCH_SIZE = 8;
 
 const SYSTEM = `You translate board-meeting agenda topics for a California school
@@ -59,6 +61,7 @@ async function translate(client, batch) {
   const response = await client.messages.create({
     model: MODEL,
     max_tokens: MAX_TOKENS,
+    output_config: { effort: 'low' },
     system: SYSTEM,
     messages: [{ role: 'user', content: JSON.stringify(batch.map((b) => b.en), null, 0) }],
   });
@@ -66,7 +69,7 @@ async function translate(client, batch) {
     throw new Error(`response hit max_tokens (${MAX_TOKENS}) and was truncated; `
       + `lower BATCH_SIZE (currently ${BATCH_SIZE})`);
   }
-  const text = response.content.filter((c) => c.type === 'text').map((c) => c.text).join('');
+  const text = finishedText(response);
   const match = text.match(/\[[\s\S]*\]/);
   if (!match) throw new Error(`no JSON array in response: ${text.slice(0, 200)}`);
   const out = JSON.parse(match[0]);

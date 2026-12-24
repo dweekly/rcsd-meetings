@@ -20,6 +20,7 @@
 
 import 'dotenv/config';
 import Anthropic from '@anthropic-ai/sdk';
+import { stopProblem, textOf } from './lib/claude-response.mjs';
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
@@ -75,6 +76,11 @@ const HEALTH_PATH = resolve(ROOT, 'data/translation-health.json');
 const STALE_STUCK_THRESHOLD = 4;
 
 const client = new Anthropic();
+
+// claude-sonnet-5-6: $2 in / $10 out per MTok (claude-api skill, model table
+// cached 2026-12-10). Thinking tokens are billed, and counted, as output. The
+// cost guard is only as accurate as these rates.
+const usdCost = (inputTokens, outputTokens) => (inputTokens * 2 + outputTokens * 10) / 1_000_000;
 
 // Live spend across ALL concurrent translateMeeting calls, updated the moment
 // each response settles and checked before each API request. The batch-level
@@ -205,11 +211,10 @@ async function translateMeeting(date) {
     let response;
     try {
       const stream = await client.messages.stream({
-        model: 'claude-sonnet-5',
-        // Mechanical translation: Sonnet 5 runs adaptive thinking by default
-        // when `thinking` is omitted, which bills reasoning tokens this task
-        // doesn't need — disable it explicitly (claude-api skill, thinking QR).
-        thinking: { type: 'disabled' },
+        model: 'claude-sonnet-5-6',
+        // Mechanical translation: Sonnet 5.6 rejects `thinking: disabled`, so
+        // `low` effort is how to keep billed reasoning tokens to a minimum.
+        output_config: { effort: 'low' },
         max_tokens: 65536,
         system: SYSTEM_PROMPT,
         messages: [{ role: 'user', content: batchJson }],
@@ -221,10 +226,19 @@ async function translateMeeting(date) {
     }
     totalInput += response.usage.input_tokens;
     totalOutput += response.usage.output_tokens;
-    billedCost = (totalInput * 3 + totalOutput * 15) / 1_000_000;
-    runSpend.total += (response.usage.input_tokens * 3 + response.usage.output_tokens * 15) / 1_000_000;
+    billedCost = usdCost(totalInput, totalOutput);
+    runSpend.total += usdCost(response.usage.input_tokens, response.usage.output_tokens);
 
-    const text = response.content[0].text;
+    // A reply cut off at max_tokens still goes through the repair path below.
+    // Anything else that did not finish (a refusal) must fail the meeting: the
+    // repair path would fill the batch with English and cache it as translated.
+    const problem = response.stop_reason === 'max_tokens' ? null : stopProblem(response);
+    if (problem) {
+      const err = new Error(`${date} batch ${b + 1}/${batches.length}: ${problem}`);
+      err.billedCost = billedCost;
+      throw err;
+    }
+    const text = textOf(response);
     try {
       // Extract JSON array from response
       const match = text.match(/\[[\s\S]*\]/);
@@ -352,10 +366,7 @@ async function translateMeeting(date) {
   }
   writeFileSync(esPath, JSON.stringify(es));
 
-  // Pricing: claude-sonnet-5 standard $3 in / $15 out per MTok (claude-api
-  // skill, cached 2026-06-24). Intro pricing through 2026-08-31 is lower;
-  // deliberately not encoded — the cost guard uses standard rates.
-  const cost = (totalInput * 3 + totalOutput * 15) / 1_000_000;
+  const cost = usdCost(totalInput, totalOutput);
   return { utterances: en.utterances.length, inputTokens: totalInput, outputTokens: totalOutput, cost };
 }
 
