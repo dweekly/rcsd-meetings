@@ -17,7 +17,7 @@
     "Adjournment"
   ],
   "llmResponse": {
-    "agenda_changes": "Items 10.5, 10.6, 10.7 moved to consent. Items 10.3 and 10.4 moved to consent.",
+    "agenda_changes": "Items 10.3, 10.4, 10.5, 10.6, and 10.7 were moved to consent agenda during the Changes to the Agenda section. Item 10.2 was not included in the consent bundle per clarification from the board.",
     "consent_vote_words": "Moving right along to the bond program consent items. Recommendation regarding approval of bundle program consent items.",
     "items": [
       {
@@ -32,12 +32,12 @@
       },
       {
         "item": 3,
-        "intro_words": "Welcome, everybody. It's great to see you in person, although we're six feet apart.",
+        "intro_words": "Welcome, everybody. It's great to see you in person, although we're six feet apart, being cautious",
         "status": "found"
       },
       {
         "item": 4,
-        "intro_words": "Welcome, everybody. It's great to see you in person, although we're six feet apart.",
+        "intro_words": "Welcome, everybody. It's great to see you in person, although we're six feet apart, being cautious",
         "status": "found"
       },
       {
@@ -52,27 +52,37 @@
       },
       {
         "item": 7,
-        "intro_words": "So moved. Second. That was Mike and Cecilia. All those in favor?",
+        "intro_words": "All those in favor? Aye. Ali, do we have any oral communication this Evening?",
         "status": "found"
       },
       {
         "item": 8,
-        "intro_words": "So moved. Second. That was Mike and Cecilia. All those in favor?",
+        "intro_words": "All those in favor? Aye. Ali, do we have any oral communication this Evening?",
         "status": "found"
       },
       {
         "item": 9,
-        "intro_words": "Ali, do we have any oral communication this Evening? We have three speakers cards.",
+        "intro_words": "Ali, do we have any oral communication this Evening? We have three speakers cards, but they",
+        "status": "found"
+      },
+      {
+        "item": 10,
+        "intro_words": "Ali, do we have any oral communication this Evening? We have three speakers cards, but they",
         "status": "found"
       },
       {
         "item": 11,
-        "intro_words": "On to eight discussion items. The first one is 8.1. COVID 19.",
-        "status": "found"
+        "intro_words": "Moving right along to the bond program consent items. Recommendation regarding approval of bundle program consent items.",
+        "status": "consent_bundle"
       },
       {
         "item": 12,
-        "intro_words": "12.1. The quarterly Williams Report. Do we have any questions or comments on that?",
+        "intro_words": "Moving on to bond program action items. The first one is 7.1. Recommendation regarding adoption of resolution 20.",
+        "status": "found"
+      },
+      {
+        "item": 13,
+        "intro_words": "Okay, on to eight discussion items. The first one is 8.1. COVID 19. Update for January 2022.",
         "status": "found"
       }
     ]
@@ -89,8 +99,12 @@
         "timestampSeconds": 16
       },
       {
-        "timestamp": "00:00:46",
-        "timestampSeconds": 46
+        "timestamp": "00:00:00",
+        "timestampSeconds": 0
+      },
+      {
+        "timestamp": "00:00:00",
+        "timestampSeconds": 0
       },
       {
         "timestamp": "00:00:46",
@@ -101,8 +115,12 @@
         "timestampSeconds": 46
       },
       {
-        "timestamp": "00:00:46",
-        "timestampSeconds": 46
+        "timestamp": "00:01:48",
+        "timestampSeconds": 108
+      },
+      {
+        "timestamp": "00:01:48",
+        "timestampSeconds": 108
       },
       {
         "timestamp": "00:01:42",
@@ -113,22 +131,21 @@
         "timestampSeconds": 102
       },
       {
-        "timestamp": "00:01:42",
-        "timestampSeconds": 102
-      },
-      null,
-      {
-        "timestamp": "00:04:36",
-        "timestampSeconds": 276
+        "timestamp": "00:02:22",
+        "timestampSeconds": 142,
+        "consent": true
       },
       {
-        "timestamp": "00:04:26",
-        "timestampSeconds": 266
+        "timestamp": "00:02:45",
+        "timestampSeconds": 165
       },
-      null
+      {
+        "timestamp": "00:04:15",
+        "timestampSeconds": 255
+      }
     ]
   },
-  "cachedAt": "2026-12-23T18:14:01.339Z",
+  "cachedAt": "2026-12-24T06:16:23.865Z",
   "inputTokens": 18781,
-  "outputTokens": 639
+  "outputTokens": 797
 }
