@@ -125,6 +125,8 @@ async function main() {
     hash: sha256(readFileSync(path)),
   })));
 
+  const catalogExhibitPaths = new Set(policies.map((policy) =>
+    `artifacts/board-policy-exhibits/${`${policy.code}-${policy.type}`.replaceAll(' ', '-')}.pdf`));
   let exhibitArtifacts = [];
   if (existsSync(EXHIBIT_DIR)) {
     exhibitArtifacts = await Promise.all(
@@ -136,7 +138,9 @@ async function main() {
   } else {
     const previous = readPreviousManifest('rcsd.board-policies.json');
     exhibitArtifacts = (previous?.artifacts || [])
-      .filter((item) => item.path?.startsWith('artifacts/board-policy-exhibits/'));
+      .filter((item) => item.path?.startsWith('artifacts/board-policy-exhibits/'))
+      // Drop snapshots of exhibits the district has since withdrawn.
+      .filter((item) => catalogExhibitPaths.has(item.path));
     if (!exhibitArtifacts.length) {
       throw new Error(`Missing ${repoPath(EXHIBIT_DIR)} and no checked-in provenance snapshot hashes are available.`);
     }
@@ -146,11 +150,11 @@ async function main() {
 
   const enFiles = readdirSync(EN_DIR).filter((name) => name.endsWith('.json')).sort();
   const esFiles = readdirSync(ES_DIR).filter((name) => name.endsWith('.json')).sort();
-  check(policies.length === 619, `Expected 619 catalog policies, found ${policies.length}`, failures);
-  check(enFiles.length === 619, `Expected 619 English policy files, found ${enFiles.length}`, failures);
-  check(esFiles.length === 618, `Expected 618 Spanish policy files, found ${esFiles.length}`, failures);
-  check(Object.keys(summaries.summaries || {}).length === 618, `Expected 618 summaries, found ${Object.keys(summaries.summaries || {}).length}`, failures);
-  check(Object.keys(titles.titles || {}).length === 619, `Expected exactly 619 Spanish title keys, found ${Object.keys(titles.titles || {}).length}`, failures);
+  check(policies.length === 759, `Expected 759 catalog policies, found ${policies.length}`, failures);
+  check(enFiles.length === 759, `Expected 759 English policy files, found ${enFiles.length}`, failures);
+  check(esFiles.length === 758, `Expected 758 Spanish policy files, found ${esFiles.length}`, failures);
+  check(Object.keys(summaries.summaries || {}).length === 758, `Expected 758 summaries, found ${Object.keys(summaries.summaries || {}).length}`, failures);
+  check(Object.keys(titles.titles || {}).length === 759, `Expected exactly 759 Spanish title keys, found ${Object.keys(titles.titles || {}).length}`, failures);
   check(Object.keys(titles.sections || {}).length === (index.sections || []).length, `Expected exactly ${(index.sections || []).length} Spanish section keys, found ${Object.keys(titles.sections || {}).length}`, failures);
 
   const englishArtifacts = [await artifact(indexPath)];

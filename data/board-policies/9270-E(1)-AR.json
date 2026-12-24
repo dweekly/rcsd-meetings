@@ -1,7 +1,7 @@
 {
   "_metadata": {
     "source": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36030397&revid=ivf3FP9sIUxmUkvdO2ieZQ==",
-    "scrapedAt": "2026-05-24T20:11:49.868Z",
+    "scrapedAt": "2026-12-24T10:49:35.842Z",
     "method": "Playwright + Simbli ViewPolicy API scraper"
   },
   "code": "9270-E(1)",
@@ -84,6 +84,11 @@
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=297.5."
         },
         {
+          "code": "Gov. Code 1021.5",
+          "description": "Public employment disqualification",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1021.5.)&lawCode=GOV"
+        },
+        {
           "code": "Gov. Code 1090-1099",
           "description": "Prohibitions applicable to specified officers",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=GOV&division=4.&title=1.&part=&chapter=1.&article=4."
@@ -105,33 +110,38 @@
         },
         {
           "code": "Gov. Code 82011",
-          "description": "Code reviewing body",
+          "description": "Code reviewing body; definition",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=82011."
         },
         {
           "code": "Gov. Code 82019",
-          "description": "Definition; designated employee",
+          "description": "Designated employee; definition",
           "url": "http://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=82019.&lawCode=GOV"
         },
         {
           "code": "Gov. Code 82028",
-          "description": "Definition; gift",
+          "description": "Gift; definition",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=82028."
         },
         {
           "code": "Gov. Code 82030",
-          "description": "Definition; income",
+          "description": "Income; definition",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=82030."
         },
         {
           "code": "Gov. Code 82033",
-          "description": "Definition; interest in real property",
+          "description": "Interest in real property; definition",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=82033."
         },
         {
           "code": "Gov. Code 82034",
-          "description": "Definition; investment",
+          "description": "Investment; definition",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=82034."
+        },
+        {
+          "code": "Gov. Code 84224",
+          "description": "Behested Payments",
+          "url": "https://leginfo.legislature.ca.gov/faces/selectFromMultiples.xhtml?lawCode=GOV&sectionNum=84224."
         },
         {
           "code": "Gov. Code 84308",
@@ -144,9 +154,14 @@
           "url": ""
         },
         {
-          "code": "Gov. Code 89501-89503",
-          "description": "Honoraria and gifts",
-          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=GOV&division=&title=9.&part=&chapter=&article=&nodetreepath=35"
+          "code": "Gov. Code 89501-89502",
+          "description": "Honoraria",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=GOV&division=&title=9.&part=&chapter=9.5.&article=1."
+        },
+        {
+          "code": "Gov. Code 89503-89504.8",
+          "description": "Gifts",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=GOV&division=&title=9.&part=&chapter=9.5.&article=2."
         },
         {
           "code": "Gov. Code 89506",
@@ -170,8 +185,18 @@
         },
         {
           "code": "Rev. & Tax Code 203",
-          "description": "Taxable and exempt property - colleges",
+          "description": "Taxable and exempt property; colleges",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=203."
+        }
+      ]
+    },
+    {
+      "type": "Federal",
+      "references": [
+        {
+          "code": "2 CFR 200.318",
+          "description": "General Procurement Standards",
+          "url": "https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200/subpart-D/subject-group-ECFR45ddd4419ad436d/section-200.318"
         }
       ]
     },
@@ -180,13 +205,18 @@
       "references": [
         {
           "code": "Attorney General Opinion",
-          "description": "105 Ops.Cal.Atty.Gen.69 (2022)",
+          "description": "105 Ops.Cal.Atty.Gen. 69 (2022)",
           "url": "https://oag.ca.gov/opinions"
         },
         {
           "code": "Attorney General Opinion",
-          "description": "63 Ops.Cal.Atty.Gen. 868 (1980)",
-          "url": "https://oag.ca.gov/opinions"
+          "description": "109 Ops.Cal.Atty.Gen. 106 (2026)",
+          "url": "https://oag.ca.gov/opinions/search?combine=26-401"
+        },
+        {
+          "code": "Attorney General Opinion",
+          "description": "63 Ops.Cal.Atty.Gen. 19 (1980)",
+          "url": "https://oag.ca.gov/opinions/search?combine=63+Ops.Cal.Atty.Gen.+19"
         },
         {
           "code": "Attorney General Opinion",
@@ -225,7 +255,7 @@
         },
         {
           "code": "Attorney General Opinion",
-          "description": "86 Ops.Cal.Atty.Gen. 138(2003)",
+          "description": "86 Ops.Cal.Atty.Gen. 138 (2003)",
           "url": "https://oag.ca.gov/opinions"
         },
         {
@@ -276,11 +306,11 @@
         {
           "code": "Fair Political Practices Commission Publication",
           "description": "Advice Letter: A-96-314 (December 18, 1996)",
-          "url": "https://www.fppc.ca.gov/content/dam/fppc/documents/advice-letters/1995-2015/1996/96-314.pdf"
+          "url": "https://www.fppc.ca.gov/the-law/advice-letters-and-commission-opinions/advice-letter-reports/"
         },
         {
           "code": "Fair Political Practices Commission Publication",
-          "description": "Can I Vote? A Basic Overview of Public Officials' Obligations Under the Conflict-of-Interest Rules, 2005",
+          "description": "Can I Vote? A Basic Overview of Public Officials' Obligations Under the Political Reform Act’s Conflict-of-Interest Rules, 2005",
           "url": "https://www.escondido.gov/DocumentCenter/View/111/Can-I-Vote---A-Basic-Overview-of-Public-Officials-Obligations-Under-the-Political-Reform-Acts-Conflict-of-Interest-Rules-PDF"
         },
         {
@@ -291,7 +321,7 @@
         {
           "code": "Institute for Local Government Publication",
           "description": "Understanding the Basics of Public Service Ethics: Transparency Laws, 2009",
-          "url": "https://www.ca-ilg.org/document/understanding-basics-public-service-ethics-laws"
+          "url": "https://www.ca-ilg.org/sites/main/files/file-attachments/Basics_TranspLaws_watermark.pdf"
         },
         {
           "code": "Website",
@@ -330,6 +360,16 @@
     {
       "code": "1700",
       "title": "Relations Between Private Industry And The Schools",
+      "type": "AR"
+    },
+    {
+      "code": "2110",
+      "title": "Superintendent Responsibilities And Duties",
+      "type": "AR"
+    },
+    {
+      "code": "2120",
+      "title": "Superintendent Recruitment And Selection",
       "type": "AR"
     },
     {
@@ -468,6 +508,11 @@
       "type": "AR"
     },
     {
+      "code": "9124",
+      "title": "Attorney",
+      "type": "AR"
+    },
+    {
       "code": "9140",
       "title": "Board Representatives",
       "type": "AR"
@@ -493,8 +538,18 @@
       "type": "AR"
     },
     {
+      "code": "9240",
+      "title": "Board Training",
+      "type": "AR"
+    },
+    {
       "code": "9320",
       "title": "Meetings And Notices",
+      "type": "AR"
+    },
+    {
+      "code": "9321",
+      "title": "Closed Session",
       "type": "AR"
     },
     {

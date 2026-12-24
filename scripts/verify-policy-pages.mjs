@@ -94,7 +94,7 @@ const base = `http://localhost:${PORT}`;
 // ---- 1. EN index ----
 await page.goto(`${base}/policies/`, { waitUntil: 'networkidle' });
 const rowCount = await page.locator('.policy-row').count();
-check('EN index: 619 rows', rowCount === 619, `got ${rowCount}`);
+check('EN index: 759 rows', rowCount === 759, `got ${rowCount}`);
 const summaryCount = await page.locator('.policy-summary').count();
 check(`EN index: ${expectedSummaryCount} source-backed summaries`, summaryCount === expectedSummaryCount, `got ${summaryCount}`);
 const aiNote = await page.locator('.ai-summaries-note').textContent();

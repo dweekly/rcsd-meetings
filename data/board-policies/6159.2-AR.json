@@ -1,7 +1,7 @@
 {
   "_metadata": {
     "source": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36030397&revid=DbWe2plusUj0y0UFsczL9L0plusg==",
-    "scrapedAt": "2026-05-24T20:11:49.868Z",
+    "scrapedAt": "2026-12-24T10:49:16.708Z",
     "method": "Playwright + Simbli ViewPolicy API scraper"
   },
   "code": "6159.2",
@@ -40,12 +40,12 @@
         },
         {
           "code": "Ed. Code 51225.31-51225.32",
-          "description": "Graduation exemption for students with exceptional needs",
-          "url": ""
+          "description": "Graduation exemption for students with disabilities",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=EDC&division=4.&title=2.&part=28.&chapter=2.&article=3."
         },
         {
           "code": "Ed. Code 56034-56035",
-          "description": "Definitions of nonpublic, nonsectarian school and agency",
+          "description": "Nonpublic, nonsectarian school and agency; definitions",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=EDC&division=4.&title=2.&part=30.&chapter=1.&article=2."
         },
         {
@@ -109,14 +109,19 @@
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=EDC&division=4.&title=2.&part=30.&chapter=7.2.&article=4."
         },
         {
+          "code": "Ed. Code 97",
+          "description": "Emotional disability; definition",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=97&lawCode=EDC"
+        },
+        {
           "code": "Fam. Code 7911-7912",
           "description": "Interstate compact on placement of children",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=FAM&division=12.&title=&part=5.&chapter=&article="
         },
         {
           "code": "Gov. Code 7570-7587",
-          "description": "Interagency responsibilities for providing services to children with exceptional needs",
-          "url": ""
+          "description": "Interagency responsibilities for providing services to children with disabilities",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=GOV&division=7.&title=1.&part=&chapter=26.5.&article="
         },
         {
           "code": "Gov. Code 7572.55",
@@ -147,6 +152,11 @@
           "code": "34 CFR 300.129-300.148",
           "description": "Children with disabilities in private schools",
           "url": ""
+        },
+        {
+          "code": "34 CFR 300.8",
+          "description": "Emotional disturbance definition",
+          "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/appendix-Appendix%20F%20to%20Part%20300"
         }
       ]
     },
@@ -155,8 +165,18 @@
       "references": [
         {
           "code": "Court Decision",
-          "description": "Agostini v. Felton (1997) 521 U.S. 203, 117 S.Ct. 1997",
+          "description": "Agostini v. Felton (1997) 117 S.Ct. 1997",
           "url": "https://law.justia.com/cases/"
+        },
+        {
+          "code": "U.S. Department of Education Publication",
+          "description": "Secretary’s letter on Restraint and Seclusion, January 2025",
+          "url": "https://www.ed.gov/laws-and-policy/key-policy-letters/secretarys-letter-restraint-and-seclusion"
+        },
+        {
+          "code": "Website",
+          "description": "California Department of Education, Guidance for LEA onsite visit to NPS",
+          "url": "https://www.cde.ca.gov/sp/se/ds/npsleaonsitevisit.asp"
         },
         {
           "code": "Website",
@@ -185,6 +205,11 @@
     {
       "code": "0430",
       "title": "Comprehensive Local Plan For Special Education",
+      "type": "AR"
+    },
+    {
+      "code": "0500",
+      "title": "Accountability",
       "type": "AR"
     },
     {
@@ -258,6 +283,16 @@
       "type": "AR"
     },
     {
+      "code": "6159.1",
+      "title": "Procedural Safeguards And Complaints For Special Education",
+      "type": "AR"
+    },
+    {
+      "code": "6159.1",
+      "title": "Procedural Safeguards And Complaints For Special Education",
+      "type": "AR"
+    },
+    {
       "code": "6159.3",
       "title": "Appointment Of Surrogate Parent For Special Education Students",
       "type": "AR"
@@ -290,6 +325,16 @@
     {
       "code": "6173.1",
       "title": "Education For Foster Youth",
+      "type": "AR"
+    },
+    {
+      "code": "6173.2",
+      "title": "Education Of Children Of Military Families",
+      "type": "AR"
+    },
+    {
+      "code": "6173.2",
+      "title": "Education Of Children Of Military Families",
       "type": "AR"
     }
   ],

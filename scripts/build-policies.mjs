@@ -10,7 +10,7 @@
  *      search and type filtering. No policy bodies live on the index.
  *   2. PER-POLICY pages — docs/policies/{slug}/index.html (EN) and
  *      docs/politicas/{slug}/index.html (ES), one pair per policy
- *      (619 × 2 = 1,238 pages). Slugs come from scripts/lib/policy-slug.mjs,
+ *      (759 × 2 = 1,518 pages). Slugs come from scripts/lib/policy-slug.mjs,
  *      the single source of truth shared with the sitemap.
  *   3. MACHINE-READABLE mirrors — docs/policies-index.json,
  *      docs/board-policies/*.json, docs/board-policies-es/*.json (consumed by
@@ -1490,7 +1490,7 @@ function main() {
   const policies = indexData.policies || [];
 
   // Slug uniqueness is a hard invariant: a collision would silently overwrite
-  // a policy page. 619 code+type pairs must yield 619 unique slugs.
+  // a policy page. 759 code+type pairs must yield 759 unique slugs.
   const slugOwner = new Map();
   for (const p of policies) {
     const slug = policySlug(p.code, p.type);
