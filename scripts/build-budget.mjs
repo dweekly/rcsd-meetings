@@ -455,6 +455,10 @@ const DOCS = {
   uaPresentation: `${PACKETS}/2026-09-23/25-26-UA-Presentation.pdf`,
   gann: `${PACKETS}/2026-09-23/Gann-Limit-Resolution-10-26.27.pdf`,
   staffing1028: `${PACKETS}/2026-10-28/HR-Staffing-Levels-Presentation.pdf`,
+  // Dec. 16, 2026 meeting recording, at the start of the staff budget presentation
+  // (41:43-57:32) and of the trustee question on one-time cuts (59:50).
+  budgetPresentationVideo: 'https://www.youtube.com/watch?v=3K7Y1LzAVJ4&t=2503s',
+  budgetQuestionVideo: 'https://www.youtube.com/watch?v=3K7Y1LzAVJ4&t=3590s',
   lcap: LCAP_PDF_URL,
   cdeExhibit: 'https://ias.cde.ca.gov/apportionment/PrincipalApportionmentWebExhibit',
   districtBudget: 'https://www.rcsdk8.net/our-programs-and-services/business-services/district-budget',
@@ -1215,6 +1219,8 @@ function sectionOutlookEN() {
   <p>The ${budgetName('en')} projects the General Fund balance falling every year: by ${usd(-budgetNet)} in ${BUDGET_SOURCE.fiscalYear}, then ${usd(MYP.expenditures[2] - MYP.revenue[2])} and ${usd(MYP.expenditures[3] - MYP.revenue[3])}. It goes from ${mil(MYP.beginning[1], 2)} to ${mil(MYP.ending[3], 2)} by June 2029. The reserve sits at ${MYP.reservePct[1]}, ${MYP.reservePct[2]} and ${MYP.reservePct[3]}, right at the 3% legal minimum. In ${BUDGET_SOURCE.fiscalYear} the margin above it is ${usd(MYP.unassigned[1])}.</p>
   <div class="callout callout-coral">
     <p><strong>The last two years depend on measures nobody has named yet.</strong> The projection subtracts ${usd(MYP.unidentified[2])} from 2027-28 spending and ${usd(MYP.unidentified[3])} from 2028-29 as "Unidentified Fiscal Stabilization Measures." The book says these "have not yet been identified," and gives that need as a reason for the Qualified certification.</p>
+    <p>At the ${DATES.budgetApproved.en} meeting, staff described these as separate amounts needed in each year, to be met with ongoing cuts. Any one-time saving used in 2027-28 would be added to what is needed in 2028-29. Staff said they plan to bring proposed measures to the Board's second meeting in February, and that they expect to return to a Positive certification with the Second Interim in March.</p>
+    <p class="source">Source: meeting recording, ${docLink(DOCS.budgetPresentationVideo, 'staff presentation (41:43 to 57:32)')} and ${docLink(DOCS.budgetQuestionVideo, 'trustee question on one-time cuts (59:50)')}, read from a machine transcript.</p>
   </div>
 
   <h3>Three-Year Projection</h3>
@@ -1765,6 +1771,8 @@ function sectionOutlookES() {
   <p>El ${budgetName('es')} proyecta que el balance del Fondo General baje todos los años: ${usd(-budgetNet)} en ${BUDGET_SOURCE.fiscalYear}, y luego ${usd(MYP.expenditures[2] - MYP.revenue[2])} y ${usd(MYP.expenditures[3] - MYP.revenue[3])}. Pasa de ${mil(MYP.beginning[1], 2)} a ${mil(MYP.ending[3], 2)} para junio de 2029. La reserva queda en ${MYP.reservePct[1]}, ${MYP.reservePct[2]} y ${MYP.reservePct[3]}, justo en el mínimo legal del 3%. En ${BUDGET_SOURCE.fiscalYear} el margen sobre ese mínimo es de ${usd(MYP.unassigned[1])}.</p>
   <div class="callout callout-coral">
     <p><strong>Los últimos dos años dependen de medidas que nadie ha definido todavía.</strong> La proyección le resta ${usd(MYP.unidentified[2])} a los gastos de 2027-28 y ${usd(MYP.unidentified[3])} a los de 2028-29 como "medidas de estabilización fiscal sin identificar". El libro dice que esas medidas todavía no se han identificado, y da esa necesidad como una razón para la certificación Calificada.</p>
+    <p>En la reunión del ${DATES.budgetApproved.es}, el personal del distrito explicó que son cantidades separadas que se necesitan en cada año y que deben cubrirse con recortes continuos. Cualquier ahorro de una sola vez que se use en 2027-28 se sumaría a lo que se necesita en 2028-29. El personal dijo que planea llevar las medidas propuestas a la segunda reunión de la Junta en febrero, y que espera volver a una certificación Positiva con el Segundo Informe Interino en marzo.</p>
+    <p class="source">Fuente: grabación de la reunión, ${docLink(DOCS.budgetPresentationVideo, 'presentación del personal (41:43 a 57:32)')} y ${docLink(DOCS.budgetQuestionVideo, 'pregunta de la Junta sobre recortes de una sola vez (59:50)')}, según una transcripción automática.</p>
   </div>
 
   <h3>Proyección a Tres Años</h3>
