@@ -46,11 +46,12 @@ const SATISFIED = {
  * the guard against it. Returns { code, stdout, stderr }. A null `freshness`
  * leaves data/freshness.json out entirely.
  */
-function runGuard({ freshness, schools, trustees, values = SATISFIED, today = SCHEDULE_DAY }) {
+function runGuard({ freshness, schools, trustees, values = SATISFIED, today = SCHEDULE_DAY, manual }) {
   const dir = mkdtempSync(join(tmpdir(), 'freshness-'));
   mkdirSync(join(dir, 'data'), { recursive: true });
   mkdirSync(join(dir, 'scripts', 'lib'), { recursive: true });
   if (freshness) writeFileSync(join(dir, 'data/freshness.json'), JSON.stringify(freshness, null, 2));
+  if (manual) writeFileSync(join(dir, 'data/manual-fact-checks.json'), JSON.stringify({ checks: manual }));
   writeFileSync(join(dir, 'data/schools.json'), JSON.stringify(schools, null, 2));
   writeFileSync(join(dir, 'data/trustees.json'), JSON.stringify(trustees, null, 2));
   writeFileSync(join(dir, 'schedule-values.json'), JSON.stringify(values));
@@ -173,6 +174,35 @@ test('a bot-protection challenge fails the run once it outlasts the grace period
   const r = runGuard({ freshness, schools: baseSchools, trustees: baseTrustees });
   assert.equal(r.code, 1);
   assert.match(r.stderr, /principal:taft unverified .*last verification date unknown.*Over the 14-day limit/s);
+});
+
+test('a check by hand stands in for a blocked probe for 14 days, and still catches drift', () => {
+  const ago = (days) => new Date(Date.now() - days * 24 * 3600 * 1000).toISOString();
+  const source = 'https://kennedy.example.test/x';
+  const freshness = baseFreshness({
+    lastRun: { probedAt: NOW(), probed: 2, failed: 0, failures: [],
+      blocked: [{ id: 'principal:kennedy', source, since: ago(30), lastVerifiedAt: null }] },
+  });
+  const check = { id: 'principal:kennedy', kind: 'principal', slug: 'kennedy',
+    observed: 'Dr. Rangel Fernández', interim: false, source, checkedAt: ago(1) };
+  const run = (overrides) => runGuard({ freshness, schools: baseSchools, trustees: baseTrustees,
+    manual: [{ ...check, ...overrides }] });
+
+  const ok = run({});
+  assert.equal(ok.code, 0, ok.stderr);
+  assert.match(ok.stdout, /principal:kennedy checked by hand/);
+
+  const drifted = run({ observed: 'Someone Else' });
+  assert.equal(drifted.code, 1);
+  assert.match(drifted.stderr, /kennedy principal drifted/);
+
+  // Expired, dated in the future, undated, or a different page: the block fails as before.
+  for (const bad of [{ checkedAt: ago(BLOCKED_GRACE_DAYS + 1) }, { checkedAt: ago(-2) },
+    { checkedAt: 'garbage' }, { source: 'https://other.example.test/x' }]) {
+    const r = run(bad);
+    assert.equal(r.code, 1, JSON.stringify(bad));
+    assert.match(r.stderr, /principal:kennedy unverified .*Over the 14-day limit/s);
+  }
 });
 
 test('a blocked entry with an unparseable date fails rather than passing', () => {
