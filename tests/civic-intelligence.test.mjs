@@ -207,7 +207,8 @@ describe('Stage 1 — Immediate RCSD Participation Utility & Unified ICS', () =>
 });
 
 describe('Meeting detail pages — each page carries its own summary', () => {
-  const strip = (s) => s.replace(/<[^>]+>/g, '');
+  // <strong> is the only markup summaries carry. This normalizes for comparison; it is not a sanitizer.
+  const strip = (s) => s.replaceAll('<strong>', '').replaceAll('</strong>', '');
   const decode = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
     .replace(/&#0?39;/g, "'").replace(/&amp;/g, '&');
 
