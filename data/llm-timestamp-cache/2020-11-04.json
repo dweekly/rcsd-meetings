@@ -1,6 +1,6 @@
 {
   "date": "2020-11-04",
-  "transcriptHash": "a7ab68efde91758c",
+  "transcriptHash": "3702e92f008eb82c",
   "items": [
     "Call to Order",
     "Roll Call",
@@ -60,17 +60,27 @@
     "Adjournment (Action Required)"
   ],
   "llmResponse": {
-    "agenda_changes": "No changes to agenda announced",
-    "consent_vote_words": "Is there a motion to approve? I heard. Maria. Cecilia, was that a second from you? Yes.",
+    "agenda_changes": "No changes to the agenda were announced. Board President stated 'are there any changes to the agenda? If there are none, I'll make a motion to approve the agenda.'",
+    "consent_vote_words": "Is there a motion to approve? I heard Maria. Cecilia, was that a second from you? Yes.",
     "items": [
       {
         "item": 1,
+        "intro_words": "Call to Order",
+        "status": "not_found_in_transcript"
+      },
+      {
+        "item": 2,
+        "intro_words": "Roll Call",
+        "status": "not_found_in_transcript"
+      },
+      {
+        "item": 8,
         "intro_words": "So we're on item 4.2, report out on closed session",
         "status": "found"
       },
       {
         "item": 9,
-        "intro_words": "Welcome, Everybody, to the November 4th Redwood City School Board meeting.",
+        "intro_words": "Welcome everybody to the November 4th Redwood City School",
         "status": "found"
       },
       {
@@ -80,12 +90,12 @@
       },
       {
         "item": 13,
-        "intro_words": "I'll make a motion to approve the agenda. Melissa.",
+        "intro_words": "If there are none, I'll make a motion to approve the agenda.",
         "status": "found"
       },
       {
         "item": 15,
-        "intro_words": "As to oral communication, we do not have any comment cards under this item",
+        "intro_words": "This goes to oral communication. We do not have any comment cards.",
         "status": "found"
       },
       {
@@ -94,24 +104,64 @@
         "status": "found"
       },
       {
+        "item": 17,
+        "intro_words": "consent_bundle",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 18,
+        "intro_words": "consent_bundle",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 19,
+        "intro_words": "consent_bundle",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 20,
+        "intro_words": "consent_bundle",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 21,
+        "intro_words": "consent_bundle",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 22,
+        "intro_words": "consent_bundle",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 23,
+        "intro_words": "consent_bundle",
+        "status": "consent_bundle"
+      },
+      {
+        "item": 24,
+        "intro_words": "consent_bundle",
+        "status": "consent_bundle"
+      },
+      {
         "item": 25,
-        "intro_words": "So, thank you. Will I see you here? We have no action items for the bond",
+        "intro_words": "So thank you. Will, I see you here. We have no action items for the bond",
         "status": "found"
       },
       {
         "item": 27,
-        "intro_words": "So we are on 11.1, the beginning teacher Support and Assessment program and induction.",
+        "intro_words": "So we are on 11.1, the Beginning Teacher Support and Assessment Program",
         "status": "found"
       },
       {
         "item": 29,
-        "intro_words": "We're on 12.1 discussion on COVID 19. What we are going to do is",
+        "intro_words": "Do— where are we? We're on 12.1, discussion on COVID-19.",
         "status": "found"
       },
       {
         "item": 30,
-        "intro_words": "So, thank you. Item 14.1, the approval of return to in person teaching and learning",
-        "status": "consent_bundle"
+        "intro_words": "So I can confirm it is a fantastic group to work with.",
+        "status": "found"
       },
       {
         "item": 31,
@@ -170,62 +220,62 @@
       },
       {
         "item": 42,
-        "intro_words": "So that brings us to consent. Is there a motion to approve?",
+        "intro_words": "So thank you. We're on item 14.1, the approval of return to in-person",
         "status": "found"
       },
       {
         "item": 43,
-        "intro_words": "Item 14.1, the approval of return to in person teaching and learning with a staggered start.",
+        "intro_words": "So thank you. We're on item 14.1, the approval of return to in-person",
         "status": "found"
       },
       {
         "item": 44,
-        "intro_words": "14.2, adoption of Resolution 13, declaring intent to lease surplus property.",
+        "intro_words": "14.2, adoption of Resolution 13 declaring intent to lease surplus",
         "status": "found"
       },
       {
         "item": 45,
-        "intro_words": "We are moving right along to 14.3 approval of personnel changes.",
+        "intro_words": "Okay, so we are on 14.3, Approval of Personnel Changes.",
         "status": "found"
       },
       {
         "item": 46,
-        "intro_words": "We are moving right along to report from board members and Superintendent",
+        "intro_words": "Okay, thank you. We are moving right along to report from board members",
         "status": "found"
       },
       {
         "item": 49,
-        "intro_words": "We can move along to 16. 1 see information regarding the teacher residency program",
+        "intro_words": "Let's see, information regarding the Teacher Residency Program for Special Ed",
         "status": "found"
       },
       {
         "item": 50,
-        "intro_words": "Okay, we'll move on to 16 2. The information contract update information and credit card summary.",
+        "intro_words": "Okay, we'll move on to 16.2, the information— contract update information",
         "status": "found"
       },
       {
         "item": 51,
-        "intro_words": "None. Okay, 163 the unaudited actuals for where are we connect Kip",
+        "intro_words": "16.3, the unaudited actuals for— where are we? Connect, KIPP, and Rocketship.",
         "status": "found"
       },
       {
         "item": 52,
-        "intro_words": "Okay, Correspondence. Lots of emails again. Actually maybe not lots compared",
+        "intro_words": "Correspondence. Lots of emails again.",
         "status": "found"
       },
       {
         "item": 53,
-        "intro_words": "Okay. Other business suggested items for future agenda. I had one.",
+        "intro_words": "Other business suggested items for future agenda?",
         "status": "found"
       },
       {
         "item": 54,
-        "intro_words": "Okay. Changes to the board agenda schedule. So Dr. Baker, I think",
+        "intro_words": "Okay, changes to the board agenda schedule.",
         "status": "found"
       },
       {
         "item": 56,
-        "intro_words": "That brings us to the end of our agenda. 09:26. Do we have",
+        "intro_words": "That brings us to the end of our agenda. 9:26. Do we have a motion to adjourn?",
         "status": "found"
       }
     ]
@@ -233,20 +283,20 @@
   "result": {
     "videoId": "lw0ARuWI664",
     "items": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       {
         "timestamp": "00:00:01",
         "timestampSeconds": 1
       },
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
       {
-        "timestamp": "00:00:06",
-        "timestampSeconds": 6
+        "timestamp": "00:00:11",
+        "timestampSeconds": 11
       },
       null,
       {
@@ -255,25 +305,62 @@
       },
       null,
       {
-        "timestamp": "00:00:21",
-        "timestampSeconds": 21
+        "timestamp": "00:00:52",
+        "timestampSeconds": 52
       },
       null,
       {
-        "timestamp": "00:00:52",
-        "timestampSeconds": 52
+        "timestamp": "00:01:21",
+        "timestampSeconds": 81
       },
       {
         "timestamp": "00:01:03",
         "timestampSeconds": 63
       },
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      {
+        "timestamp": "01:43:02",
+        "timestampSeconds": 6182,
+        "consent": true
+      },
+      {
+        "timestamp": "01:43:02",
+        "timestampSeconds": 6182,
+        "consent": true
+      },
+      {
+        "timestamp": "01:43:02",
+        "timestampSeconds": 6182,
+        "consent": true
+      },
+      {
+        "timestamp": "01:43:02",
+        "timestampSeconds": 6182,
+        "consent": true
+      },
+      {
+        "timestamp": "01:43:02",
+        "timestampSeconds": 6182,
+        "consent": true
+      },
+      {
+        "timestamp": "01:43:02",
+        "timestampSeconds": 6182,
+        "consent": true
+      },
+      {
+        "timestamp": "01:43:02",
+        "timestampSeconds": 6182,
+        "consent": true
+      },
+      {
+        "timestamp": "01:43:02",
+        "timestampSeconds": 6182,
+        "consent": true
+      },
+      {
+        "timestamp": "00:02:00",
+        "timestampSeconds": 120
+      },
       null,
       {
         "timestamp": "00:01:55",
@@ -281,18 +368,12 @@
       },
       null,
       {
-        "timestamp": "00:01:55",
-        "timestampSeconds": 115
-      },
-      null,
-      {
-        "timestamp": "00:37:09",
-        "timestampSeconds": 2229
+        "timestamp": "00:36:56",
+        "timestampSeconds": 2216
       },
       {
-        "timestamp": "01:43:02",
-        "timestampSeconds": 6182,
-        "consent": true
+        "timestamp": "00:47:17",
+        "timestampSeconds": 2837
       },
       {
         "timestamp": "01:43:02",
@@ -350,56 +431,59 @@
         "consent": true
       },
       {
-        "timestamp": "01:42:31",
-        "timestampSeconds": 6151
+        "timestamp": "01:43:07",
+        "timestampSeconds": 6187
       },
       {
-        "timestamp": "01:43:32",
-        "timestampSeconds": 6212
+        "timestamp": "01:43:07",
+        "timestampSeconds": 6187
       },
       {
-        "timestamp": "01:45:27",
-        "timestampSeconds": 6327
+        "timestamp": "01:45:32",
+        "timestampSeconds": 6332
       },
-      null,
       {
-        "timestamp": "02:03:18",
-        "timestampSeconds": 7398
+        "timestamp": "02:01:12",
+        "timestampSeconds": 7272
+      },
+      {
+        "timestamp": "02:03:21",
+        "timestampSeconds": 7401
       },
       null,
       null,
       {
-        "timestamp": "02:08:51",
-        "timestampSeconds": 7731
+        "timestamp": "02:09:03",
+        "timestampSeconds": 7743
       },
       {
-        "timestamp": "02:19:30",
-        "timestampSeconds": 8370
+        "timestamp": "02:19:42",
+        "timestampSeconds": 8382
       },
       {
-        "timestamp": "02:19:51",
-        "timestampSeconds": 8391
+        "timestamp": "02:19:52",
+        "timestampSeconds": 8392
       },
       {
-        "timestamp": "02:20:15",
-        "timestampSeconds": 8415
+        "timestamp": "02:20:20",
+        "timestampSeconds": 8420
       },
       {
-        "timestamp": "02:20:53",
-        "timestampSeconds": 8453
+        "timestamp": "02:20:58",
+        "timestampSeconds": 8458
       },
       {
-        "timestamp": "02:21:19",
-        "timestampSeconds": 8479
+        "timestamp": "02:21:35",
+        "timestampSeconds": 8495
       },
       null,
       {
-        "timestamp": "02:25:11",
-        "timestampSeconds": 8711
+        "timestamp": "02:25:08",
+        "timestampSeconds": 8708
       }
     ]
   },
-  "cachedAt": "2026-07-24T09:58:40.535Z",
-  "inputTokens": 27547,
-  "outputTokens": 1526
+  "cachedAt": "2026-12-24T17:02:49.052Z",
+  "inputTokens": 28698,
+  "outputTokens": 1893
 }

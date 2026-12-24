@@ -1,6 +1,6 @@
 {
   "date": "2023-09-13",
-  "transcriptHash": "280fd49ed7027ab0",
+  "transcriptHash": "3d8808af5553959b",
   "items": [
     "Call to Order",
     "Roll Call",
@@ -58,48 +58,72 @@
     "Adjourn the Meeting"
   ],
   "llmResponse": {
-    "agenda_changes": "No agenda changes announced in the provided transcript. The transcript begins mid-meeting during what appears to be the 2023-24 Student Enrollment Update presentation (Item 25), so the early portion containing 'Changes to the Agenda' or 'Approval of the Agenda' sections is not included in the provided text.",
-    "consent_vote_words": "Moving on to item 13, consent items. If there are no questions, can I please get a motion.",
+    "agenda_changes": "No explicit agenda changes announced. Agenda was approved with the statement 'I'll move to approve the agenda. I'll second. All those in favor? Aye.'",
+    "consent_vote_words": "If there are no questions, can I please get a motion? Thank you. All those in favor? Aye.",
     "items": [
       {
+        "item": 1,
+        "intro_words": "Call to Order",
+        "status": "not_found_in_transcript"
+      },
+      {
+        "item": 2,
+        "intro_words": "Roll Call",
+        "status": "not_found_in_transcript"
+      },
+      {
         "item": 25,
-        "intro_words": "This evening we have a report from the department which is overseed by.",
-        "status": "found"
+        "intro_words": "2023-24 Student Enrollment Update",
+        "status": "found",
+        "intro_words_exact": "this evening we have a report From the department, which is overseen by Jorge Quintana"
       },
       {
         "item": 27,
-        "intro_words": "So moving to item 13, consent items. If there are no questions, can I please get a motion.",
-        "status": "found"
+        "intro_words": "Discussion of School Assignments and Committee Assignments",
+        "status": "found",
+        "intro_words_exact": "So yes, these are board assignments. For this school year, the assignment"
       },
       {
-        "item": 29,
-        "intro_words": "Moving on to board issues. The only thing I believe is there workforce housing.",
-        "status": "found"
+        "item": 28,
+        "intro_words": "Approval of Consent Items",
+        "status": "consent_bundle",
+        "intro_words_exact": "moving on to item 13, consent items"
       },
       {
         "item": 40,
-        "intro_words": "I did want to report back in the state routes, the schools meeting that we had maybe",
-        "status": "found"
+        "intro_words": "Board and Superintendent Reports",
+        "status": "found",
+        "intro_words_exact": "So moving on to board issues. The only thing I believe"
       },
       {
         "item": 42,
-        "intro_words": "With that moving on to information items, I'll just comment on 16.12 and three charter",
-        "status": "found"
+        "intro_words": "Information 2023-24 Adopted Budget LCAP",
+        "status": "found",
+        "intro_words_exact": "moving on to information items. 2.1, 23-24, adopt the budget"
       },
       {
         "item": 47,
-        "intro_words": "So with that, Moving on to 1624 information of SA County. Any correspondence.",
-        "status": "found"
+        "intro_words": "Correspondence",
+        "status": "found",
+        "intro_words_exact": "with that, uh, any correspondence? Uh, we got an email"
       },
       {
         "item": 49,
-        "intro_words": "And so 18, are there any business suggested items? There's two that have been given.",
-        "status": "found"
+        "intro_words": "Other Business/Suggested Items For Future Agenda",
+        "status": "found",
+        "intro_words_exact": "on item 18, are there any suggested items for future agenda"
       },
       {
         "item": 51,
-        "intro_words": "Moving on to 19. Board meeting calendar. Are there any changes to the board meeting calendar?",
-        "status": "found"
+        "intro_words": "Board Meetings Calendar",
+        "status": "found",
+        "intro_words_exact": "With that, moving on to 19, board meeting calendar"
+      },
+      {
+        "item": 53,
+        "intro_words": "Adjournment",
+        "status": "found",
+        "intro_words_exact": "And with that, it is 8:32. Does someone want to make"
       }
     ]
   },
@@ -130,19 +154,13 @@
       null,
       null,
       null,
-      {
-        "timestamp": "00:02:01",
-        "timestampSeconds": 121
-      },
+      null,
+      null,
       null,
       {
-        "timestamp": "01:03:11",
-        "timestampSeconds": 3791
-      },
-      null,
-      {
-        "timestamp": "01:03:17",
-        "timestampSeconds": 3797
+        "timestamp": "01:03:33",
+        "timestampSeconds": 3813,
+        "consent": true
       },
       null,
       null,
@@ -154,39 +172,31 @@
       null,
       null,
       null,
-      {
-        "timestamp": "01:04:20",
-        "timestampSeconds": 3860
-      },
       null,
       {
-        "timestamp": "01:13:25",
-        "timestampSeconds": 4405
+        "timestamp": "00:45:58",
+        "timestampSeconds": 2758
       },
       null,
       null,
       null,
       null,
-      {
-        "timestamp": "01:15:36",
-        "timestampSeconds": 4536
-      },
+      null,
+      null,
+      null,
       null,
       {
-        "timestamp": "01:16:01",
-        "timestampSeconds": 4561
+        "timestamp": "01:16:51",
+        "timestampSeconds": 4611
       },
       null,
-      {
-        "timestamp": "01:21:20",
-        "timestampSeconds": 4880
-      },
+      null,
       null,
       null,
       null
     ]
   },
-  "cachedAt": "2026-07-22T20:45:26.542Z",
-  "inputTokens": 14848,
-  "outputTokens": 525
+  "cachedAt": "2026-12-24T17:01:34.373Z",
+  "inputTokens": 16454,
+  "outputTokens": 753
 }

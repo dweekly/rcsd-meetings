@@ -2,23 +2,71 @@
   "date": "2022-11-09",
   "slug": "2022-11-09-board-meeting",
   "itemCount": 42,
-  "transcriptHash": "f1a5ffc5517fa82f",
+  "transcriptHash": "9e76373cc18a703b",
   "llmResponse": {
     "speakers": {
       "A": {
         "name": "Alisa MacAvoy",
-        "role": "Board President (per roll call and context)"
+        "role": "President"
       },
       "B": {
         "name": "María Díaz-Slocum",
-        "role": "Board Vice President (presiding, introduces items)"
+        "role": "Vice President"
       },
       "C": {
-        "name": "John Baker",
-        "role": "Superintendent (frequently speaks on agenda items, board reports, etc.)"
+        "name": "Cecilia I. Márquez",
+        "role": "Clerk"
+      },
+      "D": {
+        "name": "María Díaz-Slocum",
+        "role": "Vice President"
+      },
+      "E": {
+        "name": "Evelyn",
+        "role": "Staff/Recording Secretary (roll call); also Liz Lawson-type staff presenter role unclear"
+      },
+      "F": {
+        "name": "Mike Wells",
+        "role": "Trustee"
+      },
+      "G": {
+        "name": "Janet Lawson",
+        "role": "Trustee"
+      },
+      "H": {
+        "name": "Dr. John Baker",
+        "role": "Superintendent"
+      },
+      "I": {
+        "name": "Evelyn",
+        "role": "Staff (meeting support)"
+      },
+      "J": {
+        "name": "Bree Hanny",
+        "role": "Public speaker"
+      },
+      "K": {
+        "name": "Lisbeth Estrada",
+        "role": "Public speaker (Hoover parent)"
+      },
+      "L": {
+        "name": "Janet Lawson",
+        "role": "Trustee"
+      },
+      "M": {
+        "name": "Robin Stone",
+        "role": "TK-5 Math Instructional Coach"
+      },
+      "N": {
+        "name": "Laura Pulido",
+        "role": "Literacy Learning Leader"
+      },
+      "O": {
+        "name": "Michelle Ramon",
+        "role": "Staff interpreter"
       }
     },
-    "agendaChanges": "During Section 3 (Changes to Agenda): Action items 8.1, 8.2, 8.3, and 8.4 were moved to the consent agenda. Consent item 7.6 (Amendment to the Agreement with Maxim Healthcare Staffing) was pulled from consent and deferred to a future meeting. Bond consent item 6.6 was removed (mentioned as '6.6 being removed' at ~486s, though the formal agenda only lists five items under Section 6). Public comment (Section 5) was technically revisited twice — once at ~440s before bond consent, and again at ~549s (and again at ~5118s) after a speaker submitted a card late. Items were otherwise taken in agenda order.",
+    "agendaChanges": "Items 8.1, 8.2, 8.3 (second readings) and 8.4 (Measure U addendum) were moved to the Consent Agenda per Trustee Wells' motion during Changes to the Agenda. Item 7.6 (Maxim Healthcare Staffing Amendment) was pulled from Consent Items by Dr. Baker and will return at a future meeting. Oral Communication (Section 5) was revisited after Section 6 (Bond Program Consent Items) when a late public speaker card was submitted by Bree Hanny, then again briefly before adjournment for a second public speaker (Lisbeth Estrada) via interpretation after the Information item presentations.",
     "items": [
       {
         "itemLabel": "1",
@@ -36,9 +84,9 @@
       },
       {
         "itemLabel": "2",
-        "title": "Welcome by the School Board President",
+        "title": "Welcome",
         "phases": {
-          "opened": 312,
+          "opened": 316,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -52,7 +100,7 @@
         "itemLabel": "3",
         "title": "Changes to the Agenda",
         "phases": {
-          "opened": 390,
+          "opened": 384,
           "presentation": null,
           "publicComment": null,
           "discussion": 390,
@@ -66,14 +114,14 @@
         "itemLabel": "4",
         "title": "Approval of Agenda",
         "phases": {
-          "opened": 430,
+          "opened": 425,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 440,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 435,
+            "type": "voice vote",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -84,24 +132,24 @@
         "itemLabel": "5",
         "title": "Oral Communication",
         "phases": {
-          "opened": 440,
+          "opened": 442,
           "presentation": null,
-          "publicComment": 440,
+          "publicComment": 449,
           "discussion": null,
           "vote": null
         },
         "publicComments": [
           {
-            "name": "Bri Hanney",
-            "startSeconds": 678,
-            "endSeconds": 883,
-            "summary": "Expressed concern that a book about gender identity ('True You: A Gender Journey') was read to third graders, calling it presenting controversial theory as fact, and asked the board about school values, curriculum transparency, and parent notification processes."
+            "name": "Bree Hanny",
+            "startSeconds": 674,
+            "endSeconds": 873,
+            "summary": "Raised concerns about a third-grade class being read the book 'True You: A Gender Journey' by middle school GSA students, arguing it presents gender theory as fact and asked for more transparency with parents about such curriculum content."
           },
           {
-            "name": "Lizbeth Estrada",
-            "startSeconds": 5383,
-            "endSeconds": 5648,
-            "summary": "A Hoover School parent (speaking via interpreter Michelle Ramon) asked the board for a safety guard and security measures in the preschool area near the park and Boys and Girls Club, citing recent safety incidents and concern for students and staff."
+            "name": "Lisbeth Estrada",
+            "startSeconds": 5378,
+            "endSeconds": 5630,
+            "summary": "A Hoover School parent (translated by Michelle Ramon) requested additional security/safety measures, such as a guard, for the preschool/special day class area near the park and Boys and Girls Club adjoining Hoover School."
           }
         ],
         "consent": false,
@@ -109,16 +157,16 @@
       },
       {
         "itemLabel": "6",
-        "title": "Bond Program Consent Items – Approval of Consent Items",
+        "title": "Bond Program Consent Items",
         "phases": {
-          "opened": 486,
+          "opened": 493,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 535,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 536,
+            "type": "voice vote",
+            "result": "approved (minus item 6.6, pulled for future meeting)"
           }
         },
         "publicComments": [],
@@ -127,106 +175,16 @@
       },
       {
         "itemLabel": "7",
-        "title": "Consent Items – Approval of Consent Items (without 7.6)",
+        "title": "Consent Items",
         "phases": {
-          "opened": 901,
+          "opened": 894,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "7.1",
-        "title": "Approval of October 21st Board Minutes",
-        "phases": {
-          "opened": 901,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "7.2",
-        "title": "Approval of October 26th Board Minutes",
-        "phases": {
-          "opened": 901,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "7.3",
-        "title": "Approval of Amendment to the August 24th Board Minutes",
-        "phases": {
-          "opened": 901,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "7.4",
-        "title": "Ratification of Warrant Registers, October 1, 2022 - October 31, 2022",
-        "phases": {
-          "opened": 901,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "7.5",
-        "title": "Approval of the First Amendment to the Agreement between Redwood City School District and Maxim Healthcare Staffing, Inc.",
-        "phases": {
-          "opened": 901,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
+            "type": "voice vote",
+            "result": "approved (minus item 7.6, pulled)"
           }
         },
         "publicComments": [],
@@ -235,7 +193,7 @@
       },
       {
         "itemLabel": "7.6",
-        "title": "Approval of the First Amendment to the Agreement between Redwood City School District and Maxim Healthcare Staffing, Inc. [pulled item — deferred]",
+        "title": "Approval of the First Amendment to the Agreement between Redwood City School District and Maxim Healthcare Staffing, Inc.",
         "phases": {
           "opened": 417,
           "presentation": null,
@@ -249,16 +207,16 @@
       },
       {
         "itemLabel": "8.1",
-        "title": "Second Reading and Approval of Board Policy 3320 – Claims and Actions Against the District (moved to consent)",
+        "title": "Second Reading and Approval of Board Policy 3320 - Claims and Actions Against the District",
         "phases": {
-          "opened": 901,
+          "opened": 390,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
+            "type": "voice vote (bundled with consent)",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -267,16 +225,16 @@
       },
       {
         "itemLabel": "8.2",
-        "title": "Second Reading and Approval of Board Policy 3516.5 – Emergency Schedules (moved to consent)",
+        "title": "Second Reading and Approval of Board Policy 3516.5 - Emergency Schedules",
         "phases": {
-          "opened": 901,
+          "opened": 390,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
+            "type": "voice vote (bundled with consent)",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -285,16 +243,16 @@
       },
       {
         "itemLabel": "8.3",
-        "title": "Second Reading and Approval of Board Policy 5141 – Health Care and Emergencies (moved to consent)",
+        "title": "Second Reading and Approval of Board Policy 5141 - Health Care and Emergencies",
         "phases": {
-          "opened": 901,
+          "opened": 390,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
+            "type": "voice vote (bundled with consent)",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -303,16 +261,16 @@
       },
       {
         "itemLabel": "8.4",
-        "title": "Approval of Addendum to 2022-23 Measure U Application for Clifford School (moved to consent)",
+        "title": "Approval of Addendum to 2022-23 Measure U Application for Clifford School",
         "phases": {
-          "opened": 901,
+          "opened": 390,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
+            "type": "voice vote (bundled with consent)",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -321,24 +279,10 @@
       },
       {
         "itemLabel": "9",
-        "title": "Report from Board Members and Superintendent",
+        "title": "Board and Superintendent Reports",
         "phases": {
-          "opened": 930,
-          "presentation": 940,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "10",
-        "title": "Information",
-        "phases": {
-          "opened": 1800,
-          "presentation": null,
+          "opened": 917,
+          "presentation": 945,
           "publicComment": null,
           "discussion": null,
           "vote": null
@@ -351,10 +295,10 @@
         "itemLabel": "10.1",
         "title": "San Mateo County Office of Education Review of 2021-22 Unaudited Actuals",
         "phases": {
-          "opened": 1800,
+          "opened": 1796,
           "presentation": null,
           "publicComment": null,
-          "discussion": 1819,
+          "discussion": 1829,
           "vote": null
         },
         "publicComments": [],
@@ -365,8 +309,8 @@
         "itemLabel": "10.2",
         "title": "Empowered Math and Reading Teachers Presentation",
         "phases": {
-          "opened": 1908,
-          "presentation": 1924,
+          "opened": 1911,
+          "presentation": 1942,
           "publicComment": null,
           "discussion": 4150,
           "vote": null
@@ -379,10 +323,10 @@
         "itemLabel": "11",
         "title": "Correspondence",
         "phases": {
-          "opened": 5648,
+          "opened": 5644,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 5670,
           "vote": null
         },
         "publicComments": [],
@@ -391,9 +335,9 @@
       },
       {
         "itemLabel": "12",
-        "title": "Possible Other Business/Suggested Items for Future Agenda",
+        "title": "Other Business/Suggested Items For Future Agenda",
         "phases": {
-          "opened": 5694,
+          "opened": 5692,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -405,9 +349,9 @@
       },
       {
         "itemLabel": "13",
-        "title": "Changes to the Board Meetings Calendar",
+        "title": "Board Meetings Calendar",
         "phases": {
-          "opened": 5710,
+          "opened": 5698,
           "presentation": null,
           "publicComment": null,
           "discussion": 5710,
@@ -426,9 +370,9 @@
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 5847,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 5846,
+            "type": "voice vote",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -442,18 +386,66 @@
     "speakers": {
       "A": {
         "name": "Alisa MacAvoy",
-        "role": "Board President (per roll call and context)"
+        "role": "President"
       },
       "B": {
         "name": "María Díaz-Slocum",
-        "role": "Board Vice President (presiding, introduces items)"
+        "role": "Vice President"
       },
       "C": {
-        "name": "John Baker",
-        "role": "Superintendent (frequently speaks on agenda items, board reports, etc.)"
+        "name": "Cecilia I. Márquez",
+        "role": "Clerk"
+      },
+      "D": {
+        "name": "María Díaz-Slocum",
+        "role": "Vice President"
+      },
+      "E": {
+        "name": "Evelyn",
+        "role": "Staff/Recording Secretary (roll call); also Liz Lawson-type staff presenter role unclear"
+      },
+      "F": {
+        "name": "Mike Wells",
+        "role": "Trustee"
+      },
+      "G": {
+        "name": "Janet Lawson",
+        "role": "Trustee"
+      },
+      "H": {
+        "name": "Dr. John Baker",
+        "role": "Superintendent"
+      },
+      "I": {
+        "name": "Evelyn",
+        "role": "Staff (meeting support)"
+      },
+      "J": {
+        "name": "Bree Hanny",
+        "role": "Public speaker"
+      },
+      "K": {
+        "name": "Lisbeth Estrada",
+        "role": "Public speaker (Hoover parent)"
+      },
+      "L": {
+        "name": "Janet Lawson",
+        "role": "Trustee"
+      },
+      "M": {
+        "name": "Robin Stone",
+        "role": "TK-5 Math Instructional Coach"
+      },
+      "N": {
+        "name": "Laura Pulido",
+        "role": "Literacy Learning Leader"
+      },
+      "O": {
+        "name": "Michelle Ramon",
+        "role": "Staff interpreter"
       }
     },
-    "agendaChanges": "During Section 3 (Changes to Agenda): Action items 8.1, 8.2, 8.3, and 8.4 were moved to the consent agenda. Consent item 7.6 (Amendment to the Agreement with Maxim Healthcare Staffing) was pulled from consent and deferred to a future meeting. Bond consent item 6.6 was removed (mentioned as '6.6 being removed' at ~486s, though the formal agenda only lists five items under Section 6). Public comment (Section 5) was technically revisited twice — once at ~440s before bond consent, and again at ~549s (and again at ~5118s) after a speaker submitted a card late. Items were otherwise taken in agenda order.",
+    "agendaChanges": "Items 8.1, 8.2, 8.3 (second readings) and 8.4 (Measure U addendum) were moved to the Consent Agenda per Trustee Wells' motion during Changes to the Agenda. Item 7.6 (Maxim Healthcare Staffing Amendment) was pulled from Consent Items by Dr. Baker and will return at a future meeting. Oral Communication (Section 5) was revisited after Section 6 (Bond Program Consent Items) when a late public speaker card was submitted by Bree Hanny, then again briefly before adjournment for a second public speaker (Lisbeth Estrada) via interpretation after the Information item presentations.",
     "items": [
       {
         "itemLabel": "1",
@@ -471,9 +463,9 @@
       },
       {
         "itemLabel": "2",
-        "title": "Welcome by the School Board President",
+        "title": "Welcome",
         "phases": {
-          "opened": 312,
+          "opened": 316,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -487,7 +479,7 @@
         "itemLabel": "3",
         "title": "Changes to the Agenda",
         "phases": {
-          "opened": 390,
+          "opened": 384,
           "presentation": null,
           "publicComment": null,
           "discussion": 390,
@@ -501,14 +493,14 @@
         "itemLabel": "4",
         "title": "Approval of Agenda",
         "phases": {
-          "opened": 430,
+          "opened": 425,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 440,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 435,
+            "type": "voice vote",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -519,24 +511,24 @@
         "itemLabel": "5",
         "title": "Oral Communication",
         "phases": {
-          "opened": 440,
+          "opened": 442,
           "presentation": null,
-          "publicComment": 440,
+          "publicComment": 449,
           "discussion": null,
           "vote": null
         },
         "publicComments": [
           {
-            "name": "Bri Hanney",
-            "startSeconds": 678,
-            "endSeconds": 883,
-            "summary": "Expressed concern that a book about gender identity ('True You: A Gender Journey') was read to third graders, calling it presenting controversial theory as fact, and asked the board about school values, curriculum transparency, and parent notification processes."
+            "name": "Bree Hanny",
+            "startSeconds": 674,
+            "endSeconds": 873,
+            "summary": "Raised concerns about a third-grade class being read the book 'True You: A Gender Journey' by middle school GSA students, arguing it presents gender theory as fact and asked for more transparency with parents about such curriculum content."
           },
           {
-            "name": "Lizbeth Estrada",
-            "startSeconds": 5383,
-            "endSeconds": 5648,
-            "summary": "A Hoover School parent (speaking via interpreter Michelle Ramon) asked the board for a safety guard and security measures in the preschool area near the park and Boys and Girls Club, citing recent safety incidents and concern for students and staff."
+            "name": "Lisbeth Estrada",
+            "startSeconds": 5378,
+            "endSeconds": 5630,
+            "summary": "A Hoover School parent (translated by Michelle Ramon) requested additional security/safety measures, such as a guard, for the preschool/special day class area near the park and Boys and Girls Club adjoining Hoover School."
           }
         ],
         "consent": false,
@@ -544,16 +536,16 @@
       },
       {
         "itemLabel": "6",
-        "title": "Bond Program Consent Items – Approval of Consent Items",
+        "title": "Bond Program Consent Items",
         "phases": {
-          "opened": 486,
+          "opened": 493,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 535,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 536,
+            "type": "voice vote",
+            "result": "approved (minus item 6.6, pulled for future meeting)"
           }
         },
         "publicComments": [],
@@ -562,106 +554,16 @@
       },
       {
         "itemLabel": "7",
-        "title": "Consent Items – Approval of Consent Items (without 7.6)",
+        "title": "Consent Items",
         "phases": {
-          "opened": 901,
+          "opened": 894,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "7.1",
-        "title": "Approval of October 21st Board Minutes",
-        "phases": {
-          "opened": 901,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "7.2",
-        "title": "Approval of October 26th Board Minutes",
-        "phases": {
-          "opened": 901,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "7.3",
-        "title": "Approval of Amendment to the August 24th Board Minutes",
-        "phases": {
-          "opened": 901,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "7.4",
-        "title": "Ratification of Warrant Registers, October 1, 2022 - October 31, 2022",
-        "phases": {
-          "opened": 901,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "7.5",
-        "title": "Approval of the First Amendment to the Agreement between Redwood City School District and Maxim Healthcare Staffing, Inc.",
-        "phases": {
-          "opened": 901,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
+            "type": "voice vote",
+            "result": "approved (minus item 7.6, pulled)"
           }
         },
         "publicComments": [],
@@ -670,7 +572,7 @@
       },
       {
         "itemLabel": "7.6",
-        "title": "Approval of the First Amendment to the Agreement between Redwood City School District and Maxim Healthcare Staffing, Inc. [pulled item — deferred]",
+        "title": "Approval of the First Amendment to the Agreement between Redwood City School District and Maxim Healthcare Staffing, Inc.",
         "phases": {
           "opened": 417,
           "presentation": null,
@@ -684,16 +586,16 @@
       },
       {
         "itemLabel": "8.1",
-        "title": "Second Reading and Approval of Board Policy 3320 – Claims and Actions Against the District (moved to consent)",
+        "title": "Second Reading and Approval of Board Policy 3320 - Claims and Actions Against the District",
         "phases": {
-          "opened": 901,
+          "opened": 390,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
+            "type": "voice vote (bundled with consent)",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -702,16 +604,16 @@
       },
       {
         "itemLabel": "8.2",
-        "title": "Second Reading and Approval of Board Policy 3516.5 – Emergency Schedules (moved to consent)",
+        "title": "Second Reading and Approval of Board Policy 3516.5 - Emergency Schedules",
         "phases": {
-          "opened": 901,
+          "opened": 390,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
+            "type": "voice vote (bundled with consent)",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -720,16 +622,16 @@
       },
       {
         "itemLabel": "8.3",
-        "title": "Second Reading and Approval of Board Policy 5141 – Health Care and Emergencies (moved to consent)",
+        "title": "Second Reading and Approval of Board Policy 5141 - Health Care and Emergencies",
         "phases": {
-          "opened": 901,
+          "opened": 390,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
+            "type": "voice vote (bundled with consent)",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -738,16 +640,16 @@
       },
       {
         "itemLabel": "8.4",
-        "title": "Approval of Addendum to 2022-23 Measure U Application for Clifford School (moved to consent)",
+        "title": "Approval of Addendum to 2022-23 Measure U Application for Clifford School",
         "phases": {
-          "opened": 901,
+          "opened": 390,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 917,
-            "type": "voice",
-            "result": "unanimous aye (bundled with consent)"
+            "type": "voice vote (bundled with consent)",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -756,24 +658,10 @@
       },
       {
         "itemLabel": "9",
-        "title": "Report from Board Members and Superintendent",
+        "title": "Board and Superintendent Reports",
         "phases": {
-          "opened": 930,
-          "presentation": 940,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "10",
-        "title": "Information",
-        "phases": {
-          "opened": 1800,
-          "presentation": null,
+          "opened": 917,
+          "presentation": 945,
           "publicComment": null,
           "discussion": null,
           "vote": null
@@ -786,10 +674,10 @@
         "itemLabel": "10.1",
         "title": "San Mateo County Office of Education Review of 2021-22 Unaudited Actuals",
         "phases": {
-          "opened": 1800,
+          "opened": 1796,
           "presentation": null,
           "publicComment": null,
-          "discussion": 1819,
+          "discussion": 1829,
           "vote": null
         },
         "publicComments": [],
@@ -800,8 +688,8 @@
         "itemLabel": "10.2",
         "title": "Empowered Math and Reading Teachers Presentation",
         "phases": {
-          "opened": 1908,
-          "presentation": 1924,
+          "opened": 1911,
+          "presentation": 1942,
           "publicComment": null,
           "discussion": 4150,
           "vote": null
@@ -814,10 +702,10 @@
         "itemLabel": "11",
         "title": "Correspondence",
         "phases": {
-          "opened": 5648,
+          "opened": 5644,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 5670,
           "vote": null
         },
         "publicComments": [],
@@ -826,9 +714,9 @@
       },
       {
         "itemLabel": "12",
-        "title": "Possible Other Business/Suggested Items for Future Agenda",
+        "title": "Other Business/Suggested Items For Future Agenda",
         "phases": {
-          "opened": 5694,
+          "opened": 5692,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -840,9 +728,9 @@
       },
       {
         "itemLabel": "13",
-        "title": "Changes to the Board Meetings Calendar",
+        "title": "Board Meetings Calendar",
         "phases": {
-          "opened": 5710,
+          "opened": 5698,
           "presentation": null,
           "publicComment": null,
           "discussion": 5710,
@@ -861,9 +749,9 @@
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 5847,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 5846,
+            "type": "voice vote",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -872,7 +760,7 @@
       }
     ]
   },
-  "cachedAt": "2026-07-23T09:51:59.768Z",
-  "inputTokens": 19500,
-  "outputTokens": 3384
+  "cachedAt": "2026-12-24T16:56:49.213Z",
+  "inputTokens": 27765,
+  "outputTokens": 3595
 }
