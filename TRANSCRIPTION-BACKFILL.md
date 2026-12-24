@@ -38,8 +38,8 @@ custom_spelling (reserved for the separate normalization pass).
 `~dew/rcsd-backfill/` (home filesystem, 1.2TB free; /mnt/data is root-owned)** — never the Actions runner workspace, so scheduled
 pipeline runs can't collide with it. Audio is pre-staged from the R2 mirror
 (`data.rcsd.info/audio/{videoId}.webm`), not YouTube. Resumable: transcripts
-already showing `speech_model_used: 'universal-3-5-pro'` are skipped on
-restart. Sequential; expected wall time ~8–12 h.
+already showing `speech_model_used: 'universal-3-5-pro'` (or, since the
+2026-12-24 model switch, `'assemblyai-stt-3-7'`) are skipped on restart. Sequential; expected wall time ~8–12 h.
 
 ## Publish gate (deliberate)
 

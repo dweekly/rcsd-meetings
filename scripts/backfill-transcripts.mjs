@@ -7,8 +7,8 @@
  * from the R2 mirror at data.rcsd.info/audio/ (never YouTube in bulk), and runs
  * transcribe-assemblyai.mjs one date at a time with --force.
  *
- * Resumable: a cached transcript whose speech_model_used is already
- * 'universal-3-5-pro' is skipped, so a crashed or interrupted run continues
+ * Resumable: a cached transcript whose speech_model_used is already in
+ * CURRENT_MODELS is skipped, so a crashed or interrupted run continues
  * where it left off. Failures are retried once at the end.
  *
  * Run from a standalone clone, NOT the Actions runner workspace:
@@ -24,6 +24,11 @@ const AUDIO_DIR = resolve(ROOT, 'artifacts/audio');
 const CACHE_DIR = resolve(ROOT, 'artifacts/transcripts-aai');
 mkdirSync(AUDIO_DIR, { recursive: true });
 mkdirSync(CACHE_DIR, { recursive: true });
+
+// Models that need no re-transcription. Must include the model that
+// transcribe-assemblyai.mjs requests: otherwise every finished date counts as
+// failed and is paid for a second time by the retry pass.
+const CURRENT_MODELS = new Set(['universal-3-5-pro', 'assemblyai-stt-3-7']);
 
 const log = (msg) => console.log(`[${new Date().toISOString()}] ${msg}`);
 
@@ -46,7 +51,7 @@ function isDone(vid) {
   const p = resolve(CACHE_DIR, `${vid}.json`);
   if (!existsSync(p)) return false;
   try {
-    return JSON.parse(readFileSync(p, 'utf-8')).speech_model_used === 'universal-3-5-pro';
+    return CURRENT_MODELS.has(JSON.parse(readFileSync(p, 'utf-8')).speech_model_used);
   } catch {
     return false;
   }
@@ -135,7 +140,7 @@ for (const { vid } of recordings) {
   if (!existsSync(p)) continue;
   try {
     const t = JSON.parse(readFileSync(p, 'utf-8'));
-    if (t.speech_model_used !== 'universal-3-5-pro') continue;
+    if (!CURRENT_MODELS.has(t.speech_model_used)) continue;
     counts.push(new Set((t.utterances || []).map((u) => u.speaker)).size);
     confusables += (t.text.match(/\bLCP\b|Trustee Lee\b/g) || []).length;
     esWords += (t.text.match(/\b(gracias|escuela|estudiantes|niños|familias|buenas noches)\b/gi) || []).length;
@@ -144,8 +149,8 @@ for (const { vid } of recordings) {
   }
 }
 counts.sort((a, b) => a - b);
-log(`transcripts on 3.5 Pro: ${counts.length}/${recordings.length}`);
+log(`transcripts on 3.5 Pro or 3.7: ${counts.length}/${recordings.length}`);
 log(`speaker counts: min ${counts[0]}, median ${counts[Math.floor(counts.length / 2)]}, max ${counts.at(-1)}`);
 log(`known-confusable hits (LCP / Trustee Lee): ${confusables}`);
 log(`spanish marker words across corpus: ${esWords}`);
-log(failed.length ? `INCOMPLETE — failed dates: ${failed.join(', ')}` : 'COMPLETE — all recordings on universal-3-5-pro');
+log(failed.length ? `INCOMPLETE — failed dates: ${failed.join(', ')}` : 'COMPLETE — all recordings on 3.5 Pro or 3.7');
