@@ -268,10 +268,19 @@ const budgetCSS = `
     color: var(--green-mid);
     text-decoration-color: var(--green-mid);
   }
+  /* The faint rule color disappears on the tinted callout backgrounds. */
+  .callout .source a { text-decoration-color: currentColor; }
+  /* Edge shadows show only while columns are hidden on that side: the cream
+     covers scroll with the table, the shadows stay put. */
   .table-wrap {
     overflow-x: auto;
     margin: 1.2rem 0 1.5rem;
     -webkit-overflow-scrolling: touch;
+    background:
+      linear-gradient(to right, var(--cream) 40%, transparent) left / 32px 100% no-repeat local,
+      linear-gradient(to left, var(--cream) 40%, transparent) right / 32px 100% no-repeat local,
+      linear-gradient(to right, rgba(0,0,0,0.22), transparent) left / 14px 100% no-repeat scroll,
+      linear-gradient(to left, rgba(0,0,0,0.22), transparent) right / 14px 100% no-repeat scroll;
   }
   table {
     width: 100%;
