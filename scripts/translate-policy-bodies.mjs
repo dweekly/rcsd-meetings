@@ -40,6 +40,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import Anthropic from '@anthropic-ai/sdk';
+import { stopProblem, textOf } from './lib/claude-response.mjs';
 import {
   buildLlmCacheFingerprint,
   getInstalledPackageVersion,
@@ -62,14 +63,15 @@ const limitIdx = process.argv.indexOf('--limit');
 const LIMIT = limitIdx >= 0 ? parseInt(process.argv[limitIdx + 1], 10) : Infinity;
 
 // Task spec for this dataset names Sonnet explicitly; Claude model ids have
-// no date suffix (claude-api skill, models table cached 2026-05-26).
-const MODEL = 'claude-sonnet-5';
-// Pricing per million tokens for claude-sonnet-5, from the claude-api skill's
-// model table (cached 2026-06-24): $3 input / $15 output standard. Intro
-// pricing ($2/$10 through 2026-08-31) is deliberately not encoded; cost
-// estimates use standard rates.
-const INPUT_USD_PER_MTOK = 3.0;
-const OUTPUT_USD_PER_MTOK = 15.0;
+// no date suffix (claude-api skill, models table cached 2026-12-10).
+const MODEL = 'claude-sonnet-5-6';
+// Thinking can't be turned off on Sonnet 5.6; `low` effort keeps it brief.
+const EFFORT = 'low';
+// Pricing per million tokens for claude-sonnet-5-6, from the claude-api skill's
+// model table (cached 2026-12-10): $2 input / $10 output. Thinking tokens bill
+// as output.
+const INPUT_USD_PER_MTOK = 2.0;
+const OUTPUT_USD_PER_MTOK = 10.0;
 
 // Bodies over this size are split at paragraph boundaries and translated in
 // multiple requests. 20KB English ≈ ~5K tokens in and ~7K tokens out
@@ -113,7 +115,7 @@ const USER_TEMPLATE_ID = 'policy-body-translation-user-v1';
 const USER_TEMPLATE = 'Translate this board policy text to Spanish:\n\n{{contentText}}';
 const OUTPUT_SCHEMA_ID = 'policy-body-translation-text-v1';
 const GENERATION_PARAMETERS = {
-  sent: { max_tokens: MAX_TOKENS, stream: true, thinking: { type: 'disabled' } },
+  sent: { max_tokens: MAX_TOKENS, stream: true, output_config: { effort: EFFORT } },
   providerDefaults: 'unknown',
   unsupported: ['seed'],
 };
@@ -293,9 +295,7 @@ async function callChunk(chunk, invocation, apiClient) {
     // Streaming keeps long responses clear of SDK HTTP timeouts.
     const stream = apiClient.messages.stream({
       model: MODEL,
-      // Disable Sonnet 5's default adaptive thinking — mechanical translation
-      // doesn't need billed reasoning tokens.
-      thinking: { type: 'disabled' },
+      output_config: { effort: EFFORT },
       max_tokens: MAX_TOKENS,
       system: SYSTEM_PROMPT,
       messages: [{ role: 'user', content: userPrompt }],
@@ -317,14 +317,10 @@ async function callChunk(chunk, invocation, apiClient) {
 
   const usage = responseUsage(response);
   addUsage(usage);
-  const out = response.content
-    .filter(b => b.type === 'text')
-    .map(b => b.text)
-    .join('');
+  const out = textOf(response);
   const errors = [];
-  if (response.stop_reason !== 'end_turn') {
-    errors.push(`unexpected stop_reason "${response.stop_reason}"`);
-  }
+  const stopped = stopProblem(response);
+  if (stopped) errors.push(stopped);
   if (!out.trim()) errors.push('empty translation');
   const attempt = {
     attempt: attemptNumber,

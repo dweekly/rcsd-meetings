@@ -112,9 +112,11 @@ It is what lets the two generators coexist safely:
 
 ### Model
 
-`claude-sonnet-4-6` — reading a three-hour meeting and telling a decision from a
-discussion of one is the whole task. The agenda-title path stays on Haiku, where
-there is nothing to reason about. Model ids in this project carry no date suffix.
+`claude-sonnet-5-6` at `medium` effort — reading a three-hour meeting and telling
+a decision from a discussion of one is the whole task. The agenda-title path uses
+the same model at `low`, where there is nothing to reason about. Summaries keep
+the model that wrote them in `meeting-summaries-provenance.json`; those generated
+before this change say `claude-sonnet-4-6`. Model ids in this project carry no date suffix.
 
 ### Accuracy guardrails
 

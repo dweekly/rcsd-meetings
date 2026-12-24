@@ -38,6 +38,7 @@ import { fileURLToPath } from 'url';
 import Anthropic from '@anthropic-ai/sdk';
 import { config } from 'dotenv';
 
+import { finishedText } from './lib/claude-response.mjs';
 import { rankItems } from './lib/agenda-weight.mjs';
 import { getSummaryKey } from './lib/meeting-summary-key.mjs';
 import { readProvenance, PROVENANCE_FILENAME, summaryHash, matchesRecordedSummary } from './lib/summary-provenance.mjs';
@@ -52,10 +53,10 @@ const ES_PATH = resolve(ROOT, 'data/meeting-summaries-es.json');
 const PROV_PATH = resolve(ROOT, PROVENANCE_FILENAME);
 
 // Reading a three-hour meeting and telling a decision from a discussion of one
-// is the whole task here, so this path uses a reasoning model. The agenda-title
-// path in generate-meeting-summaries.mjs stays on Haiku, where there is nothing
-// to reason about. Model ids in this project carry no date suffix.
-const MODEL = 'claude-sonnet-4-6';
+// is the whole task here, so this path runs at `medium` effort. The agenda-title
+// path in generate-meeting-summaries.mjs uses the same model at `low`, where there
+// is nothing to reason about. Model ids in this project carry no date suffix.
+const MODEL = 'claude-sonnet-5-6';
 
 // The full transcript is sent. The largest board meeting in the 2025-26 school
 // year is 208,054 characters (2025-11-12), roughly 52,000 tokens, which fits
@@ -308,11 +309,13 @@ for (const meeting of selected) {
     for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
     const response = await client.messages.create({
       model: MODEL,
-      max_tokens: 1200,
+      // Thinking is always on and counts toward this limit as well as the reply.
+      max_tokens: 16000,
+      output_config: { effort: 'medium' },
       messages: [{ role: 'user', content: prompt + correction }],
     });
 
-    let raw = response.content[0].text.trim();
+    let raw = finishedText(response);
     raw = raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '');
     try {
       parsed = JSON.parse(raw);

@@ -41,6 +41,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, openSync, closeSy
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import Anthropic from '@anthropic-ai/sdk';
+import { stopProblem, textOf } from './lib/claude-response.mjs';
 import {
   buildLlmCacheFingerprint,
   getInstalledPackageVersion,
@@ -61,16 +62,18 @@ const SDK_VERSION = getInstalledPackageVersion('@anthropic-ai/sdk', import.meta.
 const FORCE = process.argv.includes('--force');
 
 // Task spec for this dataset names Sonnet explicitly; Claude model ids have
-// no date suffix (claude-api skill, models table cached 2026-05-26).
-const MODEL = 'claude-sonnet-5';
-// Pricing per million tokens for claude-sonnet-5, from the claude-api skill's
-// model table (cached 2026-06-24): $3 input / $15 output standard. Intro
-// pricing ($2/$10 through 2026-08-31) is deliberately not encoded; cost
-// estimates use standard rates.
-const INPUT_USD_PER_MTOK = 3.0;
-const OUTPUT_USD_PER_MTOK = 15.0;
-// Two one-sentence summaries — 1024 tokens is generous headroom.
-const MAX_TOKENS = 1024;
+// no date suffix (claude-api skill, models table cached 2026-12-10).
+const MODEL = 'claude-sonnet-5-6';
+// Thinking can't be turned off on Sonnet 5.6; `low` effort keeps it brief.
+const EFFORT = 'low';
+// Pricing per million tokens for claude-sonnet-5-6, from the claude-api skill's
+// model table (cached 2026-12-10): $2 input / $10 output. Thinking tokens bill
+// as output.
+const INPUT_USD_PER_MTOK = 2.0;
+const OUTPUT_USD_PER_MTOK = 10.0;
+// Two one-sentence summaries need few tokens, but thinking counts toward this
+// limit too, so leave room for it.
+const MAX_TOKENS = 8000;
 // 6 parallel requests: fast enough for ~600 policies without brushing
 // against per-minute rate limits.
 const CONCURRENCY = 6;
@@ -133,7 +136,7 @@ Policy text:
 {{contentText}}{{validationFeedback}}`;
 const OUTPUT_SCHEMA_ID = 'policy-bilingual-summary-v1';
 const GENERATION_PARAMETERS = {
-  sent: { max_tokens: MAX_TOKENS, thinking: { type: 'disabled' } },
+  sent: { max_tokens: MAX_TOKENS, output_config: { effort: EFFORT } },
   providerDefaults: 'unknown',
   unsupported: ['seed'],
 };
@@ -337,13 +340,10 @@ export async function summarizePolicy(policy, { apiClient = getClient() } = {}) 
     try {
       response = await apiClient.messages.create({
         model: MODEL,
-        // Disable Sonnet 5's default adaptive thinking — one-sentence
-        // summaries don't need billed reasoning tokens.
-        thinking: { type: 'disabled' },
         max_tokens: MAX_TOKENS,
         // No cache_control: the system prompt is below the model's cacheable minimum.
         system: SYSTEM_PROMPT,
-        output_config: { format: { type: 'json_schema', schema: OUTPUT_SCHEMA } },
+        output_config: { effort: EFFORT, format: { type: 'json_schema', schema: OUTPUT_SCHEMA } },
         messages: [{ role: 'user', content: prompt }],
       });
     } catch (err) {
@@ -368,13 +368,15 @@ export async function summarizePolicy(policy, { apiClient = getClient() } = {}) 
     const usage = responseUsage(response);
     addUsage(usage);
 
-    const text = response.content.find((b) => b.type === 'text')?.text || '';
+    const text = textOf(response);
+    const stopped = stopProblem(response);
     let parsed = null;
     try { parsed = JSON.parse(text); } catch { /* validation handles it */ }
 
-    const problems = parsed
-      ? [...validateSummary(parsed.en, 'en'), ...validateSummary(parsed.es, 'es')]
-      : ['response was not parseable JSON'];
+    let problems;
+    if (stopped) problems = [stopped];
+    else if (parsed) problems = [...validateSummary(parsed.en, 'en'), ...validateSummary(parsed.es, 'es')];
+    else problems = ['response was not parseable JSON'];
     const valid = problems.length === 0;
     invocation.attempts.push({
       attempt: attemptNumber,

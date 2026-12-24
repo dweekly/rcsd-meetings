@@ -15,6 +15,7 @@
  */
 
 import Anthropic from '@anthropic-ai/sdk';
+import { finishedText } from './lib/claude-response.mjs';
 import { readFileSync, writeFileSync, existsSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
@@ -61,19 +62,22 @@ async function translateStrings(texts) {
   const flush = async () => {
     if (batch.length === 0) return;
     const stream = await client.messages.stream({
-      model: 'claude-sonnet-5',
-      // Disable Sonnet 5's default adaptive thinking: mechanical translation
-      // doesn't benefit and reasoning tokens bill at output rates.
-      thinking: { type: 'disabled' },
+      model: 'claude-sonnet-5-6',
+      // Thinking can't be turned off on Sonnet 5.6; `low` effort keeps it brief
+      // for mechanical translation.
+      output_config: { effort: 'low' },
       max_tokens: 32768,
       system: SYSTEM_PROMPT,
       messages: [{ role: 'user', content: JSON.stringify(batch) }],
     });
     const resp = await stream.finalMessage();
+    // Throws on a refusal or a cut-off reply, so the meeting is retried next run
+    // rather than cached with English text in the Spanish file.
+    const text = finishedText(resp);
     let arr;
     try {
-      const m = resp.content[0].text.match(/\[[\s\S]*\]/);
-      arr = JSON.parse(m ? m[0] : resp.content[0].text);
+      const m = text.match(/\[[\s\S]*\]/);
+      arr = JSON.parse(m ? m[0] : text);
     } catch { arr = null; }
     batch.forEach((src, i) => {
       const v = arr && arr[i];

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Generate concise per-meeting summaries for meetings that don't have them yet.
- * Uses Claude Haiku to produce 1-2 sentence summaries from agenda item titles.
+ * Uses Claude Sonnet to produce 1-2 sentence summaries from agenda item titles.
  * Generates both English and Spanish summaries in a single API call.
  *
  * Output: data/meeting-summaries.json (EN), data/meeting-summaries-es.json (ES)
@@ -15,6 +15,7 @@ import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import Anthropic from '@anthropic-ai/sdk';
 import { config } from 'dotenv';
+import { finishedText } from './lib/claude-response.mjs';
 import { rankItems } from './lib/agenda-weight.mjs';
 import { getSummaryKey } from './lib/meeting-summary-key.mjs';
 import { readProvenance, isTranscriptDerived } from './lib/summary-provenance.mjs';
@@ -175,7 +176,7 @@ for (const meeting of needsSummary) {
   const hasTimeSignal = ranked.length > 0;
 
   // The model is given the ORDER the allocations imply, never the minutes
-  // themselves: told "35 min", Haiku writes "a 35-minute update on..." into public
+  // themselves: told "35 min", Haiku 4.5 wrote "a 35-minute update on..." into public
   // preview text, and no instruction stopped it. Ranking is the signal we want;
   // the scheduling minutiae are not.
   //
@@ -267,12 +268,14 @@ Respond with exactly this JSON format (no markdown code fences, just raw JSON):
 
   try {
     const response = await client.messages.create({
-      model: 'claude-haiku-4-5-20251001',
-      max_tokens: 1024,
+      model: 'claude-sonnet-5-6',
+      // Thinking is always on and counts toward this limit as well as the reply.
+      max_tokens: 8000,
+      output_config: { effort: 'low' },
       messages: [{ role: 'user', content: prompt }],
     });
 
-    const text = response.content[0].text.trim();
+    const text = finishedText(response);
     let parsed;
     try {
       parsed = JSON.parse(text);
