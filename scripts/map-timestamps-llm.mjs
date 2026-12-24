@@ -197,6 +197,12 @@ async function main() {
   let staleQueued = 0;
   let staleDeferred = 0;
 
+  // Some dates hold several agenda records for one video (a study session and
+  // the regular meeting). They need a cache file each: sharing {date}.json made
+  // each one overwrite the other, so all of them were bought again every run.
+  const meetingsOnDate = new Map();
+  for (const m of data.meetings) meetingsOnDate.set(m.date, (meetingsOnDate.get(m.date) || 0) + 1);
+
   for (const meeting of data.meetings) {
     if (dateFilter && meeting.date !== dateFilter) continue;
     if (!meeting.youtube) { skipped++; continue; }
@@ -206,12 +212,16 @@ async function main() {
     if (!existsSync(aaiPath)) { skipped++; continue; }
 
     // Check cache
-    const cacheFile = resolve(CACHE_DIR, `${meeting.date}.json`);
+    const dateCacheFile = resolve(CACHE_DIR, `${meeting.date}.json`);
+    const cacheFile = meetingsOnDate.get(meeting.date) > 1
+      ? resolve(CACHE_DIR, `${meeting.slug}.json`)
+      : dateCacheFile;
+    const cachedFile = existsSync(cacheFile) ? cacheFile : dateCacheFile;
     const aaiRaw = readFileSync(aaiPath, 'utf-8');
     const aaiHash = createHash('sha256').update(aaiRaw).digest('hex').slice(0, 16);
-    if (!force && existsSync(cacheFile)) {
+    if (!force && existsSync(cachedFile)) {
       try {
-        const cacheData = JSON.parse(readFileSync(cacheFile, 'utf-8'));
+        const cacheData = JSON.parse(readFileSync(cachedFile, 'utf-8'));
         if (cacheData.result && cacheData.items?.length === meeting.items.length) {
           if (cacheData.transcriptHash === aaiHash) {
             timestampMap[meeting.date] = cacheData.result;
