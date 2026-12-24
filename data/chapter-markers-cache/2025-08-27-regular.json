@@ -2,24 +2,24 @@
   "date": "2025-08-27",
   "slug": "2025-08-27-regular",
   "itemCount": 36,
-  "transcriptHash": "7666cb9dbe2e4950",
+  "transcriptHash": "010ce992e97cdaa8",
   "llmResponse": {
     "speakers": {
       "A": {
         "name": "Mike Wells",
-        "role": "Board President"
+        "role": "President"
       },
       "B": {
         "name": "Evelyn Sanchez",
         "role": "Executive Assistant to Superintendent / Board Secretary"
       },
       "C": {
-        "name": "Cecilia I. Márquez",
-        "role": "Board Clerk"
-      },
-      "D": {
         "name": "David Li",
         "role": "Trustee"
+      },
+      "D": {
+        "name": "Cecilia I. Márquez",
+        "role": "Clerk"
       },
       "E": {
         "name": "David Weekly",
@@ -30,23 +30,23 @@
         "role": "Trustee"
       },
       "G": {
-        "name": "John Baker",
-        "role": "Superintendent"
-      },
-      "H": {
-        "name": "Martín Cervantes",
-        "role": "Interim Bond Director / Director of Facilities"
-      },
-      "I": {
         "name": "Wendy Kelly",
         "role": "Deputy Superintendent"
       },
+      "H": {
+        "name": "Unidentified speaker",
+        "role": "unclear (brief acknowledgments)"
+      },
+      "I": {
+        "name": "John Baker",
+        "role": "Superintendent"
+      },
       "J": {
-        "name": "Megan Daw",
-        "role": "NV5 Energy Consultant"
+        "name": "Martin Cervantes",
+        "role": "Interim Bond Director / Director of Facilities"
       }
     },
-    "agendaChanges": "Item 8.2 (First Reading and Discussion of Board Policy 1112: Media Relations) was removed from the agenda before approval. Item 9.2 (Approval of the School Assignments and Committee Assignments for Board Members) was pulled from the consent calendar for individual discussion and voted on separately as an action item. Agenda item 8.3 was discussed as the first discussion item following the removal of 8.2, becoming effectively 8.3 (BP 1114), then 8.4 (BP 3320), then 8.5 (BP 5145.13), then 8.6 (BB 9010). Item 10.3 (Resolutions 4 and 5) was presented by Martín Cervantes.",
+    "agendaChanges": "Item 8.2 (First Reading and Discussion of Board Policy 1112: Media Relations) was removed/pulled from the agenda during Changes to the Agenda and not discussed. Item 9.2 (Approval of School Assignments and Committee Assignments) was pulled from the Consent Items for individual discussion.",
     "items": [
       {
         "itemLabel": "1",
@@ -63,7 +63,7 @@
         "pulled": false
       },
       {
-        "itemLabel": "Roll Call",
+        "itemLabel": "1.1",
         "title": "Roll Call",
         "phases": {
           "opened": 11,
@@ -94,7 +94,7 @@
         "itemLabel": "3",
         "title": "Changes to the Agenda",
         "phases": {
-          "opened": 20,
+          "opened": 93,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -108,14 +108,14 @@
         "itemLabel": "4",
         "title": "Approval of the Agenda",
         "phases": {
-          "opened": 103,
+          "opened": 101,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 110,
-            "type": "voice",
-            "result": "approved with removal of item 8.2"
+            "seconds": 109,
+            "type": "voice vote",
+            "result": "approved (with removal of item 8.2)"
           }
         },
         "publicComments": [],
@@ -140,13 +140,13 @@
         "itemLabel": "6",
         "title": "Approval of the Bond Program Consent Items",
         "phases": {
-          "opened": 121,
+          "opened": 118,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 136,
-            "type": "voice",
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -155,55 +155,13 @@
         "pulled": false
       },
       {
-        "itemLabel": "7",
-        "title": "Bond Program Action Items",
-        "phases": {
-          "opened": null,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "8",
-        "title": "Discussion Items",
-        "phases": {
-          "opened": 138,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
         "itemLabel": "8.1",
         "title": "Discussion on the Process for a National Search for the Next Superintendent of Schools",
         "phases": {
-          "opened": 138,
-          "presentation": null,
+          "opened": 137,
+          "presentation": 198,
           "publicComment": null,
-          "discussion": 504,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "8.2",
-        "title": "First Reading and Discussion of Board Policy 1112: Media Relations",
-        "phases": {
-          "opened": null,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
+          "discussion": 500,
           "vote": null
         },
         "publicComments": [],
@@ -214,10 +172,10 @@
         "itemLabel": "8.3",
         "title": "First Reading and Discussion of Board Policy 1114: District-Sponsored Social Media",
         "phases": {
-          "opened": 1287,
-          "presentation": 1314,
+          "opened": 1297,
+          "presentation": 1312,
           "publicComment": null,
-          "discussion": 1378,
+          "discussion": 1359,
           "vote": null
         },
         "publicComments": [],
@@ -228,8 +186,8 @@
         "itemLabel": "8.4",
         "title": "First Reading and Discussion of Board Policy 3320: Claims And Actions Against The District",
         "phases": {
-          "opened": 1418,
-          "presentation": 1450,
+          "opened": 1440,
+          "presentation": 1447,
           "publicComment": null,
           "discussion": 1575,
           "vote": null
@@ -242,8 +200,8 @@
         "itemLabel": "8.5",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 5145.13: Response To Immigration Enforcement",
         "phases": {
-          "opened": 1575,
-          "presentation": 1599,
+          "opened": 1588,
+          "presentation": 1597,
           "publicComment": null,
           "discussion": 1643,
           "vote": null
@@ -256,10 +214,10 @@
         "itemLabel": "8.6",
         "title": "First Reading and Discussion of Board Bylaw 9010: Public Statements",
         "phases": {
-          "opened": 1986,
-          "presentation": 2003,
+          "opened": 1993,
+          "presentation": 2002,
           "publicComment": null,
-          "discussion": 2031,
+          "discussion": 2029,
           "vote": null
         },
         "publicComments": [],
@@ -268,34 +226,16 @@
       },
       {
         "itemLabel": "9",
-        "title": "Approval of Consent Items (excluding 9.2)",
+        "title": "Approval of Consent Items",
         "phases": {
           "opened": 2493,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 2499,
           "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9.1",
-        "title": "Approval of the August 12, 2025, Board Meeting Minutes",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
+            "seconds": 2579,
+            "type": "voice vote",
+            "result": "approved (minus item 9.2)"
           }
         },
         "publicComments": [],
@@ -306,13 +246,13 @@
         "itemLabel": "9.2",
         "title": "Approval of the School Assignments and Committee Assignments for Board Members for the 2025–26 School Year",
         "phases": {
-          "opened": 2585,
+          "opened": 2589,
           "presentation": null,
           "publicComment": null,
-          "discussion": 2597,
+          "discussion": 2596,
           "vote": {
-            "seconds": 2648,
-            "type": "voice",
+            "seconds": 2650,
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -321,120 +261,16 @@
         "pulled": true
       },
       {
-        "itemLabel": "9.3",
-        "title": "Approval of Kennedy Middle School Field Trip to Yosemite – October 19 - 24, 2025",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9.4",
-        "title": "Approval of the Agreement between Redwood City School District and One Life Counseling for the 2025-2026 School Year",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9.5",
-        "title": "Approval of the Agreement between Redwood City School District and College Advising Prep for the 2025-2026 School Year",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9.6",
-        "title": "Approval of the Agreement between the Redwood City School District and One Life Counseling Center for the 2025-2026 School Year for Services during the Extended Learning Programs",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9.7",
-        "title": "Adoption of Resolution No. 6 to Engage a Third-Party Administrator for the District's existing 403b and 457b Voluntary Deferred Compensation Retirement Plans",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": 2500,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "10",
-        "title": "Action Items",
-        "phases": {
-          "opened": 2653,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
         "itemLabel": "10.1",
         "title": "Readoption of the Local Control and Accountability Plan (LCAP) for the 2025/2026 School Year",
         "phases": {
-          "opened": 2653,
-          "presentation": 2664,
+          "opened": 2654,
+          "presentation": 2662,
           "publicComment": null,
-          "discussion": 2716,
+          "discussion": 2715,
           "vote": {
-            "seconds": 2731,
-            "type": "voice",
+            "seconds": 2730,
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -447,12 +283,12 @@
         "title": "Approval of the Expanded Learning Opportunities Program Guide for 2025-2026",
         "phases": {
           "opened": 2735,
-          "presentation": 2747,
+          "presentation": null,
           "publicComment": null,
-          "discussion": 2758,
+          "discussion": 2752,
           "vote": {
-            "seconds": 2845,
-            "type": "voice",
+            "seconds": 2840,
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -464,13 +300,13 @@
         "itemLabel": "10.3",
         "title": "Adoption of Resolutions 4 and 5, Approval of Sole Sourcing Resolution and Resolution to Authorize Technology Procurement under PCC 20118.2 for EV Charging Stations Across District Sites",
         "phases": {
-          "opened": 2845,
+          "opened": 2846,
           "presentation": 2865,
           "publicComment": null,
-          "discussion": 2994,
+          "discussion": 3000,
           "vote": {
-            "seconds": 3108,
-            "type": "voice",
+            "seconds": 3107,
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -482,13 +318,13 @@
         "itemLabel": "10.4",
         "title": "Adoption of Resolution No. 7, Approval of Education Code and Title V Options for Teaching Assignments",
         "phases": {
-          "opened": 3117,
-          "presentation": 3127,
+          "opened": 3112,
+          "presentation": 3125,
           "publicComment": null,
-          "discussion": 3148,
+          "discussion": 3146,
           "vote": {
-            "seconds": 3159,
-            "type": "voice",
+            "seconds": 3158,
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -500,10 +336,10 @@
         "itemLabel": "11",
         "title": "Board and Superintendent Reports",
         "phases": {
-          "opened": 3162,
+          "opened": 3161,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3170,
+          "discussion": 3168,
           "vote": null
         },
         "publicComments": [],
@@ -512,12 +348,12 @@
       },
       {
         "itemLabel": "12",
-        "title": "Information on San Mateo County Investment Fund - July 2025",
+        "title": "Information - San Mateo County Investment Fund - July 2025",
         "phases": {
-          "opened": 3325,
+          "opened": 3332,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 3338,
           "vote": null
         },
         "publicComments": [],
@@ -528,10 +364,10 @@
         "itemLabel": "13",
         "title": "Correspondence",
         "phases": {
-          "opened": 3335,
+          "opened": 3342,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3344,
+          "discussion": 3342,
           "vote": null
         },
         "publicComments": [],
@@ -542,10 +378,10 @@
         "itemLabel": "14",
         "title": "Other Business/Suggested Items for Future Agenda",
         "phases": {
-          "opened": 3361,
+          "opened": 3364,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3368,
+          "discussion": 3364,
           "vote": null
         },
         "publicComments": [],
@@ -556,10 +392,10 @@
         "itemLabel": "15",
         "title": "Board of Trustees Meeting Calendar",
         "phases": {
-          "opened": 3419,
+          "opened": 3421,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 3426,
           "vote": null
         },
         "publicComments": [],
@@ -570,13 +406,13 @@
         "itemLabel": "16",
         "title": "Adjournment",
         "phases": {
-          "opened": 3428,
+          "opened": 3429,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 3435,
-            "type": "voice",
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -591,19 +427,19 @@
     "speakers": {
       "A": {
         "name": "Mike Wells",
-        "role": "Board President"
+        "role": "President"
       },
       "B": {
         "name": "Evelyn Sanchez",
         "role": "Executive Assistant to Superintendent / Board Secretary"
       },
       "C": {
-        "name": "Cecilia I. Márquez",
-        "role": "Board Clerk"
-      },
-      "D": {
         "name": "David Li",
         "role": "Trustee"
+      },
+      "D": {
+        "name": "Cecilia I. Márquez",
+        "role": "Clerk"
       },
       "E": {
         "name": "David Weekly",
@@ -614,23 +450,23 @@
         "role": "Trustee"
       },
       "G": {
-        "name": "John Baker",
-        "role": "Superintendent"
-      },
-      "H": {
-        "name": "Martín Cervantes",
-        "role": "Interim Bond Director / Director of Facilities"
-      },
-      "I": {
         "name": "Wendy Kelly",
         "role": "Deputy Superintendent"
       },
+      "H": {
+        "name": "Unidentified speaker",
+        "role": "unclear (brief acknowledgments)"
+      },
+      "I": {
+        "name": "John Baker",
+        "role": "Superintendent"
+      },
       "J": {
-        "name": "Megan Daw",
-        "role": "NV5 Energy Consultant"
+        "name": "Martin Cervantes",
+        "role": "Interim Bond Director / Director of Facilities"
       }
     },
-    "agendaChanges": "Item 8.2 (First Reading and Discussion of Board Policy 1112: Media Relations) was removed from the agenda before approval. Item 9.2 (Approval of the School Assignments and Committee Assignments for Board Members) was pulled from the consent calendar for individual discussion and voted on separately as an action item. Agenda item 8.3 was discussed as the first discussion item following the removal of 8.2, becoming effectively 8.3 (BP 1114), then 8.4 (BP 3320), then 8.5 (BP 5145.13), then 8.6 (BB 9010). Item 10.3 (Resolutions 4 and 5) was presented by Martín Cervantes.",
+    "agendaChanges": "Item 8.2 (First Reading and Discussion of Board Policy 1112: Media Relations) was removed/pulled from the agenda during Changes to the Agenda and not discussed. Item 9.2 (Approval of School Assignments and Committee Assignments) was pulled from the Consent Items for individual discussion.",
     "items": [
       {
         "itemLabel": "1",
@@ -647,7 +483,7 @@
         "pulled": false
       },
       {
-        "itemLabel": "Roll Call",
+        "itemLabel": "1.1",
         "title": "Roll Call",
         "phases": {
           "opened": 11,
@@ -678,7 +514,7 @@
         "itemLabel": "3",
         "title": "Changes to the Agenda",
         "phases": {
-          "opened": 20,
+          "opened": 93,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -692,14 +528,14 @@
         "itemLabel": "4",
         "title": "Approval of the Agenda",
         "phases": {
-          "opened": 103,
+          "opened": 101,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 110,
-            "type": "voice",
-            "result": "approved with removal of item 8.2"
+            "seconds": 109,
+            "type": "voice vote",
+            "result": "approved (with removal of item 8.2)"
           }
         },
         "publicComments": [],
@@ -724,13 +560,13 @@
         "itemLabel": "6",
         "title": "Approval of the Bond Program Consent Items",
         "phases": {
-          "opened": 121,
+          "opened": 118,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 136,
-            "type": "voice",
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -739,55 +575,13 @@
         "pulled": false
       },
       {
-        "itemLabel": "7",
-        "title": "Bond Program Action Items",
-        "phases": {
-          "opened": null,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "8",
-        "title": "Discussion Items",
-        "phases": {
-          "opened": 138,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
         "itemLabel": "8.1",
         "title": "Discussion on the Process for a National Search for the Next Superintendent of Schools",
         "phases": {
-          "opened": 138,
-          "presentation": null,
+          "opened": 137,
+          "presentation": 198,
           "publicComment": null,
-          "discussion": 504,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "8.2",
-        "title": "First Reading and Discussion of Board Policy 1112: Media Relations",
-        "phases": {
-          "opened": null,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
+          "discussion": 500,
           "vote": null
         },
         "publicComments": [],
@@ -798,10 +592,10 @@
         "itemLabel": "8.3",
         "title": "First Reading and Discussion of Board Policy 1114: District-Sponsored Social Media",
         "phases": {
-          "opened": 1287,
-          "presentation": 1314,
+          "opened": 1297,
+          "presentation": 1312,
           "publicComment": null,
-          "discussion": 1378,
+          "discussion": 1359,
           "vote": null
         },
         "publicComments": [],
@@ -812,8 +606,8 @@
         "itemLabel": "8.4",
         "title": "First Reading and Discussion of Board Policy 3320: Claims And Actions Against The District",
         "phases": {
-          "opened": 1418,
-          "presentation": 1450,
+          "opened": 1440,
+          "presentation": 1447,
           "publicComment": null,
           "discussion": 1575,
           "vote": null
@@ -826,8 +620,8 @@
         "itemLabel": "8.5",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 5145.13: Response To Immigration Enforcement",
         "phases": {
-          "opened": 1575,
-          "presentation": 1599,
+          "opened": 1588,
+          "presentation": 1597,
           "publicComment": null,
           "discussion": 1643,
           "vote": null
@@ -840,10 +634,10 @@
         "itemLabel": "8.6",
         "title": "First Reading and Discussion of Board Bylaw 9010: Public Statements",
         "phases": {
-          "opened": 1986,
-          "presentation": 2003,
+          "opened": 1993,
+          "presentation": 2002,
           "publicComment": null,
-          "discussion": 2031,
+          "discussion": 2029,
           "vote": null
         },
         "publicComments": [],
@@ -852,34 +646,16 @@
       },
       {
         "itemLabel": "9",
-        "title": "Approval of Consent Items (excluding 9.2)",
+        "title": "Approval of Consent Items",
         "phases": {
           "opened": 2493,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 2499,
           "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9.1",
-        "title": "Approval of the August 12, 2025, Board Meeting Minutes",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
+            "seconds": 2579,
+            "type": "voice vote",
+            "result": "approved (minus item 9.2)"
           }
         },
         "publicComments": [],
@@ -890,13 +666,13 @@
         "itemLabel": "9.2",
         "title": "Approval of the School Assignments and Committee Assignments for Board Members for the 2025–26 School Year",
         "phases": {
-          "opened": 2585,
+          "opened": 2589,
           "presentation": null,
           "publicComment": null,
-          "discussion": 2597,
+          "discussion": 2596,
           "vote": {
-            "seconds": 2648,
-            "type": "voice",
+            "seconds": 2650,
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -905,120 +681,16 @@
         "pulled": true
       },
       {
-        "itemLabel": "9.3",
-        "title": "Approval of Kennedy Middle School Field Trip to Yosemite – October 19 - 24, 2025",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9.4",
-        "title": "Approval of the Agreement between Redwood City School District and One Life Counseling for the 2025-2026 School Year",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9.5",
-        "title": "Approval of the Agreement between Redwood City School District and College Advising Prep for the 2025-2026 School Year",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9.6",
-        "title": "Approval of the Agreement between the Redwood City School District and One Life Counseling Center for the 2025-2026 School Year for Services during the Extended Learning Programs",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9.7",
-        "title": "Adoption of Resolution No. 6 to Engage a Third-Party Administrator for the District's existing 403b and 457b Voluntary Deferred Compensation Retirement Plans",
-        "phases": {
-          "opened": 2493,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": 2500,
-          "vote": {
-            "seconds": 2584,
-            "type": "voice",
-            "result": "approved as part of consent bundle"
-          }
-        },
-        "publicComments": [],
-        "consent": true,
-        "pulled": false
-      },
-      {
-        "itemLabel": "10",
-        "title": "Action Items",
-        "phases": {
-          "opened": 2653,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
         "itemLabel": "10.1",
         "title": "Readoption of the Local Control and Accountability Plan (LCAP) for the 2025/2026 School Year",
         "phases": {
-          "opened": 2653,
-          "presentation": 2664,
+          "opened": 2654,
+          "presentation": 2662,
           "publicComment": null,
-          "discussion": 2716,
+          "discussion": 2715,
           "vote": {
-            "seconds": 2731,
-            "type": "voice",
+            "seconds": 2730,
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -1031,12 +703,12 @@
         "title": "Approval of the Expanded Learning Opportunities Program Guide for 2025-2026",
         "phases": {
           "opened": 2735,
-          "presentation": 2747,
+          "presentation": null,
           "publicComment": null,
-          "discussion": 2758,
+          "discussion": 2752,
           "vote": {
-            "seconds": 2845,
-            "type": "voice",
+            "seconds": 2840,
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -1048,13 +720,13 @@
         "itemLabel": "10.3",
         "title": "Adoption of Resolutions 4 and 5, Approval of Sole Sourcing Resolution and Resolution to Authorize Technology Procurement under PCC 20118.2 for EV Charging Stations Across District Sites",
         "phases": {
-          "opened": 2845,
+          "opened": 2846,
           "presentation": 2865,
           "publicComment": null,
-          "discussion": 2994,
+          "discussion": 3000,
           "vote": {
-            "seconds": 3108,
-            "type": "voice",
+            "seconds": 3107,
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -1066,13 +738,13 @@
         "itemLabel": "10.4",
         "title": "Adoption of Resolution No. 7, Approval of Education Code and Title V Options for Teaching Assignments",
         "phases": {
-          "opened": 3117,
-          "presentation": 3127,
+          "opened": 3112,
+          "presentation": 3125,
           "publicComment": null,
-          "discussion": 3148,
+          "discussion": 3146,
           "vote": {
-            "seconds": 3159,
-            "type": "voice",
+            "seconds": 3158,
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -1084,10 +756,10 @@
         "itemLabel": "11",
         "title": "Board and Superintendent Reports",
         "phases": {
-          "opened": 3162,
+          "opened": 3161,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3170,
+          "discussion": 3168,
           "vote": null
         },
         "publicComments": [],
@@ -1096,12 +768,12 @@
       },
       {
         "itemLabel": "12",
-        "title": "Information on San Mateo County Investment Fund - July 2025",
+        "title": "Information - San Mateo County Investment Fund - July 2025",
         "phases": {
-          "opened": 3325,
+          "opened": 3332,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 3338,
           "vote": null
         },
         "publicComments": [],
@@ -1112,10 +784,10 @@
         "itemLabel": "13",
         "title": "Correspondence",
         "phases": {
-          "opened": 3335,
+          "opened": 3342,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3344,
+          "discussion": 3342,
           "vote": null
         },
         "publicComments": [],
@@ -1126,10 +798,10 @@
         "itemLabel": "14",
         "title": "Other Business/Suggested Items for Future Agenda",
         "phases": {
-          "opened": 3361,
+          "opened": 3364,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3368,
+          "discussion": 3364,
           "vote": null
         },
         "publicComments": [],
@@ -1140,10 +812,10 @@
         "itemLabel": "15",
         "title": "Board of Trustees Meeting Calendar",
         "phases": {
-          "opened": 3419,
+          "opened": 3421,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 3426,
           "vote": null
         },
         "publicComments": [],
@@ -1154,13 +826,13 @@
         "itemLabel": "16",
         "title": "Adjournment",
         "phases": {
-          "opened": 3428,
+          "opened": 3429,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 3435,
-            "type": "voice",
+            "type": "voice vote",
             "result": "approved"
           }
         },
@@ -1170,7 +842,7 @@
       }
     ]
   },
-  "cachedAt": "2026-07-21T20:51:16.752Z",
-  "inputTokens": 17096,
-  "outputTokens": 4403
+  "cachedAt": "2026-12-24T16:05:36.255Z",
+  "inputTokens": 23009,
+  "outputTokens": 3831
 }

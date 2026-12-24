@@ -2,59 +2,65 @@
   "date": "2025-12-17",
   "slug": "2025-12-17-regular",
   "itemCount": 38,
-  "transcriptHash": "2c6797bac1380c17",
+  "transcriptHash": "a693174d8ca49c22",
   "llmResponse": {
     "speakers": {
       "A": {
         "name": "Mike Wells",
-        "role": "Trustee / outgoing President"
+        "role": "Trustee (outgoing President)"
       },
       "B": {
-        "name": "Evelyn Sanchez",
-        "role": "Executive Assistant to Superintendent / Board Secretary"
+        "name": "Rick Edson",
+        "role": "Chief Business Official"
       },
       "C": {
         "name": "David Weekly",
-        "role": "Trustee / incoming President"
+        "role": "Trustee (incoming President)"
       },
       "D": {
-        "name": "Wendy Kelly",
-        "role": "Deputy Superintendent"
-      },
-      "E": {
-        "name": "John Baker",
-        "role": "Superintendent"
-      },
-      "F": {
         "name": "David Li",
         "role": "Trustee"
       },
+      "E": {
+        "name": "Evelyn Sanchez",
+        "role": "Executive Assistant to Superintendent / Board Secretary"
+      },
+      "F": {
+        "name": "Cecilia I. Márquez",
+        "role": "Vice President"
+      },
       "G": {
-        "name": "Public speaker / community member",
-        "role": "Member of public"
+        "name": "Jennifer Ng Kwing King",
+        "role": "Clerk"
+      },
+      "H": {
+        "name": "John Baker",
+        "role": "Superintendent"
+      },
+      "I": {
+        "name": "David Li",
+        "role": "Trustee"
+      },
+      "J": {
+        "name": "Maria",
+        "role": "Public speaker / union representative"
+      },
+      "K": {
+        "name": "Patricia",
+        "role": "Public speaker"
+      },
+      "L": {
+        "name": "Agustín Espino",
+        "role": "Public speaker"
       }
     },
-    "agendaChanges": null,
+    "agendaChanges": "Roll call initially shows apparent crossed labels (likely ASR speaker-label swap during roll call), but order follows agenda. The officer rotation (Section 3) included gift presentations to outgoing President Mike Wells and incoming President David Weekly before the formal rotation announcement. Items proceeded in standard agenda order otherwise.",
     "items": [
       {
         "itemLabel": "1",
-        "title": "Call to Order",
+        "title": "Call to Order / Roll Call",
         "phases": {
-          "opened": 6,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "Roll Call",
-        "title": "Roll Call",
-        "phases": {
-          "opened": 8,
+          "opened": 5,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -82,7 +88,7 @@
         "itemLabel": "3",
         "title": "Annual Board Officer's Rotation",
         "phases": {
-          "opened": 98,
+          "opened": 87,
           "presentation": 98,
           "publicComment": null,
           "discussion": null,
@@ -108,7 +114,7 @@
       },
       {
         "itemLabel": "5",
-        "title": "Approval of the Agenda (Action Required)",
+        "title": "Approval of the Agenda",
         "phases": {
           "opened": 417,
           "presentation": null,
@@ -116,7 +122,7 @@
           "discussion": null,
           "vote": {
             "seconds": 439,
-            "type": "voice",
+            "type": "voice vote",
             "result": "unanimous"
           }
         },
@@ -128,30 +134,30 @@
         "itemLabel": "6",
         "title": "Public Comment",
         "phases": {
-          "opened": 439,
+          "opened": 440,
           "presentation": null,
-          "publicComment": 439,
+          "publicComment": 440,
           "discussion": null,
           "vote": null
         },
         "publicComments": [
           {
             "name": "Patricia",
-            "startSeconds": 491,
-            "endSeconds": 629,
-            "summary": "Asked the board for support in the new year, urging them to avoid cuts that cause teachers to leave and to instead provide extra support and enrichment programs for teachers and students."
+            "startSeconds": 474,
+            "endSeconds": 545,
+            "summary": "Spoke in Spanish asking the board to support teachers and avoid cuts, instead providing extra support/enrichment programs for teachers and students."
           },
           {
-            "name": "Agustina Espino",
-            "startSeconds": 649,
-            "endSeconds": 754,
-            "summary": "Congratulated outgoing President Wells and incoming President Weekly, apologized for any past unintentional disrespect, and expressed her genuine commitment to advocating for children's education and working collaboratively with the board."
+            "name": "Agustín Espino",
+            "startSeconds": 648,
+            "endSeconds": 751,
+            "summary": "Thanked outgoing President Wells and congratulated incoming President Weekly, apologized for any past disrespect, and expressed commitment to advocating for children's education."
           },
           {
             "name": "Maria",
-            "startSeconds": 766,
-            "endSeconds": 949,
-            "summary": "Raised concerns on behalf of union members about the lack of anonymity in district surveys, urged the board to improve communication and trust with classified staff, and highlighted growing workloads without additional staffing support."
+            "startSeconds": 759,
+            "endSeconds": 947,
+            "summary": "Raised concerns on behalf of classified staff union members about survey anonymity and increasing workload without proportional staffing support, requesting the board review formulas for classified staff workload."
           }
         ],
         "consent": false,
@@ -164,7 +170,7 @@
           "opened": 965,
           "presentation": null,
           "publicComment": null,
-          "discussion": 965,
+          "discussion": 1003,
           "vote": null
         },
         "publicComments": [],
@@ -175,10 +181,10 @@
         "itemLabel": "7.2",
         "title": "First Reading and Discussion of Board Policy 6162.51: State Academic Achievement Tests",
         "phases": {
-          "opened": 1003,
+          "opened": 1021,
           "presentation": null,
           "publicComment": null,
-          "discussion": 1044,
+          "discussion": 1042,
           "vote": null
         },
         "publicComments": [],
@@ -189,10 +195,10 @@
         "itemLabel": "7.3",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 0430: Comprehensive Local Plan For Special Education",
         "phases": {
-          "opened": 1052,
-          "presentation": null,
+          "opened": 1059,
+          "presentation": 1077,
           "publicComment": null,
-          "discussion": 1073,
+          "discussion": 1124,
           "vote": null
         },
         "publicComments": [],
@@ -203,10 +209,10 @@
         "itemLabel": "7.4",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 6159: Individualized Education Program",
         "phases": {
-          "opened": 1124,
-          "presentation": null,
+          "opened": 1128,
+          "presentation": 1148,
           "publicComment": null,
-          "discussion": 1149,
+          "discussion": 1186,
           "vote": null
         },
         "publicComments": [],
@@ -217,7 +223,7 @@
         "itemLabel": "7.5",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 6159.2: Nonpublic, Nonsectarian School and Agency Services for Special Education",
         "phases": {
-          "opened": 1186,
+          "opened": 1194,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -231,7 +237,7 @@
         "itemLabel": "7.6",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 6159.3: Appointment of Surrogate Parent for Special Education Students",
         "phases": {
-          "opened": 1202,
+          "opened": 1218,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -245,10 +251,10 @@
         "itemLabel": "7.7",
         "title": "First Reading and Discussion of Board Policy 5145.11: Questioning and Apprehension by Law Enforcement",
         "phases": {
-          "opened": 1213,
+          "opened": 1247,
           "presentation": null,
           "publicComment": null,
-          "discussion": 1249,
+          "discussion": 1247,
           "vote": null
         },
         "publicComments": [],
@@ -257,17 +263,101 @@
       },
       {
         "itemLabel": "8",
-        "title": "Approval of Consent Items (Action Required)",
+        "title": "Approval of Consent Items",
         "phases": {
-          "opened": 1357,
+          "opened": 1359,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 1379,
-            "type": "voice",
+            "type": "voice vote",
             "result": "unanimous"
           }
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.1",
+        "title": "Approval of the November 21, 2025, Board Meeting Minutes",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.2",
+        "title": "Approval of the Amended September 18, 2025 Board Meeting Minutes",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.3",
+        "title": "Acceptance of Donation",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.4",
+        "title": "Approval of Annual Developer Fee Report - Fiscal Year 2024-25",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.5",
+        "title": "Authorization to Declare Outdated Kitchen Equipment as Surplus and Approve Disposal",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.6",
+        "title": "Approval of the Citizens' Bond Oversight Committee Membership",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
         },
         "publicComments": [],
         "consent": true,
@@ -278,13 +368,13 @@
         "title": "Approval of the 2025-26 First Interim Budget Report for RCSD",
         "phases": {
           "opened": 1379,
-          "presentation": 1490,
+          "presentation": 1488,
           "publicComment": null,
-          "discussion": 2726,
+          "discussion": 2457,
           "vote": {
-            "seconds": 3210,
-            "type": "voice",
-            "result": "unanimous"
+            "seconds": 3242,
+            "type": "voice vote / all in favor",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -295,10 +385,10 @@
         "itemLabel": "10",
         "title": "Board and Superintendent Reports",
         "phases": {
-          "opened": 3238,
-          "presentation": 3262,
+          "opened": 3253,
+          "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 3262,
           "vote": null
         },
         "publicComments": [],
@@ -306,11 +396,11 @@
         "pulled": false
       },
       {
-        "itemLabel": "11",
+        "itemLabel": "11.1",
         "title": "Information on San Mateo County Investment Fund - November 2025",
         "phases": {
-          "opened": 3649,
-          "presentation": 3666,
+          "opened": 3653,
+          "presentation": 3664,
           "publicComment": null,
           "discussion": null,
           "vote": null
@@ -323,7 +413,7 @@
         "itemLabel": "12",
         "title": "Correspondence",
         "phases": {
-          "opened": 3669,
+          "opened": 3667,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -337,7 +427,7 @@
         "itemLabel": "13",
         "title": "Other Business/Suggested Items for Future Agenda",
         "phases": {
-          "opened": 3718,
+          "opened": 3722,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -351,10 +441,10 @@
         "itemLabel": "14",
         "title": "Board of Trustees Meeting Reflection",
         "phases": {
-          "opened": 3758,
+          "opened": 3794,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3795,
+          "discussion": 3794,
           "vote": null
         },
         "publicComments": [],
@@ -365,7 +455,7 @@
         "itemLabel": "15",
         "title": "Board of Trustees Meeting Calendar",
         "phases": {
-          "opened": 4097,
+          "opened": 4104,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -377,16 +467,16 @@
       },
       {
         "itemLabel": "16",
-        "title": "Adjournment (Action Required)",
+        "title": "Adjournment",
         "phases": {
-          "opened": 4176,
+          "opened": 4186,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 4190,
-            "type": "voice",
-            "result": "unanimous"
+            "type": "voice vote",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -400,54 +490,60 @@
     "speakers": {
       "A": {
         "name": "Mike Wells",
-        "role": "Trustee / outgoing President"
+        "role": "Trustee (outgoing President)"
       },
       "B": {
-        "name": "Evelyn Sanchez",
-        "role": "Executive Assistant to Superintendent / Board Secretary"
+        "name": "Rick Edson",
+        "role": "Chief Business Official"
       },
       "C": {
         "name": "David Weekly",
-        "role": "Trustee / incoming President"
+        "role": "Trustee (incoming President)"
       },
       "D": {
-        "name": "Wendy Kelly",
-        "role": "Deputy Superintendent"
-      },
-      "E": {
-        "name": "John Baker",
-        "role": "Superintendent"
-      },
-      "F": {
         "name": "David Li",
         "role": "Trustee"
       },
+      "E": {
+        "name": "Evelyn Sanchez",
+        "role": "Executive Assistant to Superintendent / Board Secretary"
+      },
+      "F": {
+        "name": "Cecilia I. Márquez",
+        "role": "Vice President"
+      },
       "G": {
-        "name": "Public speaker / community member",
-        "role": "Member of public"
+        "name": "Jennifer Ng Kwing King",
+        "role": "Clerk"
+      },
+      "H": {
+        "name": "John Baker",
+        "role": "Superintendent"
+      },
+      "I": {
+        "name": "David Li",
+        "role": "Trustee"
+      },
+      "J": {
+        "name": "Maria",
+        "role": "Public speaker / union representative"
+      },
+      "K": {
+        "name": "Patricia",
+        "role": "Public speaker"
+      },
+      "L": {
+        "name": "Agustín Espino",
+        "role": "Public speaker"
       }
     },
-    "agendaChanges": null,
+    "agendaChanges": "Roll call initially shows apparent crossed labels (likely ASR speaker-label swap during roll call), but order follows agenda. The officer rotation (Section 3) included gift presentations to outgoing President Mike Wells and incoming President David Weekly before the formal rotation announcement. Items proceeded in standard agenda order otherwise.",
     "items": [
       {
         "itemLabel": "1",
-        "title": "Call to Order",
+        "title": "Call to Order / Roll Call",
         "phases": {
-          "opened": 6,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "Roll Call",
-        "title": "Roll Call",
-        "phases": {
-          "opened": 8,
+          "opened": 5,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -475,7 +571,7 @@
         "itemLabel": "3",
         "title": "Annual Board Officer's Rotation",
         "phases": {
-          "opened": 98,
+          "opened": 87,
           "presentation": 98,
           "publicComment": null,
           "discussion": null,
@@ -501,7 +597,7 @@
       },
       {
         "itemLabel": "5",
-        "title": "Approval of the Agenda (Action Required)",
+        "title": "Approval of the Agenda",
         "phases": {
           "opened": 417,
           "presentation": null,
@@ -509,7 +605,7 @@
           "discussion": null,
           "vote": {
             "seconds": 439,
-            "type": "voice",
+            "type": "voice vote",
             "result": "unanimous"
           }
         },
@@ -521,30 +617,30 @@
         "itemLabel": "6",
         "title": "Public Comment",
         "phases": {
-          "opened": 439,
+          "opened": 440,
           "presentation": null,
-          "publicComment": 439,
+          "publicComment": 440,
           "discussion": null,
           "vote": null
         },
         "publicComments": [
           {
             "name": "Patricia",
-            "startSeconds": 491,
-            "endSeconds": 629,
-            "summary": "Asked the board for support in the new year, urging them to avoid cuts that cause teachers to leave and to instead provide extra support and enrichment programs for teachers and students."
+            "startSeconds": 474,
+            "endSeconds": 545,
+            "summary": "Spoke in Spanish asking the board to support teachers and avoid cuts, instead providing extra support/enrichment programs for teachers and students."
           },
           {
-            "name": "Agustina Espino",
-            "startSeconds": 649,
-            "endSeconds": 754,
-            "summary": "Congratulated outgoing President Wells and incoming President Weekly, apologized for any past unintentional disrespect, and expressed her genuine commitment to advocating for children's education and working collaboratively with the board."
+            "name": "Agustín Espino",
+            "startSeconds": 648,
+            "endSeconds": 751,
+            "summary": "Thanked outgoing President Wells and congratulated incoming President Weekly, apologized for any past disrespect, and expressed commitment to advocating for children's education."
           },
           {
             "name": "Maria",
-            "startSeconds": 766,
-            "endSeconds": 949,
-            "summary": "Raised concerns on behalf of union members about the lack of anonymity in district surveys, urged the board to improve communication and trust with classified staff, and highlighted growing workloads without additional staffing support."
+            "startSeconds": 759,
+            "endSeconds": 947,
+            "summary": "Raised concerns on behalf of classified staff union members about survey anonymity and increasing workload without proportional staffing support, requesting the board review formulas for classified staff workload."
           }
         ],
         "consent": false,
@@ -557,7 +653,7 @@
           "opened": 965,
           "presentation": null,
           "publicComment": null,
-          "discussion": 965,
+          "discussion": 1003,
           "vote": null
         },
         "publicComments": [],
@@ -568,10 +664,10 @@
         "itemLabel": "7.2",
         "title": "First Reading and Discussion of Board Policy 6162.51: State Academic Achievement Tests",
         "phases": {
-          "opened": 1003,
+          "opened": 1021,
           "presentation": null,
           "publicComment": null,
-          "discussion": 1044,
+          "discussion": 1042,
           "vote": null
         },
         "publicComments": [],
@@ -582,10 +678,10 @@
         "itemLabel": "7.3",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 0430: Comprehensive Local Plan For Special Education",
         "phases": {
-          "opened": 1052,
-          "presentation": null,
+          "opened": 1059,
+          "presentation": 1077,
           "publicComment": null,
-          "discussion": 1073,
+          "discussion": 1124,
           "vote": null
         },
         "publicComments": [],
@@ -596,10 +692,10 @@
         "itemLabel": "7.4",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 6159: Individualized Education Program",
         "phases": {
-          "opened": 1124,
-          "presentation": null,
+          "opened": 1128,
+          "presentation": 1148,
           "publicComment": null,
-          "discussion": 1149,
+          "discussion": 1186,
           "vote": null
         },
         "publicComments": [],
@@ -610,7 +706,7 @@
         "itemLabel": "7.5",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 6159.2: Nonpublic, Nonsectarian School and Agency Services for Special Education",
         "phases": {
-          "opened": 1186,
+          "opened": 1194,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -624,7 +720,7 @@
         "itemLabel": "7.6",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 6159.3: Appointment of Surrogate Parent for Special Education Students",
         "phases": {
-          "opened": 1202,
+          "opened": 1218,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -638,10 +734,10 @@
         "itemLabel": "7.7",
         "title": "First Reading and Discussion of Board Policy 5145.11: Questioning and Apprehension by Law Enforcement",
         "phases": {
-          "opened": 1213,
+          "opened": 1247,
           "presentation": null,
           "publicComment": null,
-          "discussion": 1249,
+          "discussion": 1247,
           "vote": null
         },
         "publicComments": [],
@@ -650,17 +746,101 @@
       },
       {
         "itemLabel": "8",
-        "title": "Approval of Consent Items (Action Required)",
+        "title": "Approval of Consent Items",
         "phases": {
-          "opened": 1357,
+          "opened": 1359,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 1379,
-            "type": "voice",
+            "type": "voice vote",
             "result": "unanimous"
           }
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.1",
+        "title": "Approval of the November 21, 2025, Board Meeting Minutes",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.2",
+        "title": "Approval of the Amended September 18, 2025 Board Meeting Minutes",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.3",
+        "title": "Acceptance of Donation",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.4",
+        "title": "Approval of Annual Developer Fee Report - Fiscal Year 2024-25",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.5",
+        "title": "Authorization to Declare Outdated Kitchen Equipment as Surplus and Approve Disposal",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": true,
+        "pulled": false
+      },
+      {
+        "itemLabel": "8.6",
+        "title": "Approval of the Citizens' Bond Oversight Committee Membership",
+        "phases": {
+          "opened": 1359,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
+          "vote": null
         },
         "publicComments": [],
         "consent": true,
@@ -671,13 +851,13 @@
         "title": "Approval of the 2025-26 First Interim Budget Report for RCSD",
         "phases": {
           "opened": 1379,
-          "presentation": 1490,
+          "presentation": 1488,
           "publicComment": null,
-          "discussion": 2726,
+          "discussion": 2457,
           "vote": {
-            "seconds": 3210,
-            "type": "voice",
-            "result": "unanimous"
+            "seconds": 3242,
+            "type": "voice vote / all in favor",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -688,10 +868,10 @@
         "itemLabel": "10",
         "title": "Board and Superintendent Reports",
         "phases": {
-          "opened": 3238,
-          "presentation": 3262,
+          "opened": 3253,
+          "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 3262,
           "vote": null
         },
         "publicComments": [],
@@ -699,11 +879,11 @@
         "pulled": false
       },
       {
-        "itemLabel": "11",
+        "itemLabel": "11.1",
         "title": "Information on San Mateo County Investment Fund - November 2025",
         "phases": {
-          "opened": 3649,
-          "presentation": 3666,
+          "opened": 3653,
+          "presentation": 3664,
           "publicComment": null,
           "discussion": null,
           "vote": null
@@ -716,7 +896,7 @@
         "itemLabel": "12",
         "title": "Correspondence",
         "phases": {
-          "opened": 3669,
+          "opened": 3667,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -730,7 +910,7 @@
         "itemLabel": "13",
         "title": "Other Business/Suggested Items for Future Agenda",
         "phases": {
-          "opened": 3718,
+          "opened": 3722,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -744,10 +924,10 @@
         "itemLabel": "14",
         "title": "Board of Trustees Meeting Reflection",
         "phases": {
-          "opened": 3758,
+          "opened": 3794,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3795,
+          "discussion": 3794,
           "vote": null
         },
         "publicComments": [],
@@ -758,7 +938,7 @@
         "itemLabel": "15",
         "title": "Board of Trustees Meeting Calendar",
         "phases": {
-          "opened": 4097,
+          "opened": 4104,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -770,16 +950,16 @@
       },
       {
         "itemLabel": "16",
-        "title": "Adjournment (Action Required)",
+        "title": "Adjournment",
         "phases": {
-          "opened": 4176,
+          "opened": 4186,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 4190,
-            "type": "voice",
-            "result": "unanimous"
+            "type": "voice vote",
+            "result": "approved"
           }
         },
         "publicComments": [],
@@ -788,7 +968,7 @@
       }
     ]
   },
-  "cachedAt": "2026-07-21T20:44:04.565Z",
-  "inputTokens": 18344,
-  "outputTokens": 2859
+  "cachedAt": "2026-12-24T16:00:25.785Z",
+  "inputTokens": 25972,
+  "outputTokens": 4537
 }
