@@ -505,29 +505,6 @@ Filed by the per-meeting triage records in `data/triage/`. Each names the pull i
   data with per-cell source, show it on school pages (EN + ES), and add each year's review as
   it is presented.
 
-- [ ] **Re-extract planned topics from the 12/10/2026 Schedule, after two extractor fixes.**
-  The December 16 packet carries a 12/10 revision of the Schedule of Board Agenda Items;
-  `data/governance-calendar.json` is still built from the 11/05 revision. A trial run of
-  `extract-governance-calendar.py` on the 12/10 copy (2026-12-12) misread two things, so its
-  output was not kept: the heading "March 31, 2027: Board Study Session – 6:00 - 7:30 PM"
-  is not recognized as a meeting, so its one row (the technology committee's update and
-  draft framework) lands under March 24; and the footnote "*All Board Meetings are held in
-  the District Office Board Room unless otherwise noted." is read as a topic on June 23.
-  Real changes waiting on the fix: the trustee school-and-committee-assignments row leaves
-  January 13, and the March 31 study session is new to the site.
-
-- [ ] **Split PDF spans that cross a column boundary in the Schedule extractor.** PyMuPDF
-  sometimes emits one span covering both the administrator and duration cells, and
-  `extract-governance-calendar.py` assigns a whole span to the column it overlaps most —
-  so `items[].administrator` reads "Christian Rubalcaba 15 min" with `duration` empty, on
-  4 rows of the 2026-27 Schedule. The published `en`/`es` provisional topics are built
-  from the topic column and are unaffected; this is a data-quality defect in the
-  machine-readable `items` only, and it is labelled in the file's `_method`. The fix is to
-  split a crossing span using character coordinates from PyMuPDF's `rawdict` and assign
-  each fragment to its own column. Deferred rather than done because character-level
-  splitting is new machinery in a parser that has already needed three rounds of
-  correction, and nothing user-facing depends on those two fields yet.
-
 - [ ] **Swap in the updated Facilities Master Plan when it is adopted.** The 2026-11-04 agenda
   (bond action item 10.1) proposes a QKA update of the FMP adopted 6/11/2025, with board
   adoption planned for May 2027. `linked-documents.json` points search and the budget page at

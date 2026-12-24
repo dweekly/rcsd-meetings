@@ -121,6 +121,8 @@ async function main() {
   }
 
   doc._translation = {
+    // Entries translated another way keep their record unless this run replaced them.
+    ...(!force && doc._translation?.laterEntries ? { laterEntries: doc._translation.laterEntries } : {}),
     provider: 'anthropic',
     model: { requested: MODEL, resolved: resolvedModel },
     translated: new Date().toISOString().slice(0, 10),

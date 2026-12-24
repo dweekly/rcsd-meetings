@@ -232,10 +232,12 @@ function generateBoardMeetings(lang, context) {
 
   // B. Upcoming Meetings (provisional / scheduled)
   const allProvisionalDates = new Set();
+  const calendarStartTimes = {}; // only for meetings that do not start at 7:00 PM
   for (const cal of districtCalendars) {
     for (const evt of cal.events) {
       if (evt.type === 'board-meeting') {
         allProvisionalDates.add(evt.date);
+        if (evt.startTime) calendarStartTimes[evt.date] = evt.startTime;
       }
     }
   }
@@ -252,7 +254,7 @@ function generateBoardMeetings(lang, context) {
       null,
       participationCtx?.announcedIndex || {}
     );
-    const startHour = times.primaryStart?.time24 || '19:00';
+    const startHour = calendarStartTimes[dateStr] || times.primaryStart?.time24 || '19:00';
     const endHour = addHoursToTime24(startHour, 3);
 
     // Unified UID matches the primary published meeting UID for this date

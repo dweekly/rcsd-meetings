@@ -11,6 +11,7 @@ import { headMeta, siteNav, siteFooter } from './html-parts.mjs';
 import { prettySchool } from './document-inventory.mjs';
 import { isSubstantiveItem, formatDate } from './meeting-utils.mjs';
 import { currentSchoolYear } from './lib/school-year.mjs';
+import { plannedTopics } from './lib/planned-topics.mjs';
 import {
   loadParticipationContext,
   extractMeetingTimes,
@@ -52,9 +53,11 @@ const CURRENT_SY_KEY = currentSchoolYear().replace(/(\d{4})-(\d{2})/, '$1$2');
 // Load governance calendar for provisional topic descriptions
 const govCalPath = resolve(ROOT, 'data/governance-calendar.json');
 let govCalTopics = {};
+let govCalSource = null;
 if (existsSync(govCalPath)) {
   const gc = JSON.parse(readFileSync(govCalPath, 'utf-8'));
   govCalTopics = gc.provisionalTopics || {};
+  govCalSource = { url: gc._sourceUrl, lastUpdate: gc._sourceLastUpdate, retrieved: gc._retrieved };
   console.log(`Loaded ${Object.keys(govCalTopics).length} provisional topic entries`);
 }
 
@@ -63,10 +66,13 @@ const todayStr = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los
 
 // Collect all board meeting dates from district calendars that are today or in the future
 const futureBoardMeetingDates = [];
+const calendarEventByDate = {};
+const boardCalendarUrl = districtCalendars.findLast((cal) => cal.boardMeetingsSource)?.boardMeetingsSource.url;
 for (const cal of districtCalendars) {
   for (const evt of cal.events) {
     if (evt.type === 'board-meeting' && evt.date >= todayStr) {
       futureBoardMeetingDates.push(evt.date);
+      calendarEventByDate[evt.date] = evt;
     }
   }
 }
@@ -886,6 +892,14 @@ function renderUpcomingSection() {
     // school year is real but not yet actionable, so it collapses into one control
     // rather than running on for most of a screen.
     const NEAR_TERM = 3;
+    // '12/10/2026' (the Schedule's own style) or '2026-12-12' -> 'December 10, 2026'
+    const scheduleDate = (value) => {
+      const parts = value.split(/[/-]/).map(Number);
+      const [y, m, d] = value.includes('/') ? [parts[2], parts[0], parts[1]] : parts;
+      return L.lang === 'es'
+        ? `${d} de ${L.monthFull[m - 1].toLowerCase()} de ${y}`
+        : `${L.monthFull[m - 1]} ${d}, ${y}`;
+    };
     const renderCell = (dateStr) => {
       const [yStr, mStr, dStr] = dateStr.split('-');
       const monthIdx = parseInt(mStr, 10) - 1;
@@ -895,19 +909,26 @@ function renderUpcomingSection() {
         : `${L.monthFull[monthIdx].slice(0, 3)} ${dayVal}, ${yStr}`;
 
       const topics = govCalTopics[dateStr];
-      const topicText = topics ? topics[L.lang] || topics.en : null;
+      const topicItems = plannedTopics(topics, L.lang).map(({ text, details }) =>
+        `<li>${escapeHtml(text)}${details.length ? `<span class="cal-topic-details">${escapeHtml(details.join(' · '))}</span>` : ''}</li>`);
+      // Regular meetings start at 7:00 PM, which the note above says once. A meeting
+      // at another time (a study session) says so on its own date.
+      const event = calendarEventByDate[dateStr];
+      const sessionHtml = event?.startTime
+        ? `\n          <span class="cal-cell-session">${escapeHtml(event[L.lang])}</span>`
+        : '';
       // Planned topics are rendered, not hung off a title attribute. A tooltip is
       // unreachable on a touch device, which is most of this audience, and the whole
       // point of the entry is to say what the meeting will cover.
       const pending = L.lang === 'es'
         ? 'Los temas se publican más cerca de la fecha.'
         : 'Topics are posted closer to the date.';
-      const topicHtml = topicText
-        ? `<span class="cal-cell-topics">${escapeHtml(topicText)}</span>`
+      const topicHtml = topicItems.length
+        ? `<ul class="cal-cell-topics">${topicItems.join('')}</ul>`
         : `<span class="cal-cell-topics cal-cell-topics--pending">${pending}</span>`;
 
       return `        <li class="cal-cell">
-          <span class="cal-cell-date">${dateLabel}</span>
+          <span class="cal-cell-date">${dateLabel}</span>${sessionHtml}
           ${topicHtml}
         </li>`;
     };
@@ -931,9 +952,24 @@ ${laterCells}
       : '';
 
     const syLabel = `${CURRENT_SY_KEY.slice(0, 4)}\u2013${CURRENT_SY_KEY.slice(4)}`;
+    const meetingsText = L.lang === 'es' ? 'Reuniones de la Junta' : 'Board meetings';
+    const meetingsLink = boardCalendarUrl
+      ? `<a href="${escapeHtml(boardCalendarUrl)}" target="_blank" rel="noopener">${meetingsText}</a>`
+      : meetingsText;
+    const sourceName = L.lang === 'es'
+      ? 'Calendario de Temas de la Junta del distrito'
+      : "district's Schedule of Agenda Items";
+    const sourceLink = govCalSource?.url
+      ? `<a href="${escapeHtml(govCalSource.url)}" target="_blank" rel="noopener">${sourceName}</a>`
+      : sourceName;
+    const sourceDates = govCalSource?.lastUpdate
+      ? (L.lang === 'es'
+        ? ` (actualizado por el distrito el ${scheduleDate(govCalSource.lastUpdate)}; consultado el ${scheduleDate(govCalSource.retrieved)})`
+        : ` (updated by the district ${scheduleDate(govCalSource.lastUpdate)}; checked ${scheduleDate(govCalSource.retrieved)})`)
+      : '';
     const noteText = L.lang === 'es'
-      ? `Reuniones ordinarias de la Junta adoptadas para ${syLabel}. Los temas provienen del Calendario de Temas de la Junta del distrito y pueden cambiar; la agenda oficial se publica unas 72 horas antes de cada reunión.`
-      : `Regular Board meetings adopted for ${syLabel}. Topics come from the district's Schedule of Agenda Items and may change; the official agenda posts about 72 hours before each meeting.`;
+      ? `${meetingsLink} para ${syLabel}, a las 7:00 PM en la Oficina del Distrito y por Zoom, salvo que se indique otra hora. Estos son los temas que el personal del distrito tiene previstos, según el ${sourceLink}${sourceDates}. Pueden cambiar y no son la agenda oficial, que se publica unas 72 horas antes de cada reunión y suele tener más temas.`
+      : `${meetingsLink} for ${syLabel}, at 7:00 PM at the District Office and on Zoom unless another time is shown. These are the topics district staff have planned so far, from the ${sourceLink}${sourceDates}. They may change, and they are not the official agenda, which posts about 72 hours before each meeting and usually has more on it.`;
 
     provisionalHtml = `
     <div class="upcoming-provisional-section">
@@ -2101,10 +2137,30 @@ const pageCSS = `
     white-space: nowrap;
   }
 
+  .cal-cell-session {
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
   .cal-cell-topics {
     font-size: 0.82rem;
     line-height: 1.4;
     color: var(--ink, #24321f);
+  }
+
+  ul.cal-cell-topics {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .cal-topic-details {
+    display: block;
+    font-size: 0.76rem;
+    color: var(--text-secondary);
   }
 
   /* The rest of the school year: present but compressed, since it is further from

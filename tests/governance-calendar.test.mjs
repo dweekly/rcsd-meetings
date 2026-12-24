@@ -8,6 +8,8 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import test from 'node:test';
 
+import { plannedTopics } from '../scripts/lib/planned-topics.mjs';
+
 const ROOT = new URL('..', import.meta.url).pathname;
 const doc = JSON.parse(readFileSync(resolve(ROOT, 'data/governance-calendar.json'), 'utf8'));
 const topics = doc.provisionalTopics ?? {};
@@ -35,7 +37,8 @@ test('rows struck through in the Schedule are not published as planned topics', 
   // Earlier postings carried struck rows ("Communications Update" on Sept 9 2026,
   // "Parent Engagement Report" on Dec 9 2026). Staff remove struck rows outright a
   // revision or two later, so the count can legitimately be zero: the 11/05/2026
-  // Schedule has none (checked on the rendered pages). The count must still be
+  // Schedule has none, and the 12/10/2026 one strikes the trustee assignments row on
+  // Feb 10 2027 (both checked on the rendered pages). The count must still be
   // reported, and the topics below must stay unpublished either way.
   assert.ok(Number.isInteger(doc._droppedStruckRows) && doc._droppedStruckRows >= 0,
     `expected the extractor to report how many struck rows it dropped, got ${doc._droppedStruckRows}`);
@@ -44,6 +47,8 @@ test('rows struck through in the Schedule are not published as planned topics', 
     'Sept 9 2026 is publishing a topic the district struck from the Schedule');
   assert.doesNotMatch(topics['2026-12-09']?.en ?? '', /Parent Engagement/i,
     'Dec 9 2026 is publishing a topic the district removed from the Schedule');
+  assert.doesNotMatch(topics['2027-02-10']?.en ?? '', /Committee Assignments/i,
+    'Feb 10 2027 is publishing a topic the district struck from the Schedule');
   assert.match(topics['2027-05-26']?.en ?? '', /Parent Engagement/i,
     'May 26 2027 should keep Parent Engagement Report');
 });
@@ -90,6 +95,39 @@ test('a date heading with a qualifier is its own meeting', () => {
     'September 30 should carry the study-session topics');
   assert.doesNotMatch(topics['2026-09-23'].en, /Board Study Session Re:/i,
     'September 23 is publishing September 30 topics — the date heading was not recognised');
+});
+
+test('a date heading with a colon is its own meeting', () => {
+  // The 12/10/2026 Schedule writes "March 31, 2027: Board Study Session – 6:00 - 7:30 PM".
+  assert.match(topics['2027-03-31']?.en ?? '', /Technology for Empowered Learning/i,
+    'March 31 should carry the technology committee study session');
+  assert.doesNotMatch(topics['2027-03-24'].en, /Study Session|Technology/i,
+    'March 24 is publishing March 31 topics — the date heading was not recognised');
+});
+
+test('durations are not left inside the administrator', () => {
+  for (const [date, { items }] of Object.entries(topics)) {
+    for (const { administrator = '', topic } of items) {
+      assert.doesNotMatch(administrator, /N\/A|\d+\s*(?:min|hr)/i, `${date} ${topic}: ${administrator}`);
+    }
+  }
+});
+
+test('the page shows what the Schedule says about a planned topic, in both languages', () => {
+  assert.deepEqual(plannedTopics(topics['2027-01-20'], 'en'),
+    [{ text: 'Declaration of Need', details: ['Board vote'] }]);
+  assert.deepEqual(plannedTopics(topics['2027-01-20'], 'es')[0].details, ['Votación de la Junta']);
+  const audit = plannedTopics(topics['2027-02-10'], 'es').find((t) => /del RCSD/.test(t.text));
+  assert.deepEqual(audit?.details, ['Reporte', 'presentación de 15 min'].filter((d) => !audit.text.includes(d)));
+  assert.deepEqual(plannedTopics(undefined, 'en'), []);
+});
+
+test('every planned topic finds its Schedule row', () => {
+  // Details are looked up by topic text; a mismatch would drop them without an error.
+  for (const [date, entry] of Object.entries(topics)) {
+    const rows = new Set(entry.items.map((item) => item.topic));
+    for (const text of entry.en.split('; ')) assert.ok(rows.has(text), `${date}: no row for "${text}"`);
+  }
 });
 
 test('topics whose text starts outside their cell are still topics', () => {
