@@ -34,6 +34,10 @@ const DISTRICT_ID = 'ca.cde.district.4169005';
 const SCHEMA_VERSION = '1.0.0';
 const DATASET_SCHEMA = 'https://rcsd.info/schemas/provenance/v1/dataset-provenance.schema.json';
 const SCANNED_EXCEPTION = '6174-E PDF(1)-AR';
+// Exhibits the district has withdrawn since we captured them. R2 keeps the old
+// PDF and the pipeline restores it into EXHIBIT_DIR, so name it here. Any other
+// PDF without a catalog entry still fails the check below.
+const WITHDRAWN_EXHIBITS = new Set(['artifacts/board-policy-exhibits/4119.21-E-PDF(1)-AR.pdf']);
 const GENERATOR_DEPENDENCIES = [
   GENERATOR_PATH,
   resolve(ROOT, 'scripts/lib/provenance.mjs'),
@@ -125,8 +129,6 @@ async function main() {
     hash: sha256(readFileSync(path)),
   })));
 
-  const catalogExhibitPaths = new Set(policies.map((policy) =>
-    `artifacts/board-policy-exhibits/${`${policy.code}-${policy.type}`.replaceAll(' ', '-')}.pdf`));
   let exhibitArtifacts = [];
   if (existsSync(EXHIBIT_DIR)) {
     exhibitArtifacts = await Promise.all(
@@ -138,13 +140,12 @@ async function main() {
   } else {
     const previous = readPreviousManifest('rcsd.board-policies.json');
     exhibitArtifacts = (previous?.artifacts || [])
-      .filter((item) => item.path?.startsWith('artifacts/board-policy-exhibits/'))
-      // Drop snapshots of exhibits the district has since withdrawn.
-      .filter((item) => catalogExhibitPaths.has(item.path));
+      .filter((item) => item.path?.startsWith('artifacts/board-policy-exhibits/'));
     if (!exhibitArtifacts.length) {
       throw new Error(`Missing ${repoPath(EXHIBIT_DIR)} and no checked-in provenance snapshot hashes are available.`);
     }
   }
+  exhibitArtifacts = exhibitArtifacts.filter((item) => !WITHDRAWN_EXHIBITS.has(item.path));
   const exhibitByPath = new Map(exhibitArtifacts.map((item) => [item.path, item]));
   const usedExhibitPaths = new Set();
 
