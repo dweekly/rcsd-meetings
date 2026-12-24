@@ -11,6 +11,14 @@ import { fileURLToPath } from 'url';
 import { headMeta, siteNav, siteFooter } from './html-parts.mjs';
 import { policySlug } from './lib/policy-slug.mjs';
 import { buildAgentDiscovery } from './build-agent-discovery.mjs';
+import { loadParticipationContext } from './lib/meeting-participation.mjs';
+import {
+  nextMeetings,
+  nextMeetingBody,
+  renderNextMeeting,
+  nextMeetingCSS,
+  nextMeetingScript,
+} from './lib/next-meeting.mjs';
 import { caDashboardUrl, RCSD_DISTRICT_CDS } from './lib/school-year.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -23,10 +31,12 @@ const calendar2627 = JSON.parse(readFileSync(resolve(ROOT, 'data/district-calend
 const boardCalendarUrl = 'https://www.rcsdk8.net/our-district/our-board-of-trustees/calendar';
 
 let meetingStats = { total: 0, totalAttachments: 0 };
+let meetings = [];
 const meetingsPath = resolve(ROOT, 'data/meetings-data.json');
 if (existsSync(meetingsPath)) {
   const mdata = JSON.parse(readFileSync(meetingsPath, 'utf-8'));
   meetingStats = mdata.stats || meetingStats;
+  meetings = mdata.meetings || [];
 }
 
 const totalEnrollment = schools.schools.reduce((sum, s) => sum + s.enrollment, 0);
@@ -39,6 +49,21 @@ const allEvents = [...calendar2526.events, ...calendar2627.events]
 const upcoming = allEvents
   .filter(e => e.date >= today)
   .slice(0, 12);
+
+const bannerMeetings = nextMeetings({
+  meetings, calendars: [calendar2526, calendar2627], participation: loadParticipationContext(ROOT), today,
+});
+const nextMeetingBanner = renderNextMeeting(bannerMeetings, (m) => `<div class="bi-row">
+    <div class="bi-en">
+      ${nextMeetingBody(m, 'en')}
+    </div>
+    <div class="bi-es" lang="es">
+      ${nextMeetingBody(m, 'es')}
+    </div>
+  </div>`);
+// Once there is a link to join, the banner goes above the hero, where a phone shows it
+// without scrolling. The rest of the time it sits below the introduction.
+const zoomIsPosted = Boolean(bannerMeetings[0]?.zoom);
 
 // ---- School demographics (from SARC 2024-25) ----
 const DEMO = {
@@ -278,6 +303,12 @@ const homepageCSS = `
   .disclaimer .bi-es { padding-top: 0.6rem; padding-bottom: 0.6rem; }
   .disclaimer .bi-es { border-left-color: rgba(102,77,3,0.15); }
   .disclaimer a { color: #664d03; }
+
+${nextMeetingCSS()}
+  .next-meeting .bi-row { max-width: 960px; margin: 0 auto; }
+  .next-meeting .bi-en,
+  .next-meeting .bi-es { padding-top: 1rem; padding-bottom: 1.1rem; }
+  .next-meeting .bi-es { border-left-color: rgba(26,58,42,0.15); }
 
   /* ---- PHONE CTA ---- */
   .phone-cta {
@@ -781,6 +812,8 @@ ${headMeta({
 
 ${siteNav({ activePage: 'home', lang: 'en' })}
 
+${zoomIsPosted ? nextMeetingBanner : ''}
+
 <header class="hero">
   <div class="hero-inner">
     <img src="https://data.rcsd.info/logos/district.jpg" alt="Redwood City School District" class="hero-logo" width="1200" height="451" fetchpriority="high">
@@ -821,6 +854,8 @@ ${siteNav({ activePage: 'home', lang: 'en' })}
     <div class="bi-es" lang="es">No es un producto oficial de RCSD. Para información oficial visite <a href="https://www.rcsdk8.net">rcsdk8.net</a>. ¿Preguntas? <a href="mailto:team@rcsd.info">team@rcsd.info</a></div>
   </div>
 </div>
+
+${zoomIsPosted ? '' : nextMeetingBanner}
 
 <div class="phone-cta">
   <div class="bi-row">
@@ -1047,6 +1082,7 @@ Contact: team@rcsd.info</pre>
 
 ${siteFooter({ lang: 'en' })}
 
+${nextMeetingScript()}
 </body>
 </html>`;
 

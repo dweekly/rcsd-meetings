@@ -16,6 +16,13 @@ import {
   loadParticipationContext,
   extractMeetingTimes,
 } from './lib/meeting-participation.mjs';
+import {
+  nextMeetings,
+  nextMeetingBody,
+  renderNextMeeting,
+  nextMeetingCSS,
+  nextMeetingScript,
+} from './lib/next-meeting.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -102,6 +109,11 @@ for (const dateStr of futureBoardMeetingDates) {
 const upcomingDates = new Set(futureBoardMeetingDates);
 
 console.log(`Upcoming meetings: ${upcomingPublished.length} published, ${upcomingProvisional.length} provisional`);
+
+// The banner at the top of the page
+const bannerMeetings = nextMeetings({
+  meetings: data.meetings, calendars: districtCalendars, participation: participationCtx, today: todayStr,
+});
 
 // Load optional hand-crafted summaries (override auto-generated)
 const summariesByLang = {};
@@ -2058,6 +2070,10 @@ const pageCSS = `
     .thread-btn { padding: 0.45rem 0.75rem; font-size: 0.6rem; }
   }
 
+${nextMeetingCSS()}
+  .next-meeting-panel { max-width: 900px; margin: 0 auto; padding: 1.1rem 2rem 1.2rem; }
+  @media (max-width: 640px) { .next-meeting-panel { padding: 1rem 1.2rem; } }
+
   /* ---- UPCOMING MEETINGS SECTION ---- */
   .upcoming-section {
     background: #f0f9f4;
@@ -2307,6 +2323,8 @@ ${siteNav({ activePage: 'meetings', lang: L.lang, altLangHref: L.altLangHref })}
   ${L.disclaimer} <a href="https://github.com/dweekly/rcsd-meetings" style="color:#664d03">David Weekly</a>. ${L.disclaimerSuffix} <a href="mailto:team@rcsd.info" style="color:#664d03">${L.disclaimerContact}</a>.
 </div>
 
+${renderNextMeeting(bannerMeetings, (m) => nextMeetingBody(m, L.lang))}
+
 <nav class="toc">
   <div class="toc-inner">
     <a href="#threads">${L.navTopics}</a>
@@ -2352,6 +2370,7 @@ ${renderResources(data)}
 
 ${siteFooter({ lang: L.lang })}
 
+${nextMeetingScript()}
 <script>
 (function() {
   var activeFilter = null;
