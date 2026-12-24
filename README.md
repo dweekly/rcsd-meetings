@@ -258,6 +258,8 @@ npm run scrape:policies -- --force     # ignore cache, re-fetch all 759 policies
 npm run scrape:policies -- --limit 5   # cap download at 5 policies (excellent for testing)
 ```
 
+`.github/workflows/policy-check.yml` runs `--check` every Monday at 15:00 UTC. It only reports: a red run means policies changed (exit 3) or the check itself failed, and the log says which.
+
 ### Board packet PDF download
 
 `scrape:packets` is a follow-on slow path that downloads the actual PDF attachments and adds memo fields (Quick Summary / Recommendation / Rationale / Financial Impact / Speaker) by walking each item's detail view. It enriches the memo files `scrape:simbli` produces.

@@ -7,9 +7,9 @@ name: Check for Policy Changes
 # README.md.
 on:
   workflow_dispatch:
-  # Not switched on. To check every Monday at 15:00 UTC, uncomment:
-  # schedule:
-  #   - cron: '0 15 * * 1'
+  # Mondays, 7 AM Pacific in winter and 8 AM in summer.
+  schedule:
+    - cron: '0 15 * * 1'
 
 permissions:
   contents: read
