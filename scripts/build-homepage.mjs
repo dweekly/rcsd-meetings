@@ -242,11 +242,9 @@ const homepageCSS = `
   .hero .bi-es { border-left-color: rgba(255,255,255,0.1); }
   .hero-logo {
     display: block;
-    height: 140px;
-    width: auto;
-    max-width: 520px;
+    width: min(100%, 373px); /* 140px tall at full size */
+    height: auto;
     margin: 0 auto 1.5rem;
-    object-fit: contain;
     filter: drop-shadow(0 2px 8px rgba(0,0,0,0.25));
   }
   .hero h1 {
