@@ -86,7 +86,7 @@ Every dataset on this site is traceable to its public source. We document the or
 
 | Pipeline | Methodology | Key Details |
 |----------|-------------|-------------|
-| Meeting transcription | [`data/METHODOLOGY-transcription.md`](data/METHODOLOGY-transcription.md) | AssemblyAI Universal-3.5 Pro, Opus audio from YouTube, speaker diarization |
+| Meeting transcription | [`data/METHODOLOGY-transcription.md`](data/METHODOLOGY-transcription.md) | AssemblyAI-STT-3.7, Opus audio from YouTube, speaker diarization |
 | Meeting aggregation | [Data sources](#data-sources) below | Simbli + BoardDocs APIs |
 | Board policies | `data/policies-index.json`, `data/board-policies/`, `data/policy-titles-es.json` | Full policy text, cross-references, footnotes, and metadata scraped from Simbli's REST APIs; titles machine-translated to Spanish via `scripts/translate-policy-titles.mjs` (Claude, cached, labeled) |
 | Policy bodies in Spanish | `data/board-policies-es/` | Policy body text machine-translated via `scripts/translate-policy-bodies.mjs` (Claude Sonnet, ~$16 one-time for the full manual). Idempotent: each output file stores a sha256 of its English source in `_metadata`, so re-runs only translate new or revised policies. Every file carries model, timestamp, and method in `_metadata`; each Spanish policy page is labeled that the English Simbli version is the only official text |
@@ -120,7 +120,7 @@ AI-generated content (meeting summaries, timestamp mappings) is always labeled a
 | [BoardDocs](https://go.boarddocs.com/ca/redwood/Board.nsf) | Agendas, item bodies, attachments (Apr 2020 – Jun 2025) | REST API scraping (browser UA) | `scrape-boarddocs.mjs` |
 | [YouTube](https://www.youtube.com/@redwoodcityschooldistrict) | Meeting videos | `yt-dlp` channel index | `scrape-youtube-index.mjs` |
 | YouTube audio | Raw Opus 48kHz audio streams | `yt-dlp -f bestaudio` | `transcribe-assemblyai.mjs` |
-| [AssemblyAI](https://www.assemblyai.com/) | Diarized transcripts with word-level timestamps | Universal-3.5 Pro API | `transcribe-assemblyai.mjs` |
+| [AssemblyAI](https://www.assemblyai.com/) | Diarized transcripts with word-level timestamps | AssemblyAI-STT-3.7 API | `transcribe-assemblyai.mjs` |
 | Claude Haiku | Agenda item → video timestamp mapping | LLM transcript analysis | `map-timestamps-llm.mjs` |
 | [CDE DataQuest](https://data1.cde.ca.gov/dataquest/) | Enrollment, demographics, test scores, SpEd | Public data files | `data/sped-enrollment.json`, `data/sped-categories.json` |
 | [CDE Chronic Absenteeism](https://www.cde.ca.gov/ds/ad/fsabd.asp) | Chronic absenteeism by subgroup | CDE bulk download | `data/cde/absenteeism-2025-26.json` |
@@ -269,7 +269,7 @@ npm run scrape:packets -- --skip-existing    # skip cached meetings
 
 ### Transcription
 
-Board meeting audio is transcribed with AssemblyAI Universal-3.5 Pro with speaker diarization (the cached corpus is mixed Universal-2 / Universal 3 Pro; each transcript records its model in `speech_model_used`). See [`data/METHODOLOGY-transcription.md`](data/METHODOLOGY-transcription.md) for full details on audio source selection, model settings, output schema, and quality observations.
+Board meeting audio is transcribed with AssemblyAI-STT-3.7 with speaker diarization (the cached corpus is mixed Universal-2 / Universal 3 Pro / Universal-3.5 Pro; each transcript records its model in `speech_model_used`). See [`data/METHODOLOGY-transcription.md`](data/METHODOLOGY-transcription.md) for full details on audio source selection, model settings, output schema, and quality observations.
 
 ```bash
 npm run transcribe                          # all unprocessed meetings

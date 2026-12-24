@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Transcribe board meeting audio with AssemblyAI Universal 3 Pro.
+ * Transcribe board meeting audio with AssemblyAI-STT-3.7.
  *
  * For each meeting with a YouTube video:
  *   1. Check if we already have a cached AssemblyAI transcript
@@ -202,7 +202,7 @@ Key terms: RCSD, CBOC, Citizens' Bond Oversight Committee, Measure S, Measure T,
 
 /**
  * Build a transcription prompt with meeting context.
- * Universal-3 Pro supports up to 1,500 words of prompt context.
+ * AssemblyAI-STT-3.7 supports up to 1,500 words of prompt context.
  * Note: prompt and keyterms_prompt are mutually exclusive in the API,
  * so we embed key terms directly in the prompt text.
  */
@@ -233,7 +233,8 @@ Key terms: RCSD, LCAP, SPSA, CAASPP, ELPAC, SARC, Measure U, Measure S, Measure 
 
 /**
  * Upload local audio to AssemblyAI and transcribe with diarization.
- * Uses Universal-3.5 Pro with a contextual prompt for best accuracy.
+ * Uses AssemblyAI-STT-3.7 with a contextual prompt. Its predecessor, Universal-3.5 Pro,
+ * is deprecated by AssemblyAI; see "Model history" in data/METHODOLOGY-transcription.md.
  * Falls back to Universal-2 for non-supported languages via speech_models array.
  * Returns the full transcript object.
  */
@@ -242,7 +243,7 @@ async function transcribe(audioPath, meeting) {
 
   const transcript = await client.transcripts.transcribe({
     audio: audioPath,
-    speech_models: ['universal-3-5-pro', 'universal-2'], // Universal-3.5 Pro + Universal-2 fallback
+    speech_models: ['assemblyai-stt-3-7', 'universal-2'], // AssemblyAI-STT-3.7 + Universal-2 fallback
     speaker_labels: true,
     // A range, not an exact count: passing speakers_expected anchors the model
     // to that number and merges extra voices (every meeting came back with
