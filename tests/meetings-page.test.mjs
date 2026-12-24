@@ -116,3 +116,10 @@ test('an internal placeholder topic is never shown as a summary', () => {
   const body = fn.slice(0, fn.indexOf('\n}'));
   assert.match(body, /realTopics/, 'the placeholder filter must sit in the summary fallback');
 });
+
+test('meeting links wrap on a phone', () => {
+  // Unwrapped, a meeting with several links (video, agenda, transcript) is wider than
+  // a phone screen and makes the whole page scroll sideways.
+  const phone = builder.split('\n').find((l) => l.includes('.meeting-links { margin-left: 0;'));
+  assert.match(phone ?? '', /flex-wrap: wrap/);
+});
