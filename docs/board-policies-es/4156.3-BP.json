@@ -2,13 +2,123 @@
   "code": "4156.3",
   "type": "BP",
   "titleEs": "Reembolso de bienes personales de empleados",
-  "contentTextEs": "La Mesa Directiva no autoriza el pago de reembolso por bienes personales de empleados que pudieran ser robados o destruidos o dañados intencionalmente mientras se usan para fines relacionados con el trabajo.",
+  "contentTextEs": "Personal certificado\n\nLa Mesa Directiva no autoriza pagos para el reembolso de bienes personales de los empleados que puedan ser robados, o destruidos o dañados intencionalmente, mientras se estén utilizando para fines relacionados con el trabajo.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:07:23.795Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:50:00.079Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/4156.3-BP.json",
-    "sourceHash": "0cc1c89696588113a1f6b7f77f2b49669aa8495cac710e83cb9c4d22db7f3672",
+    "sourceHash": "930f29eb3615c69c278918576f5f48471232fbb250c3d920e0ac980dca7a6a59",
+    "cacheFingerprint": "sha256:3cb0c2440c917335baff14c2232d28a19a5a035c71f15dff4a31da32c2e670f7",
+    "llmInvocationIds": [
+      "policy-body-4156.3-bp-chunk-1-bcb29c2101ac85fd"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4156.3-bp-chunk-1-bcb29c2101ac85fd",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:d2f7801ac6a50719e12427d53e9a04df4913a6053468b7134e121cbd20b888d7"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4156.3-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:930f29eb3615c69c278918576f5f48471232fbb250c3d920e0ac980dca7a6a59"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4156.3-bp.translation-chunk-1",
+            "hash": "sha256:930f29eb3615c69c278918576f5f48471232fbb250c3d920e0ac980dca7a6a59"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:49:58.577Z",
+            "completedAt": "2026-12-24T13:50:00.079Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:d2f7801ac6a50719e12427d53e9a04df4913a6053468b7134e121cbd20b888d7"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:276a92bb785cda19ed09cbb5cf72f5f303e4d13967317e5c8cd667398437e9f7",
+            "usage": {
+              "inputTokens": 676,
+              "outputTokens": 92
+            },
+            "estimatedCost": {
+              "amount": 0.002272,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:276a92bb785cda19ed09cbb5cf72f5f303e4d13967317e5c8cd667398437e9f7",
+        "cacheFingerprint": "sha256:bcb29c2101ac85fd5666b7eaba100249d8d02a7f6368211c7ef5720a4a0774ee"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

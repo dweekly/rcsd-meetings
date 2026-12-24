@@ -2,13 +2,123 @@
   "code": "9224",
   "type": "AR",
   "titleEs": "Juramento o promesa",
-  "contentTextEs": "Antes de asumir las funciones de su cargo, todos los miembros de la Mesa Directiva de Educación deberán prestar el juramento o promesa requerido por ley. (California Constitution, Article 20, Section 3; Government Code 1360)\n\nEl juramento puede ser administrado y certificado por un miembro de la Mesa Directiva, el secretario o secretario auxiliar de la Mesa Directiva, el Superintendente, el superintendente adjunto o auxiliar, un director, o el Superintendente de Escuelas del Condado, o cualquier otra persona autorizada en Education Code 60.\n\nEl juramento ejecutado deberá archivarse ante el Secretario del Condado. (Government Code 1363)",
+  "contentTextEs": "Antes de asumir las funciones del cargo de miembro de la Mesa Directiva o de ejercer cualquier función como miembro de la Mesa Directiva, cada miembro deberá prestar el juramento o hacer la afirmación que exige la ley.  (California Constitution, Article 20, Section 3; Government Code 1360)\n\nEl juramento o la afirmación puede ser tomado y certificado por un miembro de la Mesa Directiva, el secretario o secretario adjunto de la Mesa Directiva, el Superintendente, el Superintendente de Escuelas del Condado, el Superintendente de Instrucción Pública o cualquier otra persona autorizada en Education Code 60 o Government Code 1225.\n\nEl juramento firmado deberá presentarse ante el Secretario del Condado.  (Government Code 1363)",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:32:23.599Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:57:57.610Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/9224-AR.json",
-    "sourceHash": "4f730621a47620a32bc3b346d1e9f52c8510cf1dc4710a82b9f1efb99e9d39f8",
+    "sourceHash": "6b28168414809e2def71a1846a1448b11193dee59debbdb56b99db89bff46e9d",
+    "cacheFingerprint": "sha256:00ea282713bfefa24d444decc2f5c5a44cec7d5808b47887b7904da17679a4f0",
+    "llmInvocationIds": [
+      "policy-body-9224-ar-chunk-1-0235f4a4cced951b"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-9224-ar-chunk-1-0235f4a4cced951b",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:851e5931c667e98bc7a05b6b236734777ce492e8b062ecad02cc9ba1c52812c7"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.9224-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:6b28168414809e2def71a1846a1448b11193dee59debbdb56b99db89bff46e9d"
+          },
+          {
+            "datasetId": "rcsd.board-policy.9224-ar.translation-chunk-1",
+            "hash": "sha256:6b28168414809e2def71a1846a1448b11193dee59debbdb56b99db89bff46e9d"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:55.502Z",
+            "completedAt": "2026-12-24T13:57:57.610Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:851e5931c667e98bc7a05b6b236734777ce492e8b062ecad02cc9ba1c52812c7"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:e0cd3378b6d588f0113c0b0b9cfcf3d9d656d43cf7d96b20183bbb718841ca8d",
+            "usage": {
+              "inputTokens": 821,
+              "outputTokens": 281
+            },
+            "estimatedCost": {
+              "amount": 0.004452,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:e0cd3378b6d588f0113c0b0b9cfcf3d9d656d43cf7d96b20183bbb718841ca8d",
+        "cacheFingerprint": "sha256:0235f4a4cced951ba25b1ba10ebc47c2fcd6ab62496e4b31d4a76061d7e4fe34"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

@@ -1,0 +1,124 @@
+{
+  "code": "4215",
+  "type": "BP",
+  "titleEs": "Evaluación y supervisión",
+  "contentTextEs": "Empleados Clasificados\n\nLa Mesa Directiva reconoce que una supervisión adecuada y evaluaciones periódicas y completas pueden ayudar a los empleados a mejorar continuamente en el desempeño de sus responsabilidades. Las evaluaciones se deberán realizar de acuerdo con los procedimientos especificados en los contratos negociados y basándose en normas de desempeño específicas para cada puesto.\n\nLa Mesa Directiva espera que los supervisores valoren la eficacia y las habilidades de los empleados en el trabajo de manera justa, objetiva y uniforme. Las evaluaciones deberán abordar la competencia y el esmero con que el empleado cumple las responsabilidades que tiene asignadas. Según corresponda, las evaluaciones también pueden abordar el grado en que el empleado trabaja en cooperación con los demás y cumple las reglas y normas de la escuela o del distrito.\n\nEl Superintendente o la persona designada deberá asegurarse de que las calificaciones de las evaluaciones tengan un significado uniforme en todo el distrito.\n\nLas evaluaciones se deberán usar para reconocer las habilidades y los logros ejemplares del personal y para identificar las áreas que necesitan mejorar. Cuando la evaluación indique áreas que necesitan mejorar, la Mesa Directiva espera que los empleados acepten la responsabilidad y tomen la iniciativa para mejorar su desempeño. El Superintendente o la persona designada deberá ayudar a los empleados a obtener las habilidades laborales necesarias.\n\nLa evaluación deberá ser fechada y firmada tanto por el empleado como por el supervisor.\n\nEl Superintendente o la persona designada deberá asegurarse de que los empleados clasificados tengan acceso a las reglas y los procedimientos relacionados con las evaluaciones de desempeño.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:50:56.888Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4215-BP.json",
+    "sourceHash": "c9b61baec63dd05e2294bb1eea612cb182a11251ed2f64df212958052ee3cbdb",
+    "cacheFingerprint": "sha256:0b45859a16205871b5c58925ccd34992021409ba1e3ddd2e78748fc5432e38e4",
+    "llmInvocationIds": [
+      "policy-body-4215-bp-chunk-1-0b52ed75dc3074ee"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4215-bp-chunk-1-0b52ed75dc3074ee",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:8b588aa9dc9e80e34641958afe16989cdf3d437bdbf96844492547f0b183d8aa"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4215-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:c9b61baec63dd05e2294bb1eea612cb182a11251ed2f64df212958052ee3cbdb"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4215-bp.translation-chunk-1",
+            "hash": "sha256:c9b61baec63dd05e2294bb1eea612cb182a11251ed2f64df212958052ee3cbdb"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:50:52.874Z",
+            "completedAt": "2026-12-24T13:50:56.888Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:8b588aa9dc9e80e34641958afe16989cdf3d437bdbf96844492547f0b183d8aa"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:bd10ac59fb3a4a36bddf1bbfbc4e24907a97bb40b963e6d4b87d35170ed715e5",
+            "usage": {
+              "inputTokens": 1053,
+              "outputTokens": 643
+            },
+            "estimatedCost": {
+              "amount": 0.008536,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:bd10ac59fb3a4a36bddf1bbfbc4e24907a97bb40b963e6d4b87d35170ed715e5",
+        "cacheFingerprint": "sha256:0b52ed75dc3074ee6ea7196afa7e226c0e693db120d3344734b49342c28c52a4"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

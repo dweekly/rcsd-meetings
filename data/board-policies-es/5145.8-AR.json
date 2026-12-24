@@ -2,13 +2,123 @@
   "code": "5145.8",
   "type": "AR",
   "titleEs": "Negativa a dañar o destruir animales",
-  "contentTextEs": "Al comienzo de cada año académico, el distrito notificará por escrito a los padres/tutores sobre el derecho de los estudiantes a abstenerse de participar en instrucción que implique el daño o destrucción de animales. (Education Code 48980, 48981)\n\nAdemás, cada maestro de un curso que utilice animales vivos o muertos, o partes de animales, deberá informar a los estudiantes sobre su derecho a abstenerse del uso dañino o destructivo de animales. (Education Code 32255.4)\n\nLos estudiantes que deseen abstenerse de dicha instrucción deberán notificar al maestro y presentar una nota de su padre/tutor que sustente la objeción. (Education Code 32255.1)\n\nLa determinación del maestro sobre si un estudiante puede llevar a cabo un proyecto alternativo o ser excusado del proyecto no deberá ser arbitraria ni caprichosa. (Education Code 32255.3)\n\nSi el maestro considera que un proyecto alternativo adecuado es posible, podrá trabajar con el estudiante para desarrollar y acordar un proyecto alternativo que proporcione el conocimiento, la información o la experiencia requerida por el plan de estudios. Los proyectos alternativos incluyen, entre otros, el uso de videocasetes, modelos, películas, libros y computadoras. El proyecto alternativo deberá implicar un tiempo y esfuerzo comparable al requerido por el proyecto original. (Education Code 32255, 32255.1)\n\nLos estudiantes que participen en un proyecto alternativo deberán aprobar todos los exámenes del curso para recibir crédito por el mismo. Sin embargo, los estudiantes podrán solicitar un examen alternativo si un examen regular requiere el uso dañino o destructivo de animales. (Education Code 32255.1)\n\nEste derecho aplicará a todos los cursos de kínder a 8.º grado, excepto en las clases y actividades realizadas como parte de la educación agrícola que brindan instrucción sobre el cuidado, manejo y evaluación de animales domésticos. (Education Code 32255.5, 32255.6)",
+  "contentTextEs": "Todo estudiante que tenga una objeción moral a disecar animales, o a dañarlos o destruirlos de otra manera, tendrá el derecho de abstenerse de participar en la instrucción que incluya dichas actividades y no será discriminado por la decisión de ejercer este derecho. (Education Code 32255.1)\n\nEl derecho de abstenerse de la instrucción que implique el uso dañino o destructivo de animales se aplicará a todos los cursos de K-12, excepto las clases y actividades realizadas como parte de la educación agrícola que brinden instrucción sobre el cuidado, manejo y evaluación de animales domésticos. (Education Code 32255.5, 32255.6)\n\nAl comienzo de cada año académico, el Superintendente o la persona designada notificará por escrito a los padres/tutores sobre el derecho de los estudiantes a abstenerse de la instrucción que implique el uso dañino o destructivo de animales. (Education Code 48980)\n\nAdemás, cada maestro de un curso en el que se utilicen animales vivos o muertos, o partes de animales, informará a los estudiantes sobre su derecho a abstenerse del uso dañino o destructivo de animales. (Education Code 32255.4)\n\nEl estudiante que desee abstenerse de dicha instrucción deberá notificar al maestro y entregar una nota de su padre/madre/tutor que respalde la objeción. (Education Code 32255.1)\n\nSi el maestro considera que es posible un proyecto alternativo adecuado, podrá colaborar con el estudiante para desarrollar y acordar un proyecto alternativo que proporcione los conocimientos, la información o la experiencia que requiere el curso de estudio. Los proyectos alternativos incluyen, entre otros, el uso de grabaciones de video, maquetas o modelos, películas, libros y computadoras. El proyecto alternativo requerirá del estudiante un tiempo y esfuerzo comparables a los que requiere el proyecto original. (Education Code 32255, 32255.1)\n\nLa determinación del maestro sobre si el estudiante puede realizar un proyecto alternativo o ser eximido del proyecto no será arbitraria ni caprichosa. (Education Code 32255.3)\n\nPara recibir crédito por el curso, los estudiantes que participen en un proyecto alternativo deberán aprobar todos los exámenes del curso. Sin embargo, los estudiantes pueden solicitar una prueba alternativa si un examen regular requiere el uso dañino o destructivo de animales. (Education Code 32255.1)",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:21:49.231Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:55:31.591Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/5145.8-AR.json",
-    "sourceHash": "08c16004b5900b134c4b3909b1dafca6e407253595de00972819386228792f12",
+    "sourceHash": "7755e3d3ba785536e8ffebfefae36f5caa2c188faf00b935fb4fbaf0ba45feaa",
+    "cacheFingerprint": "sha256:b59a40e616ad7cb72b9a848260674e4acac9186722912a19798badc20fcf0ea6",
+    "llmInvocationIds": [
+      "policy-body-5145.8-ar-chunk-1-3a597b29d1bdf392"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5145.8-ar-chunk-1-3a597b29d1bdf392",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:ee5844a36d3f40a04202b30030585e3e397ea1bc300ccc9b907c35ab820452ad"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5145.8-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:7755e3d3ba785536e8ffebfefae36f5caa2c188faf00b935fb4fbaf0ba45feaa"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5145.8-ar.translation-chunk-1",
+            "hash": "sha256:7755e3d3ba785536e8ffebfefae36f5caa2c188faf00b935fb4fbaf0ba45feaa"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:55:26.023Z",
+            "completedAt": "2026-12-24T13:55:31.590Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:ee5844a36d3f40a04202b30030585e3e397ea1bc300ccc9b907c35ab820452ad"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:d642ee3d6a2877aa4fb3cd5499a3db49f0ca85d36c4ea199b1fc1144155e9350",
+            "usage": {
+              "inputTokens": 1262,
+              "outputTokens": 927
+            },
+            "estimatedCost": {
+              "amount": 0.011794,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:d642ee3d6a2877aa4fb3cd5499a3db49f0ca85d36c4ea199b1fc1144155e9350",
+        "cacheFingerprint": "sha256:3a597b29d1bdf392467928a9529743846fb4be39a2b2ddfcf4738979d469726c"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

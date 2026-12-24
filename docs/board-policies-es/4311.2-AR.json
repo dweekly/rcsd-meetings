@@ -1,0 +1,124 @@
+{
+  "code": "4311.2",
+  "type": "AR",
+  "titleEs": "Requisito de estatus legal",
+  "contentTextEs": "En un plazo de tres días hábiles a partir de la contratación, el Superintendente o su designado deberá examinar físicamente la documentación presentada por el empleado que establece su identidad y autorización de empleo, tal como se indica en el Formulario I-9 del U.S. Citizenship and Immigration Services. El empleado puede presentar un documento original que establezca tanto la autorización de empleo como la identidad, o bien dos documentos originales separados que establezcan la autorización y la identidad. Solo son aceptables los documentos que no estén vencidos. (8 CFR 274a.2)\n\nEl Superintendente o su designado deberá: (8 CFR 274a.2)\n\n- Asegurarse de que los documentos presentados parezcan ser auténticos y correspondan a la persona\n\n- Completar la sección \"Revisión y verificación del empleador\" y firmar la declaración en el Formulario I-9 con una firma manuscrita o una firma electrónica\n\nLas personas empleadas por tres días hábiles o menos deben proporcionar dicha documentación en su primer día. (8 CFR 274a.2)\n\nSi el empleado no puede proporcionar documentación satisfactoria porque el documento se perdió, fue robado o resultó dañado, deberá entregar un recibo que indique que se ha solicitado un documento de reemplazo. Este recibo debe presentarse en un plazo de tres días hábiles a partir de la contratación, y el documento de reemplazo debe proporcionarse en un plazo de 90 días a partir de la contratación. (8 CFR 274a.2)\n\nSi la autorización de empleo de una persona vence, el Superintendente o su designado debe volver a verificar el Formulario I-9, anotando en el formulario el número de identificación y la fecha de vencimiento del documento, a más tardar en la fecha en que venza la autorización de trabajo. El empleado deberá presentar un documento que demuestre la continuidad de la autorización de empleo o una nueva concesión de autorización de trabajo. (8 CFR 274a.2)\n\nEl distrito deberá conservar el Formulario I-9 de una persona durante tres años después de la fecha de contratación o durante un año después de la fecha en que termine su empleo, lo que ocurra más tarde. (8 CFR 274a.2)\n\nEl Superintendente o su designado deberá copiar los documentos presentados por una persona para la verificación y deberá conservarlos junto con el Formulario I-9 de esa persona. Los documentos se mantendrán confidenciales y se usarán solo según sea necesario para ayudar a justificar la decisión anterior del distrito de aceptar los documentos como válidos.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:52:03.979Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4311.2-AR.json",
+    "sourceHash": "7448c447db788270f5bb071ac1fd993f05b38bfb61d1c83ff9dfbe9f078b8534",
+    "cacheFingerprint": "sha256:b196c0feea83e26fb4afd4b0d0a727886465d1918edbdc510359479ff73c0bcb",
+    "llmInvocationIds": [
+      "policy-body-4311.2-ar-chunk-1-e31c781eb38ac5f6"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4311.2-ar-chunk-1-e31c781eb38ac5f6",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:4175dbcc1962deaa38ca93aea2064225dc7835f7a4a374d4445c11554d00eafa"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4311.2-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:7448c447db788270f5bb071ac1fd993f05b38bfb61d1c83ff9dfbe9f078b8534"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4311.2-ar.translation-chunk-1",
+            "hash": "sha256:7448c447db788270f5bb071ac1fd993f05b38bfb61d1c83ff9dfbe9f078b8534"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:51:58.922Z",
+            "completedAt": "2026-12-24T13:52:03.979Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:4175dbcc1962deaa38ca93aea2064225dc7835f7a4a374d4445c11554d00eafa"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:011c1a327acc4a95d4d2eb64ad24b80fbc3035c52a20f68c748e1cf877fada88",
+            "usage": {
+              "inputTokens": 1247,
+              "outputTokens": 896
+            },
+            "estimatedCost": {
+              "amount": 0.011454,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:011c1a327acc4a95d4d2eb64ad24b80fbc3035c52a20f68c748e1cf877fada88",
+        "cacheFingerprint": "sha256:e31c781eb38ac5f69d45eb1754b30e3a24cc5cd9c9e46be897693b85d250952a"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

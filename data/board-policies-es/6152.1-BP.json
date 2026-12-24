@@ -1,0 +1,124 @@
+{
+  "code": "6152.1",
+  "type": "BP",
+  "titleEs": "Colocación en cursos de matemáticas",
+  "contentTextEs": "La Mesa Directiva cree que un programa educativo sólido debe incluir el estudio de materias que preparen a los estudiantes para ser admitidos a la educación superior y/o para carreras profesionales satisfactorias. Se les dará a los estudiantes del distrito la oportunidad de completar una secuencia de cursos de matemáticas recomendados para la admisión a los sistemas de la University of California (UC) y la California State University (CSU).\n\nEl distrito ofrecerá trayectorias alternativas de cursos diseñadas de manera que brinden las máximas oportunidades para que los estudiantes tengan acceso a cursos avanzados de matemáticas durante la preparatoria.\n\nEl Superintendente o la persona designada trabajará con los maestros, consejeros y administradores del distrito y con los representantes de las escuelas de procedencia para desarrollar una secuencia bien articulada de cursos de matemáticas y protocolos consistentes para la colocación de estudiantes en los cursos de matemáticas que se ofrecen en las escuelas preparatorias del distrito.\n\nDichos protocolos de colocación tomarán en cuenta sistemáticamente múltiples medidas académicas objetivas que pueden incluir, entre otras, las evaluaciones estatales de matemáticas, incluyendo las evaluaciones estatales intermedias y sumativas; los exámenes de colocación alineados con las normas de contenido de matemáticas adoptadas por el estado; las tareas y calificaciones de clase; y las boletas de calificaciones.  (Education Code 51224.7)\n\nEl personal del distrito implementará los protocolos de colocación de manera uniforme y sin importar el nivel socioeconómico de los estudiantes ni ninguna característica especificada en la Política de la Mesa Directiva 0410 - No discriminación en los programas y actividades del distrito, incluyendo, entre otras, la raza, el sexo, el género, la nacionalidad y el origen étnico.\n\nLos protocolos de colocación dispondrán al menos una reevaluación dentro del primer mes del año escolar para asegurar que los estudiantes estén colocados adecuadamente en los cursos de matemáticas, y especificarán los criterios que el distrito usará para tomar esta determinación. Todo estudiante que se determine que ha sido colocado incorrectamente será colocado sin demora en el curso de matemáticas adecuado.\n\nSi un estudiante o padre/madre/tutor cuestiona la colocación del estudiante, el estudiante o su padre/madre/tutor puede apelar la decisión ante el Superintendente o la persona designada. La decisión del Superintendente o la persona designada será definitiva.\n\nEl Superintendente o la persona designada se asegurará de que todos los maestros, consejeros y demás personal del distrito responsables de determinar la colocación de los estudiantes en los cursos de matemáticas reciban capacitación sobre los protocolos de colocación.\n\nLa Mesa Directiva y el Superintendente o la persona designada revisarán anualmente los datos estudiantiles relacionados con la colocación en los cursos de matemáticas para asegurar que a los estudiantes que están calificados para avanzar en los cursos de matemáticas según su desempeño en medidas académicas objetivas no se les esté frenando de manera desproporcionada por cualquier motivo subjetivo o discriminatorio, y desarrollarán estrategias para eliminar cualquier obstáculo que se identifique para el acceso de los estudiantes a los cursos de matemáticas.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:23.296Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6152.1-BP.json",
+    "sourceHash": "cda6d2202b68cc9163e33f2b879fe9157c70c5c8c2e2f6e7d5c8d5ffc4d9039d",
+    "cacheFingerprint": "sha256:0d8dd63d7f7838c945fa13a4180b10b955468c660e4f723b5bfd68b7377078f8",
+    "llmInvocationIds": [
+      "policy-body-6152.1-bp-chunk-1-2b4e446448a8e1b4"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6152.1-bp-chunk-1-2b4e446448a8e1b4",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:ebcbf594e0f1db33e170cecc995ecd69a9e57ad62a351dcdef335fd265e6ee51"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6152.1-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:cda6d2202b68cc9163e33f2b879fe9157c70c5c8c2e2f6e7d5c8d5ffc4d9039d"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6152.1-bp.translation-chunk-1",
+            "hash": "sha256:cda6d2202b68cc9163e33f2b879fe9157c70c5c8c2e2f6e7d5c8d5ffc4d9039d"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:56:15.639Z",
+            "completedAt": "2026-12-24T13:56:23.296Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:ebcbf594e0f1db33e170cecc995ecd69a9e57ad62a351dcdef335fd265e6ee51"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:4bf2aa9ae652fa10a6f12ed513f9d53706e42db43da8890610324b961f363bf7",
+            "usage": {
+              "inputTokens": 1404,
+              "outputTokens": 1353
+            },
+            "estimatedCost": {
+              "amount": 0.016338,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:4bf2aa9ae652fa10a6f12ed513f9d53706e42db43da8890610324b961f363bf7",
+        "cacheFingerprint": "sha256:2b4e446448a8e1b4f226bfb62581159cb3214721a5b64714d79c0af178f94e40"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

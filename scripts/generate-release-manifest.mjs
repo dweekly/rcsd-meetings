@@ -290,7 +290,7 @@ async function main() {
   const enCount = policies.length;
   const esCount = policies.filter((policy) => existsSync(resolve(ROOT, `data/board-policies-es/${policy.code}-${policy.type}.json`))).length;
   const summaryCount = Object.keys(readJson(resolve(ROOT, 'data/policy-summaries.json')).summaries || {}).length;
-  if (enCount !== 619 || esCount !== 618 || summaryCount !== 618) {
+  if (enCount !== 759 || esCount !== 758 || summaryCount !== 758) {
     throw new Error(`Policy parity failed: ${enCount} English, ${esCount} Spanish, ${summaryCount} summaries`);
   }
 
@@ -343,7 +343,7 @@ async function main() {
       { name: 'artifact-bytes-and-hashes', status: 'passed' },
       { name: 'record-lineage-pointers-and-input-hashes', status: 'passed' },
       { name: 'dataset-lineage-acyclic', status: 'passed' },
-      { name: 'policy-language-parity', status: 'passed', details: '619 English; 618 Spanish and summary records; one declared scanned source exception.' },
+      { name: 'policy-language-parity', status: 'passed', details: '759 English; 758 Spanish and summary records; one declared scanned source exception.' },
       { name: 'public-contract-schemas', status: 'passed' },
       { name: 'source-tree-clean', status: forbidden.length ? 'waived' : 'passed', details: forbidden.length ? `Development build; dirty release inputs/code: ${forbidden.join(', ')}` : undefined },
       { name: 'remote-r2-bytes', status: 'waived', details: 'Candidate only; upload-release --stage replaces this gate after remote byte verification.' },

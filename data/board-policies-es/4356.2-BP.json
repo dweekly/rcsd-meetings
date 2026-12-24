@@ -1,0 +1,124 @@
+{
+  "code": "4356.2",
+  "type": "BP",
+  "titleEs": "Premios y reconocimientos",
+  "contentTextEs": "Empleados administrativos y de supervisión\n\nLa Mesa Directiva valora a su personal docente y no docente, y desea reconocer su servicio sobresaliente con el fin de elevar el ánimo de los empleados y fomentar un desempeño creativo e innovador.\n\nLa Mesa Directiva fomenta el reconocimiento de todo el personal durante los días conmemorativos designados por la Mesa Directiva, la ley estatal o una resolución estatal.\n\nLa Mesa Directiva autoriza premios a empleados individuales que:  (Education Code 44015)\n\n- Propongan procedimientos o ideas que den como resultado la eliminación o reducción de gastos del distrito o mejoras en las operaciones del distrito\n\n-  Realicen actos o servicios especiales en beneficio del interés público\n\n-  Mediante sus logros superiores, hagan contribuciones excepcionales a la eficiencia, la economía u otra mejora en las operaciones del distrito\n\nSegún lo permita el presupuesto del distrito, el Superintendente o la persona designada puede reconocer a dichos empleados mediante la entrega de prendedores por años de servicio, certificados, placas y/u otros recuerdos.  Además, puede recomendar empleados a la Mesa Directiva para que reciban un reconocimiento en una reunión pública de la Mesa Directiva.\n\nEl Superintendente o la persona designada deberá establecer procedimientos para la selección de los empleados individuales que recibirán premios.\n\nEl Superintendente o la persona designada puede nombrar uno o más comités de premios al mérito, integrados por miembros de la Mesa Directiva, empleados del distrito y/o ciudadanos particulares, para revisar las contribuciones de los empleados y recomendar premios.\n\nLos premios monetarios a los empleados no deberán exceder los $200, a menos que la Mesa Directiva lo apruebe expresamente. (Education Code 44015)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:53:16.338Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4356.2-BP.json",
+    "sourceHash": "5753d4ac0222d8be56db2c2e1a59ceb9332c95f67b0ff9e4cf680224209c7df2",
+    "cacheFingerprint": "sha256:acba0ad1d498a4cd24c155878b61c4f6bfbbaa977c5f9b4259c5bec8b6b7af63",
+    "llmInvocationIds": [
+      "policy-body-4356.2-bp-chunk-1-591773ff177aedb1"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4356.2-bp-chunk-1-591773ff177aedb1",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:c06d33bf7227c72e81645dfdfff515e4488d82c973bb0a2d8b32409ba6f61019"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4356.2-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:5753d4ac0222d8be56db2c2e1a59ceb9332c95f67b0ff9e4cf680224209c7df2"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4356.2-bp.translation-chunk-1",
+            "hash": "sha256:5753d4ac0222d8be56db2c2e1a59ceb9332c95f67b0ff9e4cf680224209c7df2"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:53:12.355Z",
+            "completedAt": "2026-12-24T13:53:16.338Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:c06d33bf7227c72e81645dfdfff515e4488d82c973bb0a2d8b32409ba6f61019"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:dc3f713bd6c5749fab9b26e9d568bcee187895d29c3545b12a23a3d2876ef7fd",
+            "usage": {
+              "inputTokens": 1052,
+              "outputTokens": 659
+            },
+            "estimatedCost": {
+              "amount": 0.008694,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:dc3f713bd6c5749fab9b26e9d568bcee187895d29c3545b12a23a3d2876ef7fd",
+        "cacheFingerprint": "sha256:591773ff177aedb138f520ad86427bc02f5f0c2df714b19af1582ef842950574"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

@@ -15,7 +15,8 @@
  * and full LLM cache fingerprint (model, SDK, parameters, prompts, schema,
  * locale, safety, and processing settings) match. Legacy cache entries without
  * invocation provenance are upgraded on the next deliberate run. Use --force
- * to retranslate everything.
+ * to retranslate everything, or --changed-only to keep every translation whose
+ * English title is unchanged, whichever model made it.
  *
  * Duplicate English titles (e.g. "Dress And Grooming" appears under four
  * codes) are translated once and fanned out, so wording stays consistent.
@@ -45,6 +46,10 @@ const OUTPUT_PATH = resolve(ROOT, 'data', 'policy-titles-es.json');
 const SDK_VERSION = getInstalledPackageVersion('@anthropic-ai/sdk', import.meta.url);
 
 const FORCE = process.argv.includes('--force');
+// Keep any existing output whose English source is unchanged, even if it was
+// made by an older model or prompt. Without this, a model change makes every
+// policy pending.
+const CHANGED_ONLY = process.argv.includes('--changed-only');
 
 // Task spec for this dataset names Sonnet explicitly; Claude model ids have
 // no date suffix (claude-api skill, models table cached 2026-12-10).
@@ -335,6 +340,38 @@ async function main() {
   );
   const activeInvocations = [];
 
+  // --changed-only: carry over unchanged strings, along with whatever
+  // invocation record they already have, and translate only the rest.
+  let carriedOver = [];
+  const entryFor = (slot) => (slot.kind === 'section' ? previous.sections : previous.titles)?.[slot.key];
+  if (CHANGED_ONLY && !FORCE) {
+    // Where kept translations came from, when that was a different model.
+    carriedOver = [...(previous._metadata?.carriedOver || [])];
+    if (previous._metadata?.model && previous._metadata.model !== MODEL) {
+      carriedOver.push({ model: previous._metadata.model, generatedAt: previous._metadata.generatedAt });
+    }
+    const knownEs = new Map([...Object.values(previous.sections || {}), ...Object.values(previous.titles || {})]
+      .filter(entry => entry.es).map(entry => [entry.en, entry.es]));
+    const usedInvocationIds = new Set();
+    for (const [en, slots] of slotsByEn) {
+      if (!knownEs.has(en)) continue;
+      for (const slot of slots) {
+        const group = slot.kind === 'section' ? 'sections' : 'titles';
+        (slot.kind === 'section' ? outSections : outTitles)[slot.key] = { en, es: knownEs.get(en) };
+        if (entryFor(slot)?.en !== en) continue; // same wording under a new code: no record of its own
+        const fingerprint = priorFingerprints[group]?.[slot.key];
+        const invocationId = previous._metadata?.llmInvocationIds?.[group]?.[slot.key];
+        if (fingerprint) cacheFingerprints[group][slot.key] = fingerprint;
+        if (invocationId) {
+          llmInvocationIds[group][slot.key] = invocationId;
+          usedInvocationIds.add(invocationId);
+        }
+      }
+      slotsByEn.delete(en);
+    }
+    activeInvocations.push(...[...priorInvocations.values()].filter(inv => usedInvocationIds.has(inv.invocationId)));
+  }
+
   const uniqueEn = [...slotsByEn.keys()];
   const items = uniqueEn.map((en, i) => ({ id: `T${String(i).padStart(4, '0')}`, en }));
   console.log(`Sections: ${sections.length}, policies: ${policies.length}.`);
@@ -412,6 +449,7 @@ async function main() {
       method: `AI translation of policy titles and section names via the Claude API (scripts/translate-policy-titles.mjs); batched ${BATCH_SIZE}/request with structured JSON output; duplicate English titles translated once for consistency`,
       model: MODEL,
       generatedAt: new Date().toISOString(),
+      ...(carriedOver.length ? { carriedOver } : {}),
       note: 'Machine-generated Spanish translations of official English policy titles. Titles only — policy body text is not translated. May contain errors; the English titles and Simbli are authoritative.',
       cacheFingerprints,
       llmInvocationIds,

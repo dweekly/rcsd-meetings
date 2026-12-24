@@ -2,13 +2,123 @@
   "code": "6164.5",
   "type": "AR",
   "titleEs": "Equipos de éxito estudiantil",
-  "contentTextEs": "Membresía del equipo\n\nLos miembros de los equipos individuales de éxito estudiantil pueden incluir:\n\n- El director o su designado\n\n- Uno o más de los maestros actuales o anteriores del estudiante\n\n- Los padres/tutores del estudiante\n\n- El estudiante, si corresponde\n\n- Personal de recursos o especialistas, como un consejero escolar, psicólogo, enfermero/a, consultor de alcance comunitario, persona de recursos de educación especial, personal financiado con fondos categóricos, jefe de departamento, especialista en habla y lenguaje, especialista en lectura, trabajador social, oficial de libertad condicional, representante de recursos comunitarios, trabajador de salud mental u otra persona relevante para la situación del estudiante\n\nResponsabilidades del equipo\n\nEl director o su designado deberá:\n\n- Programar reuniones y establecer los procedimientos para las reuniones\n\n- Comunicarse con los padres/tutores y demás miembros del equipo sobre las reuniones del equipo\n\n- Consultar con el personal de recursos escolar o del distrito que corresponda\n\n- Organizar la observación del estudiante en la situación problemática según sea necesario\n\n- Recopilar cualquier información de antecedentes adicional necesaria para informar a los miembros del equipo sobre las fortalezas y necesidades del estudiante\n\n- Ayudar al estudiante y a los padres/tutores a prepararse para la reunión\n\n- Facilitar las reuniones del equipo\n\n- Asegurarse de que se monitoree el progreso del estudiante y de que se programen reuniones de seguimiento de manera regular",
+  "contentTextEs": "Integrantes del equipo\n\nLos integrantes de los equipos individuales para el éxito del estudiante (Student Success Teams, SST) pueden incluir:\n\n\tEl director de la escuela o la persona que este designe\n\n\tUno o más de los maestros actuales o anteriores del estudiante\n\n\tLos padres/tutores del estudiante\n\n\tEl estudiante, si es apropiado\n\n\tEl o los consejeros escolares\n\n\tPersonal de apoyo o especialistas, como un psicólogo escolar, enfermero, asesor de alcance comunitario, persona de apoyo de educación especial, jefe de departamento, especialista en habla y lenguaje, especialista en lectura, trabajador social, oficial de libertad condicional, representante de recursos comunitarios, trabajador de salud mental y/u otras personas pertinentes a la situación del estudiante, según lo determine el distrito\n\nLa composición de cada SST individual queda a discreción del distrito, y es posible que no incluya la participación de personas de cada una de las categorías mencionadas anteriormente.\n\nResponsabilidades del equipo\n\nEl director de la escuela o la persona que este designe deberá:\n\n\tProgramar las reuniones y establecer los procedimientos de las reuniones\n\n\tComunicarse con los padres/tutores y los demás integrantes del equipo con respecto a las reuniones del equipo\n\n\tConsultar con el personal escolar correspondiente, incluidos los maestros y/o el personal de apoyo del distrito\n\n\tCoordinar la observación del estudiante según sea necesario\n\n\tRecopilar cualquier información adicional sobre los antecedentes que sea necesaria para informar a los integrantes del equipo sobre las fortalezas y necesidades del estudiante, como datos pertinentes del estudiante, historial educativo y muestras de trabajo, según corresponda\n\n\tAyudar al estudiante y a los padres/tutores a prepararse para la reunión\n\n\tFacilitar las reuniones del equipo\n\n\tDesarrollar un plan para apoyar al estudiante que incorpore estrategias de intervención\n\n\tAsegurarse de que se supervise el progreso del estudiante, de que se programen reuniones de seguimiento con regularidad y de que se hagan los ajustes necesarios al plan y a las intervenciones relacionadas",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:28:22.758Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:52.530Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/6164.5-AR.json",
-    "sourceHash": "8a6cfdfea5c52df595eb3c8f094fd078fa334b78ecf7dac757c8a39c6b78e216",
+    "sourceHash": "a07611e415dfd1af620ca89f6130ee41390e1b7b5c36a006475082ab6dd1e789",
+    "cacheFingerprint": "sha256:d727e5c4e81277b2f72be29cdf873769b142630e493262f4f3bf7fd4fa5b2f61",
+    "llmInvocationIds": [
+      "policy-body-6164.5-ar-chunk-1-71d654272cf1b1cf"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6164.5-ar-chunk-1-71d654272cf1b1cf",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:4e872be07ad7b7b29948a0fe2dc628ebed3865f90055292eeb41e7808abf52e5"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6164.5-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:a07611e415dfd1af620ca89f6130ee41390e1b7b5c36a006475082ab6dd1e789"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6164.5-ar.translation-chunk-1",
+            "hash": "sha256:a07611e415dfd1af620ca89f6130ee41390e1b7b5c36a006475082ab6dd1e789"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:56:47.699Z",
+            "completedAt": "2026-12-24T13:56:52.529Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:4e872be07ad7b7b29948a0fe2dc628ebed3865f90055292eeb41e7808abf52e5"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:30d597c1f5cd0debfe073083504d1ae08641662696f8a8ea9631ce1ed8a6e804",
+            "usage": {
+              "inputTokens": 1102,
+              "outputTokens": 768
+            },
+            "estimatedCost": {
+              "amount": 0.009884,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:30d597c1f5cd0debfe073083504d1ae08641662696f8a8ea9631ce1ed8a6e804",
+        "cacheFingerprint": "sha256:71d654272cf1b1cf10eba62088a0bc70a2438c1684b11dd3e6099281203b8d65"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

@@ -1,0 +1,124 @@
+{
+  "code": "4131.1",
+  "type": "AR",
+  "titleEs": "Apoyo y orientación al maestro",
+  "contentTextEs": "Selección de proveedores de apoyo\n\nEl Superintendente o la persona designada deberá diseñar una solicitud por escrito para el personal certificado que desee ser maestro mentor o proveedor de apoyo.\n\nCualquier empleado designado por el Superintendente o la persona designada como proveedor de apoyo deberá cumplir, como mínimo, con los siguientes requisitos:\n\n- Poseer una credencial clara (clear credential)\n\n- Tener al menos tres años de experiencia como maestro de tiempo completo\n\n- Haber demostrado habilidades de comunicación efectiva, conocimiento de la materia y dominio de una variedad de estrategias de enseñanza necesarias para satisfacer las necesidades de los estudiantes\n\nEl Superintendente o la persona designada podrá establecer un comité asesor a nivel del distrito o del plantel escolar para verificar que los candidatos cumplan con los requisitos establecidos por el distrito, entrevistar a los candidatos y recomendar candidatos al Superintendente o a la persona designada.\n\nEl Superintendente o la persona designada hará la selección final de los proveedores de apoyo y asignará proveedores de apoyo a los maestros participantes. En la medida de lo posible, el proveedor de apoyo asignado deberá ser una persona que enseñe en la misma escuela, en los mismos grados y/o la misma materia que el maestro o los maestros a quienes se le asigne. No se asignará ningún proveedor de apoyo a más de cinco maestros durante un año escolar.\n\nEl Superintendente o la persona designada deberá evaluar periódicamente la eficacia del proveedor de apoyo y podrá reasignarlo o revocar su designación como proveedor de apoyo.\n\nPanel de revisión entre colegas\n\nEl Superintendente o la persona designada deberá establecer un programa de revisión entre colegas para brindar comentarios y orientación a los maestros que estén teniendo dificultades. Cuando un maestro se ofrezca como voluntario para participar o sea referido por el director debido a un desempeño insatisfactorio, se deberán establecer por escrito metas de desempeño que estén alineadas con los criterios de aprendizaje de los estudiantes y de evaluación de maestros. Al maestro se le asignará un maestro consultor, quien brindará ayuda y hará una revisión por medio de múltiples observaciones del maestro durante los períodos de instrucción en el salón de clases. Además, el maestro deberá participar en suficientes actividades de desarrollo profesional que le ayuden a mejorar sus habilidades y conocimientos de enseñanza. El maestro consultor deberá mantener un registro escrito de las actividades y el desempeño del maestro y deberá comunicarse periódicamente con el director sobre el progreso del maestro.\n\nEl Superintendente o la persona designada deberá establecer un panel conjunto de revisión entre colegas, formado por maestros y administradores, compuesto por una mayoría de maestros seleccionados por otros maestros, y el resto serán administradores seleccionados por el Superintendente o la persona designada. El panel conjunto de revisión entre colegas de maestros y administradores deberá revisar los informes preparados por el maestro consultor y deberá hacer recomendaciones al Superintendente o a la persona designada sobre si el maestro participante debe salir del programa debido a una mejora satisfactoria, permanecer en el programa porque posiblemente se beneficiaría del apoyo adicional del programa, o ser recomendado para el despido.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:49:45.774Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4131.1-AR.json",
+    "sourceHash": "259fc4656c5f61a60c2ee9dd54f0ef8ec46b5160920610bf0ef7d2affcc459a3",
+    "cacheFingerprint": "sha256:61d273840657f80b4d3a395bfddb65730afa52d43b2840e0cc2c443e563f5878",
+    "llmInvocationIds": [
+      "policy-body-4131.1-ar-chunk-1-c9e2a70d81ea93d8"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4131.1-ar-chunk-1-c9e2a70d81ea93d8",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:ffa6fcef4344cbb4246bd82e0becf9179b23894a2801e1261ea54b045e53f55b"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4131.1-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:259fc4656c5f61a60c2ee9dd54f0ef8ec46b5160920610bf0ef7d2affcc459a3"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4131.1-ar.translation-chunk-1",
+            "hash": "sha256:259fc4656c5f61a60c2ee9dd54f0ef8ec46b5160920610bf0ef7d2affcc459a3"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:49:39.159Z",
+            "completedAt": "2026-12-24T13:49:45.774Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:ffa6fcef4344cbb4246bd82e0becf9179b23894a2801e1261ea54b045e53f55b"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:11ebfc5a7373334cc1a726d7341e83de40a63c587d43a30b926ff48b95065400",
+            "usage": {
+              "inputTokens": 1444,
+              "outputTokens": 1202
+            },
+            "estimatedCost": {
+              "amount": 0.014908,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:11ebfc5a7373334cc1a726d7341e83de40a63c587d43a30b926ff48b95065400",
+        "cacheFingerprint": "sha256:c9e2a70d81ea93d83931b1cb17465cf399f87b4ac7536c61b63dcfae8c30d7b0"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

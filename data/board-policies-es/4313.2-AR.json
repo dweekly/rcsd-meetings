@@ -1,0 +1,124 @@
+{
+  "code": "4313.2",
+  "type": "AR",
+  "titleEs": "Degradación/reasignación",
+  "contentTextEs": "Empleados administrativos certificados\n\nEl personal directivo certificado permanente no tiene derecho a antigüedad en sus puestos administrativos.  Sin embargo, dicho personal obtendrá y/o conservará cualquier antigüedad adquirida por su servicio como maestro de aula o administrador escolar conforme a Education Code 44893, 44894, o 44956.5. \n\nRelevo/reasignación de administradores certificados al final del año\n\nA más tardar el 15 de marzo, se le notificará al empleado, ya sea por correo certificado o en persona, que puede ser relevado o reasignado de su puesto para el siguiente año escolar.  Si la notificación se le entrega al empleado en persona, el distrito obtendrá su firma como acuse de recibo de la notificación en la copia del aviso por escrito que conserva el distrito.  (Education Code 44951)\n\nSi la notificación del 15 de marzo indica que el relevo o la reasignación es solo una posibilidad, la Mesa Directiva deberá tomar una medida adicional para relevar/reasignar al empleado antes del nuevo año escolar y deberá enviarle al empleado una segunda notificación a más tardar el 30 de junio en la que se indique que ha sido relevado o reasignado.\n\nSi el empleado va a ser relevado o reasignado a un puesto de maestro, la Mesa Directiva deberá entregarle, si el empleado lo solicita, una declaración por escrito de los motivos del relevo/reasignación.  Si los motivos incluyen incompetencia como administrador o supervisor, el distrito deberá haber completado una evaluación del empleado dentro del periodo de 60 días inmediatamente anterior a la fecha de la notificación.  (Education Code 44896)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:52:31.978Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4313.2-AR.json",
+    "sourceHash": "e2bc60adf69a42ee149f531fc772b7dcb6fb6dbaa14a57b8996527e31164ad0f",
+    "cacheFingerprint": "sha256:89ccbf16065276efbfc000441cd0a4afdb54698f8ac042ab02d67f0c22fd0e6d",
+    "llmInvocationIds": [
+      "policy-body-4313.2-ar-chunk-1-f0cdf85578a33214"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4313.2-ar-chunk-1-f0cdf85578a33214",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:0686b3db958208172a0fd3e6f3fd830ed04e69df95c9cc7d92462a1f608e9ce3"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4313.2-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:e2bc60adf69a42ee149f531fc772b7dcb6fb6dbaa14a57b8996527e31164ad0f"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4313.2-ar.translation-chunk-1",
+            "hash": "sha256:e2bc60adf69a42ee149f531fc772b7dcb6fb6dbaa14a57b8996527e31164ad0f"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:52:28.114Z",
+            "completedAt": "2026-12-24T13:52:31.978Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:0686b3db958208172a0fd3e6f3fd830ed04e69df95c9cc7d92462a1f608e9ce3"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:593a860165dc83be2d46934d167025be8fede0de22c9d75f96586d65c396b966",
+            "usage": {
+              "inputTokens": 1041,
+              "outputTokens": 598
+            },
+            "estimatedCost": {
+              "amount": 0.008062,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:593a860165dc83be2d46934d167025be8fede0de22c9d75f96586d65c396b966",
+        "cacheFingerprint": "sha256:f0cdf85578a33214f396a79eb90265acb456298010da84def73452887e9a054f"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

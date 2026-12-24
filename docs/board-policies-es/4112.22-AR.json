@@ -1,0 +1,124 @@
+{
+  "code": "4112.22",
+  "type": "AR",
+  "titleEs": "Personal que enseña a estudiantes aprendices de inglés",
+  "contentTextEs": "Definiciones\n\nAprendiz de inglés significa un estudiante de 3 a 21 años de edad, que está inscrito o se está preparando para inscribirse en una escuela primaria o secundaria, y cuyas dificultades para hablar, leer, escribir o comprender el idioma inglés pueden ser suficientes para negarle la capacidad de cumplir con los estándares académicos estatales, la capacidad de lograr el éxito en salones de clases donde el idioma de instrucción es el inglés, o la oportunidad de participar plenamente en la sociedad. Un aprendiz de inglés puede incluir a un estudiante que no nació en los Estados Unidos o cuyo idioma materno es un idioma distinto del inglés; a un estudiante indígena estadounidense o nativo de Alaska, o residente nativo de las áreas periféricas, que proviene de un entorno donde un idioma distinto del inglés ha tenido un impacto significativo en el nivel de dominio del idioma inglés de la persona; o a un estudiante migrante, cuyo idioma materno es un idioma distinto del inglés y que proviene de un entorno donde predomina un idioma distinto del inglés. (Education Code 306; 20 USC 7801)\n\nInstrucción para el desarrollo del idioma inglés (English language development, ELD) significa instrucción diseñada específicamente para que los aprendices de inglés desarrollen sus habilidades para escuchar, hablar, leer y escribir en inglés. (Education Code 44253.2)\n\nInstrucción académica especialmente diseñada en inglés (specially designed academic instruction in English, SDAIE) significa instrucción en una materia, impartida en inglés, que está especialmente diseñada para satisfacer las necesidades de los aprendices de inglés. (Education Code 44253.2)\n\nLa instrucción en el idioma primario incluye tanto el desarrollo del idioma primario, diseñado para desarrollar las habilidades de los aprendices de inglés para escuchar, hablar, leer y escribir en su idioma primario, como la instrucción de contenido impartida en el idioma primario en cualquier materia. (Education Code 44253.2)\n\nRequisitos de los maestros\n\nSolo un maestro que posea una autorización apropiada emitida por la Comisión de Acreditación de Maestros (Commission on Teacher Credentialing, CTC) deberá impartir instrucción de ELD, SDAIE y/o en el idioma primario en una clase con uno o más aprendices de inglés.\n\nEl distrito puede, con el propósito de ofrecer instrucción en el idioma primario, contratar maestros bilingües que estén empleados en escuelas públicas o privadas de un país extranjero, estado, territorio o posesión, siempre que dichos maestros hablen inglés con fluidez y tengan la credencial de estancia temporal (sojourn credential) necesaria emitida por la CTC. Después de que venza la credencial inicial de estancia temporal de dos años, el maestro puede solicitar anualmente a la CTC una extensión por un período total de no más de cinco años. Toda solicitud de renovación deberá incluir la verificación por parte del Superintendente o la persona designada de que la terminación del empleo afectaría negativamente un programa bilingüe existente y de que los intentos por conseguir emplear a un maestro certificado de California calificado no han tenido éxito. (Education Code 44856)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:48:54.455Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4112.22-AR.json",
+    "sourceHash": "74aa64a11c9cce0a2a9e52ea7a416cb8cc320fdc68027c9455afdb7000f0ccb5",
+    "cacheFingerprint": "sha256:cbe52f1723c527eba723f2c081833012f47cc6774ae5de2e8ba39036eded1782",
+    "llmInvocationIds": [
+      "policy-body-4112.22-ar-chunk-1-c1b2cec55e23ee8c"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4112.22-ar-chunk-1-c1b2cec55e23ee8c",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:2d9bc54a8a96ca32d1992d6e346908c7a18ede21ed9e0f092e4565afef3b775d"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4112.22-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:74aa64a11c9cce0a2a9e52ea7a416cb8cc320fdc68027c9455afdb7000f0ccb5"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4112.22-ar.translation-chunk-1",
+            "hash": "sha256:74aa64a11c9cce0a2a9e52ea7a416cb8cc320fdc68027c9455afdb7000f0ccb5"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:48:47.379Z",
+            "completedAt": "2026-12-24T13:48:54.455Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:2d9bc54a8a96ca32d1992d6e346908c7a18ede21ed9e0f092e4565afef3b775d"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:307a8f50dd1366c9e9880bfe1049ff7da4c241faa017dbf1ace3e51ee9b44dee",
+            "usage": {
+              "inputTokens": 1397,
+              "outputTokens": 1253
+            },
+            "estimatedCost": {
+              "amount": 0.015324,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:307a8f50dd1366c9e9880bfe1049ff7da4c241faa017dbf1ace3e51ee9b44dee",
+        "cacheFingerprint": "sha256:c1b2cec55e23ee8c925ef1f339b4b8f46f12573be82e7cb963d688c5e93481a9"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

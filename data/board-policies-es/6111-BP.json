@@ -2,13 +2,123 @@
   "code": "6111",
   "type": "BP",
   "titleEs": "Calendario escolar",
-  "contentTextEs": "El Superintendente o su designado recomendará a la Mesa Directiva un calendario para cada escuela que cumpla con los requisitos de la ley, así como con las necesidades de la comunidad, los estudiantes y el año de trabajo según lo negociado para el personal representado.\n\nCada calendario escolar deberá mostrar las fechas de inicio y fin del año escolar, días festivos legales y locales, días de reuniones de orientación, días mínimos, períodos de vacaciones y otras fechas pertinentes.\n\nEl distrito deberá cumplir o superar el mínimo de días de instrucción requerido por el Estado.\n\nLos días de desarrollo de personal no se contarán como días de instrucción.\n\nSe deberá enviar una notificación del calendario de días mínimos a todos los padres/tutores al inicio del año escolar. Si se agregan días mínimos al calendario, el Superintendente o su designado deberá notificar a los padres/tutores de los estudiantes afectados lo antes posible y al menos un mes antes del día mínimo programado. (Education Code 48980)\n\nSi una escuela será utilizada como lugar de votación en un día de elecciones, la Mesa Directiva determinará si continuar con las clases, designar el día para capacitación y desarrollo del personal, o cerrar la escuela a los estudiantes y al personal no clasificado. (Elections Code 12283)",
+  "contentTextEs": "Para cada escuela del distrito, la Mesa Directiva adoptará un calendario escolar que cumpla con los requisitos de la ley, así como con las necesidades de la comunidad y de los estudiantes, y con el año laboral según se haya negociado con la(s) organización(es) de empleados del distrito. Según corresponda, el Superintendente o la persona designada se asegurará de que el calendario propuesto esté alineado con los calendarios de evaluaciones y de rendición de cuentas, a fin de apoyar las metas del distrito para el rendimiento estudiantil.\n\nCada calendario escolar mostrará las fechas de inicio y finalización de clases, los días festivos legales y locales, los días de desarrollo del personal, los días de orientación, los días mínimos, los períodos de vacaciones y otras fechas pertinentes.\n\nEl distrito ofrecerá un mínimo de 175 días de instrucción por año escolar, hasta que iguale o supere la meta de la fórmula de financiamiento con control local establecida para el distrito conforme a Education Code 42238.02, momento a partir del cual ofrecerá 180 días o más de instrucción por año escolar.  (Education Code 41420, 46208)\n\nLos días de desarrollo del personal no se contarán como días de instrucción.\n\nAl comienzo del año escolar, se enviará a todos los padres/tutores la notificación del calendario de días mínimos y de días de desarrollo del personal sin estudiantes.  Si se agregan al calendario días mínimos o días de desarrollo del personal sin estudiantes, el Superintendente o la persona designada notificará a los padres/tutores de los estudiantes afectados lo antes posible y al menos un mes antes del día mínimo programado.  (Education Code 48980)\n\nSi una escuela se va a utilizar como lugar de votación en un día de elecciones, la Mesa Directiva determinará si la escuela continuará en sesión, si se designará ese día para la capacitación y el desarrollo del personal, o si la escuela se cerrará para los estudiantes y el personal no clasificado. (Elections Code 12283)",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:23:42.837Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:55:45.072Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/6111-BP.json",
-    "sourceHash": "6368c8e65c12ca5e8c75d6c843e2a1771cc4694164a2bdb27ea3e0c49e189892",
+    "sourceHash": "b91dab37c383f744804a81c10670301da056bdf174c41793d47842fc6df18624",
+    "cacheFingerprint": "sha256:8afa5708adfff76789b6a489c74e726d633a20feeb47bcde251f397b8c761b13",
+    "llmInvocationIds": [
+      "policy-body-6111-bp-chunk-1-f73f1ea198e242c0"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6111-bp-chunk-1-f73f1ea198e242c0",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:fff2b1ffc903dec641c4ac0c1e028c59a72c9583150ab66f8c132144f3152a5b"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6111-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:b91dab37c383f744804a81c10670301da056bdf174c41793d47842fc6df18624"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6111-bp.translation-chunk-1",
+            "hash": "sha256:b91dab37c383f744804a81c10670301da056bdf174c41793d47842fc6df18624"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:55:40.181Z",
+            "completedAt": "2026-12-24T13:55:45.072Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:fff2b1ffc903dec641c4ac0c1e028c59a72c9583150ab66f8c132144f3152a5b"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:36972b631ffd1f8d9993cac9615a018208fe37a29eccd9566708e4041ddeec27",
+            "usage": {
+              "inputTokens": 1103,
+              "outputTokens": 759
+            },
+            "estimatedCost": {
+              "amount": 0.009796,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:36972b631ffd1f8d9993cac9615a018208fe37a29eccd9566708e4041ddeec27",
+        "cacheFingerprint": "sha256:f73f1ea198e242c0333c27fdc405d8a950e74b8bd404ae605f161900be6e5e52"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

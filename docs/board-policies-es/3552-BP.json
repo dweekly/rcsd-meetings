@@ -1,0 +1,124 @@
+{
+  "code": "3552",
+  "type": "BP",
+  "titleEs": "Programa de comidas de verano",
+  "contentTextEs": "La Mesa Directiva reconoce que los programas de nutrición infantil tienen un impacto positivo y directo en el bienestar y el rendimiento de los niños. Para ayudar a que los estudiantes y otros niños de la comunidad se mantengan bien alimentados durante las vacaciones de verano, el distrito patrocinará un programa de comidas de verano aprobado por el Departamento de Educación de California (California Department of Education, CDE).\n\nEl distrito puede presentar una solicitud al CDE para proporcionar comidas a los niños durante cualquier receso prolongado en un calendario escolar de año completo. (42 USC 1761; 7 CFR 225.2, 225.6, 225.14)\n\nEntre octubre y abril, o en cualquier momento en el caso de una escuela con calendario de año completo, el distrito puede servir comidas en un sitio no escolar cuando haya cierres escolares imprevistos, como los ocasionados por un desastre natural, reparaciones importantes no programadas en un edificio, una orden judicial relacionada con la seguridad escolar u otros asuntos, un conflicto laboral o una causa similar, según lo apruebe el CDE. (42 USC 1761; 7 CFR 225.6)\n\nEl Superintendente o la persona designada recomendará a la Mesa Directiva uno o más sitios para el servicio de comidas con base en los criterios de los programas estatales y federales y en una evaluación de las necesidades de las familias y de la comunidad. Cuando sea factible, el Superintendente o la persona designada hará participar a agencias gubernamentales locales, bancos de alimentos y/u organizaciones comunitarias en la identificación de lugares adecuados. El sitio o los sitios deberán ser aprobados por el CDE antes de que se inicie el servicio de comidas.\n\nEl programa de comidas de verano puede ofrecerse junto con actividades de enriquecimiento educativo o recreativas para fomentar la participación en otras oportunidades de bienestar y aprendizaje.\n\nEl Superintendente o la persona designada desarrollará y coordinará actividades de difusión y promoción para informar a los padres/tutores y a la comunidad sobre la disponibilidad del programa de comidas de verano, así como sus ubicaciones y horarios.\n\nEl Superintendente o la persona designada mantendrá registros precisos de todas las comidas servidas y se asegurará de que las solicitudes de reembolso se presenten a tiempo de acuerdo con los procedimientos estatales.\n\nEl Superintendente o la persona designada presentará un informe a la Mesa Directiva cada dos años sobre la implementación del programa, el número de participantes en cada sitio, los comentarios de los niños participantes y de sus padres/tutores sobre los menús y el servicio, y los costos del programa. Según sea necesario, la Mesa Directiva indicará al Superintendente o a la persona designada que identifique modificaciones al programa para mejorar su calidad o aumentar el acceso de los niños al servicio de comidas.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:48:37.198Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/3552-BP.json",
+    "sourceHash": "1f70c8aa3cc65aa8d65fc53e6abf1c6dc51fa7806cb506d31a9ba146fecbb06f",
+    "cacheFingerprint": "sha256:bbe92bd1b0d50088dc99a4d56f199e399c176d1a9c87a30c89e921e4ddaafc54",
+    "llmInvocationIds": [
+      "policy-body-3552-bp-chunk-1-b6d6f1c93a6d896a"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-3552-bp-chunk-1-b6d6f1c93a6d896a",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:ef0065a17ed6d8acec78635889c596a43100bc8f7efac871ec12b8e9a6948650"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.3552-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:1f70c8aa3cc65aa8d65fc53e6abf1c6dc51fa7806cb506d31a9ba146fecbb06f"
+          },
+          {
+            "datasetId": "rcsd.board-policy.3552-bp.translation-chunk-1",
+            "hash": "sha256:1f70c8aa3cc65aa8d65fc53e6abf1c6dc51fa7806cb506d31a9ba146fecbb06f"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:48:30.608Z",
+            "completedAt": "2026-12-24T13:48:37.198Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:ef0065a17ed6d8acec78635889c596a43100bc8f7efac871ec12b8e9a6948650"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:ff1e35a4f8093da3110c03513c59243799a585375635c8aaa27314e0ee3642a9",
+            "usage": {
+              "inputTokens": 1299,
+              "outputTokens": 1155
+            },
+            "estimatedCost": {
+              "amount": 0.014148,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:ff1e35a4f8093da3110c03513c59243799a585375635c8aaa27314e0ee3642a9",
+        "cacheFingerprint": "sha256:b6d6f1c93a6d896aba258a247d0650c613c4df338d20c4d87e214c428967f9e3"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

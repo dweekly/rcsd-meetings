@@ -2,13 +2,123 @@
   "code": "9110",
   "type": "AR",
   "titleEs": "Duración del mandato",
-  "contentTextEs": "La Mesa Directiva de Educación estará compuesta por cinco miembros, cuyos períodos serán escalonados de modo que, en la medida de lo posible, la mitad de los miembros sea elegida en cada año impar.\n\nEl período en el cargo de los miembros elegidos en elecciones regulares será de cuatro años, con inicio el primer viernes de diciembre siguiente a su elección. (Education Code 5017)\n\nLos períodos de los miembros de la Mesa Directiva vencen cuatro años después de su elección inicial, el primer viernes de diciembre posterior a la elección de los nuevos miembros. (Education Code 5000)\n\nEl miembro cuyo período haya vencido continuará desempeñando las funciones del cargo hasta que su sucesor haya tomado posesión mediante la toma de protesta. (Government Code 1302, 1360; Education Code 5017)",
+  "contentTextEs": "La Mesa Directiva estará integrada por cinco miembros cuyos mandatos serán escalonados de manera que, en la medida de lo posible, la mitad de los miembros sean elegidos en cada año en que se celebren regularmente las elecciones de la Mesa Directiva.  (Education Code 35012)\n\nEl mandato de los miembros de la Mesa Directiva elegidos en elecciones regulares será de cuatro años, a partir del segundo viernes de diciembre posterior a su elección.  (Education Code 5017)\n\nLos miembros de la Mesa Directiva cuyos mandatos hayan vencido continuarán desempeñando las funciones del cargo hasta que sus sucesores hayan cumplido los requisitos para asumirlo al prestar el juramento del cargo.  (Education Code 5017; Government Code 1302, 1360)\n\nSi la fecha de una elección de la Mesa Directiva programada regularmente cambia debido a su consolidación con una elección general estatal o municipal, el mandato de los miembros de la Mesa Directiva en funciones se extenderá para que coincida con la siguiente elección que corresponda.  (Elections Code 10404.5)",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:32:02.935Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:57:46.105Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/9110-AR.json",
-    "sourceHash": "b96f60fb508c667ae715fa60b220cd7a1450326a029219dd3f68fa80b01b4c56",
+    "sourceHash": "ff167fe405082058aa0b74b368f0ed884dc59fa19051c74bea56f080c6e7a8fb",
+    "cacheFingerprint": "sha256:2ae62ec3779f139ab4a6cc0d74b147493db630e9653b6d07f87632327ff4f11a",
+    "llmInvocationIds": [
+      "policy-body-9110-ar-chunk-1-cbbf9ee5699b65ce"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-9110-ar-chunk-1-cbbf9ee5699b65ce",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:8141e2bd34b85d1b7784bb386387941c170726c072f83d0450a2e5199b043ab8"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.9110-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:ff167fe405082058aa0b74b368f0ed884dc59fa19051c74bea56f080c6e7a8fb"
+          },
+          {
+            "datasetId": "rcsd.board-policy.9110-ar.translation-chunk-1",
+            "hash": "sha256:ff167fe405082058aa0b74b368f0ed884dc59fa19051c74bea56f080c6e7a8fb"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:43.475Z",
+            "completedAt": "2026-12-24T13:57:46.105Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:8141e2bd34b85d1b7784bb386387941c170726c072f83d0450a2e5199b043ab8"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:f4020ff01d89facaccd20bf9bb55571691b38c8360353a9fe63149427785c38e",
+            "usage": {
+              "inputTokens": 878,
+              "outputTokens": 401
+            },
+            "estimatedCost": {
+              "amount": 0.005766,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:f4020ff01d89facaccd20bf9bb55571691b38c8360353a9fe63149427785c38e",
+        "cacheFingerprint": "sha256:cbbf9ee5699b65ce4ac9d9049003a233e4d89dfcd585e4a9aa4bc8138b62ec96"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

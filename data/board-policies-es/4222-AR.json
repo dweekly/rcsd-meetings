@@ -1,0 +1,124 @@
+{
+  "code": "4222",
+  "type": "AR",
+  "titleEs": "Asistentes de maestro/paraprofesionales",
+  "contentTextEs": "*Tenga en cuenta: el Distrito Escolar de Redwood City ha identificado este documento como el Reglamento 4222: Asistentes de instrucción/paraprofesionales*\n\nRequisitos\n\nNo se asignará inicialmente a ninguna persona para ayudar en la instrucción como asistente de instrucción o paraprofesional a menos que haya demostrado un dominio de las habilidades de lectura, escritura y matemáticas igual o superior al que se exige a los estudiantes del último año de las escuelas preparatorias (high school) locales, de acuerdo con Education Code 51220(a) y (f). (Education Code 45330, 45344.5, 45361.5)\n\nSe considerará que un asistente de instrucción o paraprofesional que haya aprobado un examen de competencia en otro distrito y haya sido empleado en el mismo puesto cumple con los estándares de competencia del distrito, a menos que el distrito determine que el examen del otro distrito no es comparable. (Education Code 45344.5, 45361.5)\n\nFunciones\n\nUn asistente de instrucción o paraprofesional realizará únicamente aquellas funciones que, a juicio del personal certificado al que esté asignado el asistente de instrucción o paraprofesional, puedan ser realizadas por una persona sin licencia de maestro de salón de clases. Estas funciones no incluirán la asignación de calificaciones a los estudiantes. (Education Code 45330)\n\nNo es necesario que los auxiliares de instrucción desempeñen sus funciones solo en presencia física del maestro, pero el maestro conservará la responsabilidad de la instrucción y supervisión de los estudiantes a su cargo. (Education Code 45344)\n\nNotificación a los padres\n\nAl comienzo de cada año escolar, se notificará a los padres/tutores que pueden solicitar información sobre si su hijo(a) recibe servicios de un asistente de instrucción o paraprofesional y, de ser así, sobre las calificaciones profesionales del asistente de instrucción o paraprofesional. (20 USC 6312)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:51:20.879Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4222-AR.json",
+    "sourceHash": "4317e7ba1b6d32cd12396bf236ca6e8b5950cd06fe82e707b39003e5f4bc26a5",
+    "cacheFingerprint": "sha256:4cfef0de1ec07f90601c5703b67cf7ae8969f42fc5e0387423fcdfea24dbbc99",
+    "llmInvocationIds": [
+      "policy-body-4222-ar-chunk-1-65e105c810c0466a"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4222-ar-chunk-1-65e105c810c0466a",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:1acf15a111c3220567b76115bccf93151dfabdcdf96f9b5d8f4033fcf8360cbf"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4222-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:4317e7ba1b6d32cd12396bf236ca6e8b5950cd06fe82e707b39003e5f4bc26a5"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4222-ar.translation-chunk-1",
+            "hash": "sha256:4317e7ba1b6d32cd12396bf236ca6e8b5950cd06fe82e707b39003e5f4bc26a5"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:51:16.567Z",
+            "completedAt": "2026-12-24T13:51:20.879Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:1acf15a111c3220567b76115bccf93151dfabdcdf96f9b5d8f4033fcf8360cbf"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:d24d7f6bba2218120b6c1c6724afbfef1594a6820910ef4804f7523304884de2",
+            "usage": {
+              "inputTokens": 1143,
+              "outputTokens": 727
+            },
+            "estimatedCost": {
+              "amount": 0.009556,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:d24d7f6bba2218120b6c1c6724afbfef1594a6820910ef4804f7523304884de2",
+        "cacheFingerprint": "sha256:65e105c810c0466add177c33e2dbdde604332c76915b7fd93ed16a62de5d7b4e"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

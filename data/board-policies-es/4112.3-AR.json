@@ -1,0 +1,124 @@
+{
+  "code": "4112.3",
+  "type": "AR",
+  "titleEs": "Juramento o promesa",
+  "contentTextEs": "Personal certificado\n\nLa ley declara que todos los empleados del distrito son trabajadores de servicio en casos de desastre y, por lo tanto, deberán prestar el juramento o la afirmación que se exige a dichos trabajadores antes de comenzar a trabajar en el distrito. En caso de emergencias naturales, causadas por el ser humano o por la guerra que provoquen condiciones de desastre o de peligro extremo para la vida, los bienes y los recursos, todos los empleados del distrito están sujetos a las actividades de servicio en casos de desastre que les asignen sus supervisores o la ley. (Government Code 3100-3102)\n\nLas personas que no sean ciudadanas y estén legalmente empleadas estarán exentas de prestar este juramento. (Government Code 3101)\n\nPor recomendación del asesor legal, el Superintendente o la persona designada puede eximir a un empleado de prestar el juramento si este presenta una objeción religiosa válida.\n\nEl Superintendente, el superintendente adjunto o asistente, el director u otra persona autorizada en Education Code 60 deberá tomar el juramento o la afirmación cuando se contrate a un empleado del distrito.\n\nEn el caso de empleos intermitentes, temporales, de emergencia o sucesivos, el Superintendente o la persona designada puede determinar que el juramento tendrá vigencia para todos los períodos sucesivos de empleo que comiencen dentro de un año calendario a partir de la fecha en que se suscribió el juramento. (Government Code 3102)\n\nEl Superintendente o la persona designada deberá archivar el juramento o la afirmación debidamente firmado dentro de los 30 días siguientes a la fecha en que se preste y suscriba. El juramento o la afirmación de un empleado puede destruirse cinco años después de la terminación del empleo. (Government Code 3105)\n\nReembolso de gastos para trabajadores de servicio en casos de desastre\n\nSiempre que un empleado solicite una compensación o el reembolso de gastos como trabajador de servicio en casos de desastre, el Superintendente o la persona designada deberá comprobar y certificar que el empleado ha prestado el juramento o la afirmación. (Government Code 3107)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:48:59.760Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4112.3-AR.json",
+    "sourceHash": "2f65a0b1de5aca14c378102840a441ee9943254835a525e5007fa56facb53db9",
+    "cacheFingerprint": "sha256:af8fb2d8fb019a5933cbc4c29a06c4df99b1aeda464b387403da18a68a0ea217",
+    "llmInvocationIds": [
+      "policy-body-4112.3-ar-chunk-1-7e2e811b721f213f"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4112.3-ar-chunk-1-7e2e811b721f213f",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:af8181723cf73b8fa8af5c4683ac387ee68f29c476a2073ee2c0329bd3c5d9a6"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4112.3-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:2f65a0b1de5aca14c378102840a441ee9943254835a525e5007fa56facb53db9"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4112.3-ar.translation-chunk-1",
+            "hash": "sha256:2f65a0b1de5aca14c378102840a441ee9943254835a525e5007fa56facb53db9"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:48:54.456Z",
+            "completedAt": "2026-12-24T13:48:59.759Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:af8181723cf73b8fa8af5c4683ac387ee68f29c476a2073ee2c0329bd3c5d9a6"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:f6816eaad3e2af35c6e687ae87e3b2bc5a9ebe906bef7d1ec2e65ef382728868",
+            "usage": {
+              "inputTokens": 1159,
+              "outputTokens": 825
+            },
+            "estimatedCost": {
+              "amount": 0.010568,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:f6816eaad3e2af35c6e687ae87e3b2bc5a9ebe906bef7d1ec2e65ef382728868",
+        "cacheFingerprint": "sha256:7e2e811b721f213f81391324a6d11cafd0435a5d7233c9b28db6bf403b8db455"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

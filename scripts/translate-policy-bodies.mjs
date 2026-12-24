@@ -30,6 +30,8 @@
  * fine — the site falls back to English for any policy without an ES file.
  *
  * Flags: --force        retranslate even when the cache is fresh
+ *        --changed-only keep translations whose English text is unchanged,
+ *                       whichever model made them
  *        --limit N      only process the first N pending policies (testing)
  *
  * Requires ANTHROPIC_API_KEY (.env).
@@ -59,6 +61,10 @@ const TITLES_PATH = resolve(ROOT, 'data', 'policy-titles-es.json');
 const SDK_VERSION = getInstalledPackageVersion('@anthropic-ai/sdk', import.meta.url);
 
 const FORCE = process.argv.includes('--force');
+// Keep any existing output whose English source is unchanged, even if it was
+// made by an older model or prompt. Without this, a model change makes every
+// policy pending.
+const CHANGED_ONLY = process.argv.includes('--changed-only');
 const limitIdx = process.argv.indexOf('--limit');
 const LIMIT = limitIdx >= 0 ? parseInt(process.argv[limitIdx + 1], 10) : Infinity;
 
@@ -450,6 +456,10 @@ async function main() {
     const outPath = resolve(OUTPUT_DIR, file);
     if (!FORCE && existsSync(outPath)) {
       const prev = JSON.parse(readFileSync(outPath, 'utf-8'));
+      if (CHANGED_ONLY && prev._metadata?.sourceHash === hash) {
+        cached++;
+        continue;
+      }
       const previousInvocations = prev._metadata?.llmInvocations;
       if (prev._metadata?.sourceHash === hash &&
           prev._metadata?.cacheFingerprint === cacheFingerprint &&

@@ -1,7 +1,7 @@
 {
   "_metadata": {
     "source": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36030397&revid=DPEE2xsH7camgaXl1zmxIA==",
-    "scrapedAt": "2026-05-24T20:11:49.868Z",
+    "scrapedAt": "2026-12-24T10:49:17.493Z",
     "method": "Playwright + Simbli ViewPolicy API scraper"
   },
   "code": "6161.11",
@@ -25,13 +25,13 @@
         },
         {
           "code": "Ed. Code 18111",
-          "description": "Exclusion of books by Governing board that are sectarian, partisan, or denominational character",
+          "description": "Exclusion of books by Governing Board that are sectarian, partisan, or denominational character",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=18111."
         },
         {
           "code": "Ed. Code 220",
           "description": "Prohibition of discrimination",
-          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=220."
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=220&lawCode=EDC"
         },
         {
           "code": "Ed. Code 233.5",
@@ -46,7 +46,12 @@
         {
           "code": "Ed. Code 243",
           "description": "Prohibition of discrimination; instructional materials",
-          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=243."
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=243&lawCode=EDC"
+        },
+        {
+          "code": "Ed. Code 244",
+          "description": "Prohibition of discrimination; instructional materials",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=244&lawCode=EDC"
         },
         {
           "code": "Ed. Code 48907",
@@ -104,6 +109,11 @@
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=EDC&division=4.&title=2.&part=33.&chapter=1.&article=4."
         },
         {
+          "code": "Ed. Code 60151",
+          "description": "Approval of instructional materials that subject students to unlawful discrimination; corrective actions and financial penalty",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=60151&lawCode=EDC"
+        },
+        {
           "code": "Ed. Code 60200-60213",
           "description": "Elementary school materials",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=EDC&division=4.&title=2.&part=33.&chapter=2.&article=1."
@@ -127,11 +137,6 @@
           "code": "Ed. Code 60605.8",
           "description": "Common Core standards",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=60605.8."
-        },
-        {
-          "code": "Ed. Code 60811.3",
-          "description": "English language development standards",
-          "url": ""
         }
       ]
     },
@@ -144,6 +149,31 @@
           "url": "https://www.cde.ca.gov/ci/cr/cf/documents/socialcontent2013.doc"
         },
         {
+          "code": "California Department of Justice Publication",
+          "description": "Guidance to School Officials re: Legal Requirements for Providing Inclusive Curricula and Books, Legal Alert, Jan. 2024",
+          "url": "https://oag.ca.gov/system/files/attachments/press-docs/Legal%20Alert%20Re%20Inclusive%20Curricula.1.9.24.1157CLEAN.pdf"
+        },
+        {
+          "code": "California School Boards Association Publication",
+          "description": "Instructional Materials Adoptions: State and local governing board processes, roles, and responsibilities, Governance Brief, Feb. 2024",
+          "url": "https://www.csba.org/-/media/CSBA/Files/GovernanceResources/GovernanceBriefs/2024-REPD-instructional-materials-brief.ashx#\thttps://www.csba.org/-/media/CSBA/Files/GovernanceResources/GovernanceBriefs/2024-REPD-instructional-materials-brief.ashx"
+        },
+        {
+          "code": "California School Boards Association Publication",
+          "description": "Instructional Materials Adoption: Local governing board responsibilities, Fact Sheet, Feb. 2024",
+          "url": "https://www.csba.org/-/media/CSBA/Files/GovernanceResources/ResearchPapers/FactSheet_IM-LocalRoles-REPD_07-2024-1-(1).ashx?la=en&rev=2641c67340e64dd8bd8603a5df03a138"
+        },
+        {
+          "code": "California School Boards Association Publication",
+          "description": "State Roles, Responsibilities, and Process for Instructional Materials Adoption, Feb. 2024",
+          "url": "https://www.csba.org/-/media/CSBA/Files/GovernanceResources/GovernanceBriefs/2024-REPD-_IM-StateRoles.ashx?la=en&rev=f00baf9bd1af4844b94f99135ca65588"
+        },
+        {
+          "code": "Court Decision",
+          "description": "Mahmoud v. Taylor (2025) 606 U.S. 522",
+          "url": "https://www.supremecourt.gov/opinions/opinions.aspx"
+        },
+        {
           "code": "Court Decision",
           "description": "Fowler v. Board of Education of Lincoln County (1987) 819 F.2d 657",
           "url": "https://law.justia.com/cases/"
@@ -152,6 +182,11 @@
           "code": "Court Decision",
           "description": "McCarthy v. Fletcher (1989) 207 Cal. App. 3d 130",
           "url": "https://www.lexisnexis.com/clients/CACourts/"
+        },
+        {
+          "code": "State Board of Education Publication",
+          "description": "Guidance for Local Instructional Materials Adoption, March 2024",
+          "url": "https://www.cde.ca.gov/ci/cr/cf/glima.asp"
         },
         {
           "code": "Website",
@@ -182,6 +217,11 @@
     }
   ],
   "crossRefs": [
+    {
+      "code": "0000",
+      "title": "Vision",
+      "type": "AR"
+    },
     {
       "code": "0200",
       "title": "Goals For The School District",
@@ -278,6 +318,26 @@
       "type": "AR"
     },
     {
+      "code": "4232",
+      "title": "Publication Or Creation Of Materials",
+      "type": "AR"
+    },
+    {
+      "code": "4332",
+      "title": "Publication Or Creation Of Materials",
+      "type": "AR"
+    },
+    {
+      "code": "5020",
+      "title": "Parent Rights And Responsibilities",
+      "type": "AR"
+    },
+    {
+      "code": "5020",
+      "title": "Parent Rights And Responsibilities",
+      "type": "AR"
+    },
+    {
       "code": "5145.3",
       "title": "Nondiscrimination/Harassment",
       "type": "AR"
@@ -320,6 +380,16 @@
     {
       "code": "6142.1",
       "title": "Sexual Health And HIV/AIDS Prevention Instruction",
+      "type": "AR"
+    },
+    {
+      "code": "6142.2",
+      "title": "World Language Instruction",
+      "type": "AR"
+    },
+    {
+      "code": "6142.2",
+      "title": "World Language Instruction",
       "type": "AR"
     },
     {

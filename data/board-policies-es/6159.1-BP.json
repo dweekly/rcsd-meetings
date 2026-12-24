@@ -1,0 +1,124 @@
+{
+  "code": "6159.1",
+  "type": "BP",
+  "titleEs": "Garantías procesales y quejas de educación especial",
+  "contentTextEs": "La Mesa Directiva reconoce su obligación de brindar una educación pública gratuita y apropiada (FAPE, por sus siglas en inglés) a los estudiantes con discapacidades y de respetar los derechos de los padres/tutores a participar en las decisiones educativas sobre sus hijos.  Los padres/tutores de estudiantes con discapacidades recibirán un aviso por escrito sobre sus derechos conforme a la ley federal Individuals with Disabilities Education Act (Ley de Educación para Personas con Discapacidades).\n\nSiempre que haya un desacuerdo entre el distrito y el padre/tutor de un estudiante con discapacidades respecto a la identificación, evaluación o colocación educativa del estudiante, o a la provisión de FAPE al estudiante, el Superintendente o su designado fomentará, en la medida de lo posible, la resolución temprana e informal del desacuerdo a nivel escolar. El distrito o el padre/tutor también puede solicitar una mediación y/o una audiencia de debido proceso de acuerdo con la ley, la política de la Mesa Directiva y el reglamento administrativo.\n\nEl Superintendente o su designado representará al distrito en toda audiencia de debido proceso que se lleve a cabo con respecto a estudiantes del distrito e informará a la Mesa Directiva sobre el resultado de la audiencia.\n\nToda queja que alegue el incumplimiento por parte del distrito de las leyes o los reglamentos federales o estatales relacionados con la provisión de una educación pública gratuita y apropiada a los estudiantes con discapacidades se presentará de acuerdo con 5 CCR 3200-3205.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:24.021Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6159.1-BP.json",
+    "sourceHash": "66e9983d8e87cb9df93257e864ed21f6fcfe002a8c3c47a2263ac72e7a930ce8",
+    "cacheFingerprint": "sha256:b5ca2f365a158cfa6dcb35cda5ce1748f8f6d0f20817c8ef67791e6be31cfe5f",
+    "llmInvocationIds": [
+      "policy-body-6159.1-bp-chunk-1-29bf5e16d8d24518"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6159.1-bp-chunk-1-29bf5e16d8d24518",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:2857136777702ad36923ec5dce2f81a48c2a0134a881113f1315d8bd4e6492fa"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6159.1-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:66e9983d8e87cb9df93257e864ed21f6fcfe002a8c3c47a2263ac72e7a930ce8"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6159.1-bp.translation-chunk-1",
+            "hash": "sha256:66e9983d8e87cb9df93257e864ed21f6fcfe002a8c3c47a2263ac72e7a930ce8"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:56:20.049Z",
+            "completedAt": "2026-12-24T13:56:24.021Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:2857136777702ad36923ec5dce2f81a48c2a0134a881113f1315d8bd4e6492fa"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:82918c60c37d6f570ff6072830cbc85fdeced2d6d3295bdf1c46a9f0534c212a",
+            "usage": {
+              "inputTokens": 999,
+              "outputTokens": 655
+            },
+            "estimatedCost": {
+              "amount": 0.008548,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:82918c60c37d6f570ff6072830cbc85fdeced2d6d3295bdf1c46a9f0534c212a",
+        "cacheFingerprint": "sha256:29bf5e16d8d24518e91c09ffdf0c9c5f984f56be881e949cbe698506614a530a"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

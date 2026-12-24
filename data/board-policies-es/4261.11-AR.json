@@ -1,0 +1,124 @@
+{
+  "code": "4261.11",
+  "type": "AR",
+  "titleEs": "Permiso por accidente o enfermedad de trabajo",
+  "contentTextEs": "Personal Clasificado\n\nUn empleado que cumpla los requisitos tendrá derecho a una licencia por un accidente o enfermedad industrial que surja en el curso de sus funciones asignadas.  (Education Code 44984, 45192)\n\nPara dicha licencia, se le otorgarán al empleado no más de 60 días hábiles en un mismo año fiscal por el mismo accidente o enfermedad industrial.\n\nPara tener derecho a la licencia por accidente o enfermedad industrial, un empleado clasificado deberá haber prestado servicio en el distrito de manera continua durante al menos tres años.\n\nLa licencia permitida por accidente o enfermedad industrial no se acumulará de un año a otro.  (Education Code 44984, 45192)\n\nCuando un empleado se ausente de sus funciones debido a un accidente o enfermedad industrial: (Education Code 44043, 44044, 44984, 45192)\n\n- La licencia comenzará el primer día de ausencia.\n\n- Durante el período de ausencia, al empleado se le pagará la parte de su salario o sueldo que, al sumarse a la indemnización otorgada conforme a las leyes estatales de compensación para trabajadores, no exceda su salario o sueldo normal.\n\n- La licencia se reducirá en un día por cada día de ausencia autorizada, independientemente de cualquier indemnización otorgada conforme a las leyes de compensación para trabajadores.\n\n- Cuando la licencia se extienda al siguiente año fiscal, el empleado tiene derecho únicamente a la cantidad de licencia no utilizada que le corresponda por la misma enfermedad o lesión.\n\nDurante cualquier licencia con goce de sueldo, el empleado deberá endosar a favor del distrito cualquier cheque de compensación para trabajadores que reciba a causa de un accidente o enfermedad industrial. El Superintendente o la persona designada emitirá entonces el pago del salario o sueldo normal del empleado, menos las deducciones que correspondan, incluidas, entre otras, las contribuciones del empleado para la jubilación.  (Education Code 44043)\n\nLa ausencia por accidente o enfermedad industrial no se considerará una interrupción en el servicio del empleado. El empleado que utilice dicha licencia conservará todo el estatus y los beneficios a los que de otro modo tendría derecho.\n\nCuando se haya agotado la licencia disponible por accidente o enfermedad industrial, se le notificará por escrito al empleado y se le ofrecerá la oportunidad de solicitar cualquier licencia adicional, con o sin goce de sueldo, que esté disponible para el empleado.  (Education Code 45192)\n\nAl vencer la licencia permitida por un accidente o enfermedad industrial, el empleado puede usar la licencia personal por enfermedad y lesión que se otorga conforme a Education Code 44977, 44978, 44983 o 45191, según corresponda, siempre que dicha licencia, al sumarse a cualquier indemnización de compensación para trabajadores que continúe, no dé como resultado un pago al empleado superior a su salario o sueldo completo.  (Education Code 44984, 45192)\n\nSi un empleado certificado no puede reanudar las funciones de su puesto después de agotar toda la licencia por enfermedad acumulada, incluido el período consecutivo de cinco meses que establece Education Code 44977, y no se le asigna a otro puesto, se le colocará en una lista de recontratación por un período de 24 meses si es un empleado en período de prueba o de 39 meses si es un empleado permanente. Si el empleado llega a estar médicamente capacitado para reanudar sus funciones durante el período en que es elegible para la recontratación, se le reincorporará al empleo en un puesto para el cual tenga la credencial y esté calificado.  (Education Code 44978.1)\n\nSi un empleado clasificado ha agotado todas las licencias disponibles, con o sin goce de sueldo, y no está médicamente capacitado para reanudar las funciones de su puesto, y no se le asigna a otro puesto, se le colocará en una lista de recontratación por un período de 39 meses. Si llega a estar médicamente capacitado para reanudar sus funciones durante el período en que es elegible para la recontratación, se le empleará en un puesto vacante de la clase de su asignación anterior con preferencia sobre todos los demás candidatos, excepto aquellos que estén en una lista de recontratación establecida por falta de trabajo o falta de fondos, en cuyo caso el empleado será incluido en la lista de acuerdo con las normas de antigüedad.  Si el empleado recibe el alta médica para regresar a sus funciones pero no acepta una asignación apropiada, será despedido.  (Education Code 45192)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:51:58.447Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4261.11-AR.json",
+    "sourceHash": "4efa29da71e7f609f4f567a8a30eab521a2454fc36ebb81f63be075bb7391f0e",
+    "cacheFingerprint": "sha256:2bfe3c21c5fc8fad334b483163b8dcd177035d46ab7dda87f1eb0b3cf6425034",
+    "llmInvocationIds": [
+      "policy-body-4261.11-ar-chunk-1-7be829ca746b46da"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4261.11-ar-chunk-1-7be829ca746b46da",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:1b22503c643e679346e8f0376317c7f6173aaf522d9deae4e315c3e4cb52eb41"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4261.11-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:4efa29da71e7f609f4f567a8a30eab521a2454fc36ebb81f63be075bb7391f0e"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4261.11-ar.translation-chunk-1",
+            "hash": "sha256:4efa29da71e7f609f4f567a8a30eab521a2454fc36ebb81f63be075bb7391f0e"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:51:49.892Z",
+            "completedAt": "2026-12-24T13:51:58.446Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:1b22503c643e679346e8f0376317c7f6173aaf522d9deae4e315c3e4cb52eb41"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:64e11fbc99a409f21a7348dbfd456defeed378b161b848019a0ec1a8692f1e17",
+            "usage": {
+              "inputTokens": 1782,
+              "outputTokens": 1636
+            },
+            "estimatedCost": {
+              "amount": 0.019924,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:64e11fbc99a409f21a7348dbfd456defeed378b161b848019a0ec1a8692f1e17",
+        "cacheFingerprint": "sha256:7be829ca746b46daf75e8485ff3d9f104f7fc61908acad6ddb2c43c9fd8d276e"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

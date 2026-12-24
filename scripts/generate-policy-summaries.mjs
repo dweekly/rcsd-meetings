@@ -25,7 +25,8 @@
  * fingerprint (model, SDK, parameters, prompts, schema, locale, safety, and
  * processing settings) match. Legacy entries without invocation provenance
  * are upgraded on the next deliberate run. Use --force to regenerate
- * everything. Policies with empty contentText (scanned PDF exhibits with no
+ * everything, or --changed-only to keep every summary whose English text is
+ * unchanged, whichever model made it. Policies with empty contentText (scanned PDF exhibits with no
  * extracted text) are skipped with a warning — summarizing without source
  * text would be guessing.
  *
@@ -60,6 +61,12 @@ const LOCK_PATH = resolve(ROOT, 'tmp', 'generate-policy-summaries.lock');
 const SDK_VERSION = getInstalledPackageVersion('@anthropic-ai/sdk', import.meta.url);
 
 const FORCE = process.argv.includes('--force');
+// Keep any existing summary whose English source is unchanged, even if it was
+// made by an older model or prompt. Without this, a model change makes every
+// policy pending.
+const CHANGED_ONLY = process.argv.includes('--changed-only');
+// Where kept summaries came from, when that was a different model.
+let carriedOver = [];
 
 // Task spec for this dataset names Sonnet explicitly; Claude model ids have
 // no date suffix (claude-api skill, models table cached 2026-12-10).
@@ -434,6 +441,7 @@ function writeOutput(summaries, cacheFingerprints, invocationsByKey) {
       method: `AI-generated one-sentence summaries via the Claude API (scripts/generate-policy-summaries.mjs); one request per policy returning English and Spanish together as structured JSON; policy text truncated to the first ${CONTENT_CHAR_LIMIT} chars as a cost/quality tradeoff; sourceHash is the sha256 of the full (untruncated) contentText for cache invalidation`,
       model: MODEL,
       generatedAt: new Date().toISOString(),
+      ...(carriedOver.length ? { carriedOver } : {}),
       note: 'Machine-generated summaries for the policy index pages. They simplify and may omit nuance; the full policy text on Simbli is authoritative. Spanish summaries are AI-generated, not official district translations.',
       cacheFingerprints: Object.fromEntries(
         Object.entries(cacheFingerprints).sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true }))
@@ -484,6 +492,12 @@ async function main() {
   if (!FORCE && existsSync(OUTPUT_PATH)) {
     previous = JSON.parse(readFileSync(OUTPUT_PATH, 'utf-8'));
   }
+  if (CHANGED_ONLY) {
+    carriedOver = [...(previous._metadata?.carriedOver || [])];
+    if (previous._metadata?.model && previous._metadata.model !== MODEL) {
+      carriedOver.push({ model: previous._metadata.model, generatedAt: previous._metadata.generatedAt });
+    }
+  }
 
   const summaries = {};
   const cacheFingerprints = {};
@@ -507,7 +521,12 @@ async function main() {
     const fingerprint = buildSummaryFingerprint(pol);
     const cached = previous.summaries?.[key];
     const cachedInvocation = previousInvocations.get(fingerprint);
-    if (cached && cached.sourceHash === hash && cached.en && cached.es &&
+    if (CHANGED_ONLY && cached && cached.sourceHash === hash && cached.en && cached.es) {
+      summaries[key] = { title: pol.title, en: cached.en, es: cached.es, sourceHash: hash };
+      if (previousFingerprints[key]) cacheFingerprints[key] = previousFingerprints[key];
+      const priorInvocation = previousInvocations.get(previousFingerprints[key]);
+      if (priorInvocation) invocationsByKey.set(key, priorInvocation);
+    } else if (cached && cached.sourceHash === hash && cached.en && cached.es &&
         previousFingerprints[key] === fingerprint && cachedInvocation) {
       summaries[key] = { title: pol.title, en: cached.en, es: cached.es, sourceHash: hash };
       cacheFingerprints[key] = fingerprint;

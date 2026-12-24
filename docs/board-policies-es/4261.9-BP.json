@@ -1,0 +1,124 @@
+{
+  "code": "4261.9",
+  "type": "BP",
+  "titleEs": "Programa de permiso por catástrofe",
+  "contentTextEs": "Personal clasificado\n\nLa Mesa Directiva reconoce que los empleados del distrito pueden desear ayudar a otros empleados que tienen una necesidad urgente de un permiso de ausencia pero no cuentan con suficientes días de permiso acumulados para cubrir su ausencia. El Superintendente o su designado deberá establecer un programa de permiso por catástrofe mediante el cual los empleados puedan donar créditos acumulados de vacaciones y/o de permiso por enfermedad, los cuales se depositarán en un fondo común para que los usen los empleados que reúnan los requisitos.\n\nLas donaciones hechas bajo el programa de permiso por catástrofe serán estrictamente voluntarias.\n\nLa política y los procedimientos del distrito relacionados con el permiso por catástrofe deberán incluirse en el contrato del sindicato de empleados. El Superintendente o su designado puede notificar a los empleados cada año, o con mayor frecuencia si surge la necesidad, sobre el proceso para donar días de permiso para este fin.\n\nUn empleado puede solicitar usar créditos de permiso donados de acuerdo con el reglamento administrativo adjunto cuando el empleado haya agotado todos los permisos de ausencia con goce de sueldo que le correspondan y una enfermedad o lesión catastrófica incapacite al empleado o a un miembro de la familia del empleado por un período prolongado, o cuando un empleado se vea afectado por un estado de emergencia que haya sido declarado por el Gobernador de acuerdo con Government Codes 8550-8669.87. El empleado que solicite usar créditos de permiso donados deberá presentar la verificación para el permiso por catástrofe debido a enfermedad o lesión o a un estado de emergencia, según lo requiera la Mesa Directiva.  (Education Code 44043.5)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:51:58.921Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4261.9-BP.json",
+    "sourceHash": "b80d257ecf2f83d6795077726639d5689a57f695aaf739ef94c5121020facc0c",
+    "cacheFingerprint": "sha256:e9a8fad4b4fc2108235fbdcf05d9735b0f1041158b81afaedb05b3f21d3025ad",
+    "llmInvocationIds": [
+      "policy-body-4261.9-bp-chunk-1-a8465d1d38dacade"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4261.9-bp-chunk-1-a8465d1d38dacade",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:d697359c9004811fc838e451ab6cba13eb55e478ceea38319b59c59e905afc21"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4261.9-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:b80d257ecf2f83d6795077726639d5689a57f695aaf739ef94c5121020facc0c"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4261.9-bp.translation-chunk-1",
+            "hash": "sha256:b80d257ecf2f83d6795077726639d5689a57f695aaf739ef94c5121020facc0c"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:51:54.777Z",
+            "completedAt": "2026-12-24T13:51:58.921Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:d697359c9004811fc838e451ab6cba13eb55e478ceea38319b59c59e905afc21"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:af8cb15893c56c90d55204833f8f8f9e98c28be22ad7b074e34e1de9ab6525f3",
+            "usage": {
+              "inputTokens": 1039,
+              "outputTokens": 696
+            },
+            "estimatedCost": {
+              "amount": 0.009038,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:af8cb15893c56c90d55204833f8f8f9e98c28be22ad7b074e34e1de9ab6525f3",
+        "cacheFingerprint": "sha256:a8465d1d38dacade534bdc29daa2fc922759dabcb7186f1c758e4efdd0cb9ec4"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

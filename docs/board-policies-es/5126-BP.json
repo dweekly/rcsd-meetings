@@ -2,13 +2,123 @@
   "code": "5126",
   "type": "BP",
   "titleEs": "Reconocimientos por logros",
-  "contentTextEs": "La Mesa Directiva de Educación fomenta la excelencia como meta para todos los estudiantes y desea reconocer públicamente a los estudiantes por logros únicos o ejemplares en actividades académicas, extracurriculares o de servicio comunitario. El propósito de dichos reconocimientos deberá ser consistente con los objetivos escolares.\n\nLos reconocimientos para estudiantes pueden incluir reconocimiento verbal, una carta, un certificado, una resolución de la Mesa Directiva, una ceremonia pública, un trofeo, un regalo, una placa o un regalo en efectivo.\n\nEl Superintendente o su designado desarrollará procedimientos para la selección apropiada de los estudiantes que recibirán reconocimientos.\n\nDiplomas al Mérito\n\nAl graduarse de la preparatoria, se otorgará un reconocimiento especial a aquellos estudiantes cuyos logros académicos hayan sido sobresalientes.\n\nEl Superintendente o su designado identificará a los estudiantes de preparatoria que hayan demostrado dominio del plan de estudios de preparatoria y que califiquen para el Diploma al Mérito con Sello del Estado Dorado (Golden State Seal Merit Diploma). (Education Code 51454)\n\nFondo de Becas y Préstamos\n\nLa Mesa Directiva mantendrá un fondo de becas y préstamos que podrá utilizarse para otorgar préstamos sin intereses para el avance educativo, becas o subsidios a organizaciones legítimas, estudiantes o egresados de las escuelas del distrito. (Education Code 35315)",
+  "contentTextEs": "La Mesa Directiva fomenta la excelencia como meta para todos los estudiantes y desea reconocer públicamente a los estudiantes por sus logros ejemplares en actividades académicas, artísticas, extracurriculares, deportivas y de servicio comunitario.\n\nNo se le cobrará ninguna cuota ni otro costo a ningún estudiante en relación con cualquier requisito para calificar o recibir cualquier premio al rendimiento del distrito.\n\nPremios del distrito y de las escuelas\n\nLos premios para estudiantes pueden incluir un reconocimiento verbal, una carta, un certificado, una resolución de la Mesa Directiva, una ceremonia pública, un trofeo, un obsequio, una placa o un obsequio monetario. La Mesa Directiva establecerá un presupuesto para este propósito.  (Education Code 44015)\n\nEl Superintendente o la persona designada desarrollará los criterios para la selección de los estudiantes que recibirán premios.\n\nPremios del distrito a la alfabetización bilingüe\n\nCon el fin de reafirmar el valor del bilingüismo y animar a los estudiantes a inscribirse en programas de idiomas del mundo, el Superintendente o la persona designada puede entregar premios en los niveles de grado apropiados para reconocer la búsqueda y/o el logro del dominio al nivel de grado en uno o más idiomas además del inglés. El Superintendente o la persona designada también puede entregar premios a los estudiantes aprendices de inglés que sean reclasificados como competentes en inglés con fluidez para reconocer su dominio tanto del inglés como de su idioma materno.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:16:26.104Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:54:14.714Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/5126-BP.json",
-    "sourceHash": "4480ee769e5cdaab96c88717827dd419cac68997f68eef91364f9fb7b7998030",
+    "sourceHash": "023ef0b70ecaab88ed6e11503483f00aa7ae30d703b891cd246ab78e37a7065f",
+    "cacheFingerprint": "sha256:a11a79580e47241501bf1505c1c5163c38f4fdf5d438da3a54d824070e83d564",
+    "llmInvocationIds": [
+      "policy-body-5126-bp-chunk-1-566c4973375dabf5"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5126-bp-chunk-1-566c4973375dabf5",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:d8c85ec3417611e2d03fe06bee8cfebf4735444f072b47f0f50f98d6502e4bb2"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5126-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:023ef0b70ecaab88ed6e11503483f00aa7ae30d703b891cd246ab78e37a7065f"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5126-bp.translation-chunk-1",
+            "hash": "sha256:023ef0b70ecaab88ed6e11503483f00aa7ae30d703b891cd246ab78e37a7065f"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:54:11.114Z",
+            "completedAt": "2026-12-24T13:54:14.714Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:d8c85ec3417611e2d03fe06bee8cfebf4735444f072b47f0f50f98d6502e4bb2"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:d77688e358b03792d409d0bdbf818bf04819338ecc61a59f887da722cccd704d",
+            "usage": {
+              "inputTokens": 989,
+              "outputTokens": 568
+            },
+            "estimatedCost": {
+              "amount": 0.007658,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:d77688e358b03792d409d0bdbf818bf04819338ecc61a59f887da722cccd704d",
+        "cacheFingerprint": "sha256:566c4973375dabf555d72cc4e0fa89d62289d82aa62da12866a2548e52445e61"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

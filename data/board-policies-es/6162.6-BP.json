@@ -2,13 +2,123 @@
   "code": "6162.6",
   "type": "BP",
   "titleEs": "Uso de materiales protegidos por derechos de autor",
-  "contentTextEs": "Todo el personal del distrito deberá cumplir con las disposiciones de la ley federal de derechos de autor y mantener los más altos estándares éticos en el uso de materiales protegidos por derechos de autor. El distrito no brindará apoyo legal a ningún empleado que viole la ley de derechos de autor. La infracción intencional de esta ley por parte de estudiantes o personal podrá resultar en medidas disciplinarias.\n\nLa Mesa Directiva reconoce que la piratería de software informático contribuye a mayores costos y reduce los incentivos comerciales para el desarrollo de software educativo de calidad. En los casos en que la interpretación de la ley de derechos de autor sea ambigua, el distrito determinará el uso apropiado del software informático haciendo referencia al contrato de licencia y/o a las declaraciones de política contenidas en los paquetes de software utilizados en el distrito. La instrucción relacionada con computadoras para estudiantes y personal deberá abordar los problemas éticos y prácticos causados por la piratería de software.\n\nEl Superintendente o su designado será la única persona que podrá firmar contratos de licencia de software para las escuelas del distrito. Cada escuela que utilice software con licencia deberá tener una copia firmada del contrato de software.\n\nEl Superintendente o su designado mantendrá reglamentos para desalentar la violación de todas las leyes de derechos de autor y prevenir actividades ilegales de copia.",
+  "contentTextEs": "La Mesa Directiva reconoce que el personal y los estudiantes del distrito pueden usar diversos materiales protegidos por derechos de autor en el programa educativo y en otras operaciones del distrito. Cuando dichos materiales no hayan sido adquiridos por el distrito para el uso previsto, la Mesa Directiva espera que el personal y los estudiantes respeten las protecciones que la ley federal otorga a los titulares de los derechos de autor de esos materiales y respeten cualquier limitación que el titular de los derechos de autor haya impuesto a la licencia de dichos materiales.\n\nSe dará por hecho que toda obra literaria, musical, dramática, coreográfica, pictórica, gráfica, escultórica, audiovisual o cinematográfica, sonora, arquitectónica u otra obra original es una obra protegida por derechos de autor, sin importar si la obra aparece en formato impreso, de audio, de video, electrónico o en otra forma fija y tangible.\n\nAntes de reproducir un material protegido por derechos de autor para fines de instrucción u otros fines del distrito, el miembro del personal deberá determinar si el material es de dominio público o si el uso previsto del material cumple con los criterios de uso legítimo (fair use) o de otra excepción conforme a 17 USC 107-122. Si el material no es de dominio público o no se aplica ninguna excepción reconocida, el miembro del personal deberá solicitar el permiso del titular de los derechos de autor antes de usar el material.\n\nEl Superintendente o la persona designada deberá informar al personal que incluir una atribución que cite al autor y la fuente de un material protegido por derechos de autor no exime al miembro del personal de la responsabilidad de obtener permiso o bien de cumplir con los criterios de uso legítimo o de otra excepción.\n\nSi un miembro del personal no está seguro de si el uso previsto del material cumple con los criterios de uso legítimo o de otra excepción, deberá optar por el camino más seguro y solicitar permiso al titular de los derechos de autor para usar el material o, si no es factible obtener el permiso, deberá comunicarse con el Superintendente o la persona designada para pedir aclaración y ayuda.\n\nLos estudiantes no deberán copiar ni distribuir a otras personas obras protegidas por derechos de autor. Los miembros del personal deberán tomar precauciones razonables para evitar que se hagan copias o que se usen copias no autorizadas en los equipos escolares.\n\nEl Superintendente o la persona designada deberá asegurarse de que el personal y los estudiantes reciban información y capacitación sobre las leyes de derechos de autor y las sanciones por violar dichas leyes.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:27:08.661Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:47.637Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/6162.6-BP.json",
-    "sourceHash": "dfcc1dd0bd9eddb46350e7a2a19079aad1a1b1c185a48b2ecc91cf761d787f65",
+    "sourceHash": "288e022254f9052d3e6db3dee869a66152f018d43bf80e204a22d288fbcdeaba",
+    "cacheFingerprint": "sha256:d62f73fbe8da245e924c4c43a4f2a6802a48cb533b119dfe1a535ed055f88ccf",
+    "llmInvocationIds": [
+      "policy-body-6162.6-bp-chunk-1-4443dc74321ebc12"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6162.6-bp-chunk-1-4443dc74321ebc12",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:0be228b633c6698cd3fb9d27d96a04d8982efcb32f2bd2079d23216600031008"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6162.6-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:288e022254f9052d3e6db3dee869a66152f018d43bf80e204a22d288fbcdeaba"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6162.6-bp.translation-chunk-1",
+            "hash": "sha256:288e022254f9052d3e6db3dee869a66152f018d43bf80e204a22d288fbcdeaba"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:56:42.366Z",
+            "completedAt": "2026-12-24T13:56:47.637Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:0be228b633c6698cd3fb9d27d96a04d8982efcb32f2bd2079d23216600031008"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:f8fd049e48d8d734c6600f61915b2a623750815fe2e2051e6a1441dad2d573ac",
+            "usage": {
+              "inputTokens": 1240,
+              "outputTokens": 923
+            },
+            "estimatedCost": {
+              "amount": 0.01171,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:f8fd049e48d8d734c6600f61915b2a623750815fe2e2051e6a1441dad2d573ac",
+        "cacheFingerprint": "sha256:4443dc74321ebc123a8b8a61c6e1685f6a7db23e81acb4a550ca497ea8891455"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

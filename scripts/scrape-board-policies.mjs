@@ -14,8 +14,13 @@
  * text into contentText via PyMuPDF (needs a Python with `pymupdf`
  * installed — set RCSD_PYTHON, or it defaults to .venv/bin/python3).
  *
+ * A cached policy is re-fetched when the catalog's revision id, title, or
+ * revised date no longer matches the cached copy. Simbli issues a new revision
+ * id whenever a policy's text changes (checked 2026-12-24: every one of the 125
+ * policies whose text had changed since May had a new id).
+ *
  * Usage:
- *   node scripts/scrape-board-policies.mjs                 # Fetch & cache new policies
+ *   node scripts/scrape-board-policies.mjs                 # Fetch new & revised policies
  *   node scripts/scrape-board-policies.mjs --force         # Re-download all policies
  *   node scripts/scrape-board-policies.mjs --limit 5       # Download a maximum of 5 policies (for testing)
  *   node scripts/scrape-board-policies.mjs --exhibits-only # Only run the embedded-PDF exhibit capture pass
@@ -35,8 +40,12 @@ const EXHIBIT_DIR = resolve(ROOT, 'artifacts/board-policy-exhibits');
 
 const URL_LISTING = 'https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030397';
 const URL_VIEW = 'https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36030397';
-const CONCURRENCY_LIMIT = 5;
-const REQUEST_DELAY_MS = 100;
+// Simbli's bot protection answered 403 to about a third of requests at 5 in
+// parallel, 100ms apart (2026-12-24), so fetch one at a time.
+const CONCURRENCY_LIMIT = 1;
+const REQUEST_DELAY_MS = 1500;
+// Stop asking once the portal has refused this many downloads in one run.
+const MAX_FAILURES = 3;
 
 // ---- Embedded-PDF exhibit capture tuning ----
 // Codes of PDF-embedded exhibits all end like "...-E PDF(1)" (verified across
@@ -438,9 +447,11 @@ async function main() {
     queue = allPolicies.filter(p => {
       const filename = `${p.code}-${p.type}.json`;
       const filePath = resolve(POLICIES_DIR, filename);
-      return !existsSync(filePath);
+      if (!existsSync(filePath)) return true;
+      const cached = JSON.parse(readFileSync(filePath, 'utf-8'));
+      return ['revid', 'title', 'lastRevised'].some(field => cached[field] !== p[field]);
     });
-    console.log(`Cache check: ${allPolicies.length - queue.length} policies already cached. ${queue.length} in download queue.`);
+    console.log(`Cache check: ${allPolicies.length - queue.length} policies up to date. ${queue.length} new or revised in download queue.`);
   } else {
     console.log(`--force active: re-downloading all ${allPolicies.length} policies.`);
   }
@@ -450,12 +461,17 @@ async function main() {
     console.log(`--limit active: queue capped at ${queue.length} items.`);
   }
 
+  const failedKeys = [];
   if (queue.length > 0) {
     console.log(`Starting batched download of ${queue.length} policies...`);
     let completed = 0;
     
     // Batch processing
     for (let i = 0; i < queue.length; i += CONCURRENCY_LIMIT) {
+      if (failedKeys.length >= MAX_FAILURES) {
+        console.error(`Stopping: ${failedKeys.length} downloads refused or failed.`);
+        break;
+      }
       const batch = queue.slice(i, i + CONCURRENCY_LIMIT);
       
       await Promise.all(batch.map(async (policy) => {
@@ -479,6 +495,7 @@ async function main() {
 
         if (detail._error) {
           console.error(`  [FAILED] ${policy.code} ${policy.type}: ${detail._error}`);
+          failedKeys.push(`${policy.code}-${policy.type}`);
           return;
         }
 
@@ -546,6 +563,15 @@ async function main() {
     console.log(`Completed downloading all queue items.`);
   } else {
     console.log('No new policies need to be downloaded.');
+  }
+
+  // The index must never describe revisions we could not download: that would
+  // publish old text under a new date. Leave it alone and fail loudly; a re-run
+  // picks up only what is still missing.
+  if (failedKeys.length > 0) {
+    console.error(`${failedKeys.length} policies failed to download; ${INDEX_PATH} left unchanged. Re-run to retry (this run's failures: ${failedKeys.join(', ')})`);
+    await browser.close();
+    process.exit(1);
   }
 
   // "E PDF" exhibits return empty Content from the API; capture their

@@ -1,0 +1,124 @@
+{
+  "code": "5145.12",
+  "type": "AR",
+  "titleEs": "Registro e incautación",
+  "contentTextEs": "Uso de detectores de metales\n\nEl Superintendente o su designado se asegurará de que se empleen las siguientes medidas de protección al realizar revisiones con detectores de metales:\n\n- Antes de pasar por el detector, se pedirá a los estudiantes que saquen los objetos metálicos de sus bolsillos y pertenencias.\n\n- Si el detector de metales se activa la primera vez, se pedirá a los estudiantes que se quiten otros objetos metálicos que puedan traer puestos (por ejemplo, cinturón y joyas) y que pasen por el detector una segunda vez.\n\n- Si se activa una segunda vez, se usará un detector de metales de mano.\n\n- Si la activación no se elimina o no se explica, el personal acompañará al estudiante a un área privada, donde un miembro del personal del mismo género que el estudiante llevará a cabo una revisión más amplia en presencia de otro empleado del distrito.\n\n- La revisión se limitará a detectar la causa de la activación.\n\nUso de perros detectores de contrabando\n\nNo se usarán perros detectores de contrabando en los salones de clases ni en otras instalaciones del distrito cuando los salones estén ocupados, excepto para fines de demostración con el guía del perro presente. Cuando se use para fines de demostración, el perro se mantendrá separado de los estudiantes y no se le permitirá olfatear a ninguna persona.\n\nAntes de realizar una inspección, se pedirá a los estudiantes que salgan del salón que se someterá al olfateo canino. No se obligará a ningún estudiante a dejar sus artículos personales para que sean inspeccionados, a menos que los funcionarios escolares tengan una sospecha razonable para revisar el artículo.\n\nSolo el guía oficial del perro determinará qué constituye una señal de alerta del perro. Si el perro da una señal de alerta ante un artículo o lugar en particular, se llamará al estudiante que tenga el uso de ese artículo o lugar, o que sea responsable de él, para que presencie la inspección. Si un perro da una señal de alerta ante un vehículo cerrado con llave, se pedirá al estudiante que trajo el vehículo a la propiedad del distrito que lo abra para su inspección.\n\nNotificaciones\n\nAl comienzo de cada año escolar y al momento de la inscripción, el Superintendente o su designado informará a los estudiantes y a los padres/tutores sobre las políticas y los procedimientos del distrito para las revisiones, incluido un aviso sobre:\n\n- La posibilidad de revisiones al azar de los estudiantes, sus pertenencias, sus vehículos estacionados en propiedad del distrito y los bienes del distrito que estén bajo el control de un estudiante, incluidos casilleros o escritorios\n\n- El programa del distrito de detección de contrabando con perros\n\n- El uso de revisiones con detectores de metales\n\nAdemás, el Superintendente o su designado se asegurará de que en todas las escuelas donde se vayan a usar detectores de metales se coloquen letreros que expliquen que cualquier persona puede ser revisada con un detector de metales en busca de pistolas, cuchillos u otras armas ilegales cuando se encuentre en el plantel o asista a eventos deportivos o extracurriculares.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:55:11.138Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/5145.12-AR.json",
+    "sourceHash": "8d0da8725945f3aa96f0b2f6f53614b73cd8755d59d7e0885a2fd9df791d865f",
+    "cacheFingerprint": "sha256:7a1c0d6fbafbb66a65abfed1efc26d3b0db8fc764ae1c7c0b75e2f11912eaea4",
+    "llmInvocationIds": [
+      "policy-body-5145.12-ar-chunk-1-0e7ccb2adb7004ce"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5145.12-ar-chunk-1-0e7ccb2adb7004ce",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:5467415cba8b969eef07cf77faa9c0a44abab0d3638aaec096724062b1fa2e89"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5145.12-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:8d0da8725945f3aa96f0b2f6f53614b73cd8755d59d7e0885a2fd9df791d865f"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5145.12-ar.translation-chunk-1",
+            "hash": "sha256:8d0da8725945f3aa96f0b2f6f53614b73cd8755d59d7e0885a2fd9df791d865f"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:55:04.756Z",
+            "completedAt": "2026-12-24T13:55:11.138Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:5467415cba8b969eef07cf77faa9c0a44abab0d3638aaec096724062b1fa2e89"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:f80852d54133e8692a310e1e2125b33feb4fb08b6c059c564f84182be9a6bccb",
+            "usage": {
+              "inputTokens": 1388,
+              "outputTokens": 1124
+            },
+            "estimatedCost": {
+              "amount": 0.014016,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:f80852d54133e8692a310e1e2125b33feb4fb08b6c059c564f84182be9a6bccb",
+        "cacheFingerprint": "sha256:0e7ccb2adb7004ceb235f5d8eb925afcc4cdd532700830b4b475082b0c1a5f34"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

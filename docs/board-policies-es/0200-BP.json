@@ -2,13 +2,123 @@
   "code": "0200",
   "type": "BP",
   "titleEs": "Metas del distrito escolar",
-  "contentTextEs": "La Mesa Directiva adoptará metas a largo plazo para alcanzar la visión general del distrito para sus escuelas, así como estándares de desempeño y puntos de referencia claros que puedan utilizarse para determinar si el distrito está cumpliendo dichas metas. El número de metas será limitado de modo que sean razonablemente alcanzables dentro de los plazos establecidos.\n\nEl Superintendente o su designado podrá establecer objetivos provisionales a corto plazo y planes integrales para garantizar un progreso adecuado y regular hacia las metas a largo plazo del distrito.\n\nNuestras Metas a Largo Plazo\n\nPara el año 2013:\n\n- Garantizaremos que todos los estudiantes estén preparados para tener éxito en la preparatoria y más allá.\n\n- Garantizaremos un ambiente seguro, saludable y respetuoso para los estudiantes, el personal y la comunidad.\n\n- Garantizaremos que todas las escuelas sean lugares donde los niños crezcan intelectual, social, física y emocionalmente.\n\n- Trabajaremos con nuestra comunidad para involucrarla, apoyarla y asumir una responsabilidad colectiva por nuestros hijos y nuestras escuelas.",
+  "contentTextEs": "Como parte de la responsabilidad de la Mesa Directiva de establecer el rumbo del distrito escolar, la Mesa Directiva deberá adoptar metas a largo plazo enfocadas en el rendimiento de todos los estudiantes del distrito (\"Metas de la Mesa Directiva\"). Las Metas de la Mesa Directiva deberán estar alineadas con la visión, la misión, la filosofía y las prioridades del distrito.\n\nAl desarrollar las metas e identificar las estrategias para lograrlas, la Mesa Directiva y el Superintendente deberán solicitar las opiniones y la revisión de las partes interesadas clave. La Mesa Directiva también deberá revisar y considerar datos cuantitativos y/o cualitativos, incluidos los datos desglosados por subgrupo estudiantil y plantel escolar, para asegurar que las metas del distrito estén alineadas con las necesidades de los estudiantes.\n\nSe deberán establecer metas que apoyen al distrito y a su alumnado en conjunto. Estas metas se deberán incorporar al plan de control local y rendición de cuentas (LCAP) del distrito. (Education Code 52060-52077)\n\nEl LCAP deberá incluir una descripción clara de cada meta, una o más de las prioridades estatales o locales que la meta atiende, cualquier subgrupo estudiantil o plantel escolar al que se aplique la meta, y el progreso esperado hacia el cumplimiento de la meta durante el periodo del LCAP y en cada año.\n\nCada año, la actualización del LCAP del distrito deberá revisar el progreso hacia las metas y describir cualquier cambio a las metas. (Education Code 52060-52061)\n\nAdemás de las metas identificadas en el LCAP, y en congruencia con esas metas, el distrito y cada plantel escolar pueden establecer metas para incluirlas en otro plan del distrito o de la escuela o para cualquier otro propósito. Dichas metas pueden abordar el mejoramiento de la gobernanza, el liderazgo, la integridad fiscal, las instalaciones, la participación y colaboración de la comunidad, el bienestar estudiantil y otras condiciones de los niños, y/o cualquier otra área de las operaciones del distrito o de la escuela. Según corresponda, cada meta deberá incluir puntos de referencia u objetivos a corto plazo que se puedan usar para determinar el progreso hacia el cumplimiento de la meta. La Mesa Directiva revisará y evaluará anualmente el progreso logrado en las Metas de la Mesa Directiva.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T16:52:48.883Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T11:42:33.910Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/0200-BP.json",
-    "sourceHash": "acb354fd2528a562a83f78864a06f277ad91750f7eccf4b9c7c97f8e6c73c331",
+    "sourceHash": "8e12d9598cb7329d70fcd0d40bae0920a1f7b56ef24e563726f3a6cf1dfcb11e",
+    "cacheFingerprint": "sha256:be3d6b7023e800b663ac79e0472cf730310773d62282f58c6a40ae2fa1f287d8",
+    "llmInvocationIds": [
+      "policy-body-0200-bp-chunk-1-4f4056e34d3b282e"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-0200-bp-chunk-1-4f4056e34d3b282e",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:94867630b67bdf867523b4f8124b6c7fa861d11f6b5c93449df3638b36e3e456"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.0200-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:8e12d9598cb7329d70fcd0d40bae0920a1f7b56ef24e563726f3a6cf1dfcb11e"
+          },
+          {
+            "datasetId": "rcsd.board-policy.0200-bp.translation-chunk-1",
+            "hash": "sha256:8e12d9598cb7329d70fcd0d40bae0920a1f7b56ef24e563726f3a6cf1dfcb11e"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T11:42:27.865Z",
+            "completedAt": "2026-12-24T11:42:33.909Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:94867630b67bdf867523b4f8124b6c7fa861d11f6b5c93449df3638b36e3e456"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:215f7d946f669a9ce9db39ab71c91532183e118aa4d419b51f5deb1633bc979a",
+            "usage": {
+              "inputTokens": 1205,
+              "outputTokens": 981
+            },
+            "estimatedCost": {
+              "amount": 0.01222,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:215f7d946f669a9ce9db39ab71c91532183e118aa4d419b51f5deb1633bc979a",
+        "cacheFingerprint": "sha256:4f4056e34d3b282ed6fd45ba0b75ffe17d94f5e5f4e0a2b82c8750324de7f44f"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

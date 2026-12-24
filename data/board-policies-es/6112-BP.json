@@ -1,0 +1,124 @@
+{
+  "code": "6112",
+  "type": "BP",
+  "titleEs": "Jornada escolar",
+  "contentTextEs": "La Mesa Directiva fijará la duración de la jornada escolar de acuerdo con la ley.  (Education Code 46100)\n\nEn cada escuela, la duración de la jornada escolar será la misma para todos los estudiantes, excepto cuando la ley permita lo contrario. Para cualquier estudiante con una discapacidad, la duración de la jornada escolar será la que se especifique en el programa de educación individualizado o el plan de la Sección 504 del estudiante.\n\nA menos que haya una excursión escolar u otro programa educativo, el horario diario para los grados TK-8 incluirá por lo menos uno o más periodos de recreo de al menos 30 minutos en los días regulares de instrucción y de 15 minutos en los días de salida temprana. Durante este tiempo, se les brindará a los estudiantes oportunidades supervisadas, al aire libre cuando el clima y la calidad del aire lo permitan, a menos que el espacio no sea suficiente, en cuyo caso el recreo podrá llevarse a cabo en el interior, para participar en actividad física no estructurada, juego, juegos organizados y/o convivencia social con sus compañeros, y se les podrá proporcionar un refrigerio.  (Education Code 49056)\n\nPrograma Educativo significa la totalidad de la oferta patrocinada por la escuela para los estudiantes, incluidas las actividades dentro y fuera de clase.  (Education Code 49056)\n\nAl establecer el horario diario de instrucción para cada escuela secundaria, el Superintendente o la persona designada tomará en consideración los requisitos de los cursos y las exigencias curriculares, la disponibilidad de instalaciones y equipo escolar, y los requisitos legales aplicables.\n\nLa Mesa Directiva fomenta la flexibilidad en la elaboración de horarios a fin de ofrecer bloques de tiempo o periodos de clase más largos cuando sea apropiado y conveniente para apoyar el aprendizaje de los estudiantes, ofrecer un estudio más intensivo de las materias académicas básicas o una exploración más amplia de temas complejos, y reducir el tiempo de transición entre clases.\n\nAntes de implementar un horario por bloques o un horario alternativo que permita a los estudiantes de secundaria asistir a la escuela menos días escolares que el número total de días escolares en que la escuela está en sesión, la Mesa Directiva consultará de buena fe, en un esfuerzo por llegar a un acuerdo, con los empleados certificados y clasificados de la escuela, los padres/tutores de los estudiantes que se verían afectados por el cambio y la comunidad en general. Dicha consulta incluirá por lo menos una audiencia pública, para la cual la Mesa Directiva dará un aviso adecuado a los empleados y a los padres/tutores de los estudiantes afectados.  (Education Code 46162)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:55:50.772Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6112-BP.json",
+    "sourceHash": "1c145bbf0db08e2026a5e5fe3f5709e96b2d91dc2f8dffce53292cd881c0515c",
+    "cacheFingerprint": "sha256:78200aeb1b9289eabef6e6edb23a9560e0d7acc3555c6cfa0863d7df24630459",
+    "llmInvocationIds": [
+      "policy-body-6112-bp-chunk-1-808b8192386814ff"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6112-bp-chunk-1-808b8192386814ff",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:6bc261d6669cbf0f70b818f4c9720d212178109c55c05ee8fc90d2f2c9f03e98"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6112-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:1c145bbf0db08e2026a5e5fe3f5709e96b2d91dc2f8dffce53292cd881c0515c"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6112-bp.translation-chunk-1",
+            "hash": "sha256:1c145bbf0db08e2026a5e5fe3f5709e96b2d91dc2f8dffce53292cd881c0515c"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:55:45.073Z",
+            "completedAt": "2026-12-24T13:55:50.771Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:6bc261d6669cbf0f70b818f4c9720d212178109c55c05ee8fc90d2f2c9f03e98"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:1c21c6e4846f984c826545fa04be354d12c0859d24f0d95f80472df87fecd82b",
+            "usage": {
+              "inputTokens": 1262,
+              "outputTokens": 988
+            },
+            "estimatedCost": {
+              "amount": 0.012404,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:1c21c6e4846f984c826545fa04be354d12c0859d24f0d95f80472df87fecd82b",
+        "cacheFingerprint": "sha256:808b8192386814ff3c324b40e20824bd3a47fd994cd859bf02cab272ddaa9267"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

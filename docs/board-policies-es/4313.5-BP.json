@@ -1,0 +1,124 @@
+{
+  "code": "4313.5",
+  "type": "BP",
+  "titleEs": "Trabajo a distancia",
+  "contentTextEs": "Personal Administrativo y de Supervisión\n\nLa Mesa Directiva reconoce que trabajar a distancia desde casa o desde otro lugar alternativo puede ser necesario en momentos en que una enfermedad generalizada, un desastre natural u otras condiciones de emergencia hacen que la escuela o el lugar de trabajo no sea seguro, o interrumpen de otro modo la capacidad del distrito para llevar a cabo eficazmente sus operaciones en la escuela o el lugar de trabajo. El Superintendente o la persona designada también puede conceder a un empleado en particular, a solicitud de este, un arreglo de trabajo a distancia de tiempo completo, de tiempo parcial o de corto plazo, siempre que el puesto sea adecuado para el trabajo a distancia, el empleado haya demostrado de manera constante la capacidad de trabajar de forma independiente y de cumplir con las expectativas de desempeño, y el arreglo de trabajo no obstaculice las operaciones del distrito.\n\nLa oportunidad de trabajar a distancia quedará enteramente a discreción del distrito, y la negativa del distrito a cualquier solicitud de un empleado para trabajar a distancia no podrá dar lugar a ningún derecho de queja formal (grievance) ni de apelación.\n\nLos empleados a quienes se les apruebe el trabajo a distancia deberán cumplir con todas las políticas del distrito, los reglamentos administrativos, los horarios de trabajo y las asignaciones laborales. Salvo que se acuerde específicamente, la aprobación del trabajo a distancia no cambiará la remuneración, los beneficios ni otros términos y condiciones de empleo de un empleado.\n\nA menos que el Superintendente o la persona designada apruebe otra cosa por adelantado, los empleados que trabajen a distancia deberán hacerlo dentro del horario regular de trabajo establecido para el puesto. Los empleados tienen derecho a tomar los descansos para comer y de descanso correspondientes, sin interrupciones, y se espera que los tomen, y deberán llevar registros precisos de las horas que trabajan. Los empleados deberán notificar a su supervisor cuando no puedan realizar sus asignaciones de trabajo debido a una enfermedad, una falla del equipo u otras circunstancias imprevistas.\n\nSe espera que los empleados que trabajen a distancia realicen su trabajo en un lugar que sea seguro y esté libre de obstrucciones, peligros y distracciones. Dichos empleados deberán informar a su supervisor, tan pronto como sea posible en la práctica y de acuerdo con la política de la Mesa Directiva, cualquier lesión o enfermedad grave que ocurra en el espacio de trabajo en casa o en relación con su empleo.\n\nEl distrito proporcionará a los empleados que trabajen a distancia todos los suministros, materiales, aparatos y equipo razonablemente necesarios para desempeñar su trabajo, incluidos, según sea necesario, un dispositivo tecnológico y acceso a Internet. Los empleados deberán tener precaución al acceder a Internet desde lugares públicos y al acceder a información desde redes externas al distrito, a fin de proteger la información confidencial. Los empleados serán responsables de mantener y proteger el equipo que el distrito les haya prestado y deberán cumplir con el Acuerdo de Uso Aceptable del distrito. El equipo que sea propiedad personal del empleado solo podrá usarse para asuntos del distrito cuando lo apruebe el Superintendente o la persona designada.\n\nEl trabajo realizado en un lugar de trabajo a distancia se considera asunto público oficial. Los registros y las comunicaciones del distrito deberán conservarse y protegerse contra daños o pérdidas, y deberán mantenerse confidenciales o ponerse a disposición del público de acuerdo con la ley.\n\nTodo empleado que trabaje a distancia deberá estar disponible durante las horas de trabajo para su supervisor y para otros miembros del personal, estudiantes, padres/tutores y miembros del público, según corresponda, por correo electrónico, teléfono u otros medios. La falta de respuesta por parte del empleado puede tener como resultado medidas disciplinarias y/o la terminación de las responsabilidades de trabajo a distancia. Los empleados deberán asistir a reuniones virtuales o en persona cuando así lo indique su supervisor.\n\nLa productividad de los empleados se evaluará con base en el tiempo dedicado a las tareas y los proyectos, el cumplimiento de las tareas y la calidad del desempeño laboral, de la misma manera que para todos los empleados en el mismo puesto en la escuela u oficina asignada.\n\nLos arreglos de trabajo a distancia podrán suspenderse en cualquier momento a discreción del Superintendente o la persona designada.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:52:41.100Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4313.5-BP.json",
+    "sourceHash": "abdc0a4e15062ed5e0feae95b81803e33fea5a3b3ade3c8f1c83272fb4dd991a",
+    "cacheFingerprint": "sha256:2a41088d6b2b54e81fa0654e163b7faffb88b096c9799224b78bae7b0ffc52ec",
+    "llmInvocationIds": [
+      "policy-body-4313.5-bp-chunk-1-c5811b523321672d"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4313.5-bp-chunk-1-c5811b523321672d",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:cb1c9aa3b0b7ff22d0e94d48032d7cec3bf1fa72acdd859b208af87e269ee447"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4313.5-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:abdc0a4e15062ed5e0feae95b81803e33fea5a3b3ade3c8f1c83272fb4dd991a"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4313.5-bp.translation-chunk-1",
+            "hash": "sha256:abdc0a4e15062ed5e0feae95b81803e33fea5a3b3ade3c8f1c83272fb4dd991a"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:52:31.979Z",
+            "completedAt": "2026-12-24T13:52:41.100Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:cb1c9aa3b0b7ff22d0e94d48032d7cec3bf1fa72acdd859b208af87e269ee447"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:480ed2ddf0478c0befdb9f7750f99efa80c2be976692deec4297cf644862ec4b",
+            "usage": {
+              "inputTokens": 1680,
+              "outputTokens": 1711
+            },
+            "estimatedCost": {
+              "amount": 0.02047,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:480ed2ddf0478c0befdb9f7750f99efa80c2be976692deec4297cf644862ec4b",
+        "cacheFingerprint": "sha256:c5811b523321672d6b979dc2ded32640228e32b222cddcbd16f11d1030fbaa31"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

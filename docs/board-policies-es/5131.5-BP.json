@@ -1,0 +1,124 @@
+{
+  "code": "5131.5",
+  "type": "BP",
+  "titleEs": "Vandalismo y grafiti",
+  "contentTextEs": "La Mesa Directiva desea mejorar el aprendizaje de los estudiantes esforzándose por ofrecer un ambiente en el que los estudiantes y el personal puedan sentirse seguros y protegidos y puedan sentirse orgullosos de su escuela. Con ese fin, el Superintendente o la persona designada deberá desarrollar estrategias para prevenir el grafiti y el vandalismo en las instalaciones escolares, incluyendo colaborar con las agencias policiales locales y con funcionarios de la ciudad y del condado, según corresponda, para ayudar a desarrollar una respuesta coordinada al grafiti y al vandalismo en la comunidad.\n\nSe anima a los estudiantes y al personal a reportar cualquier grafiti o vandalismo al director o a la persona designada para que se investigue. El director o la persona designada deberá determinar si el incidente requiere una investigación conforme al procedimiento de quejas del distrito sobre acoso sexual, conducta motivada por el odio o no discriminación.\n\nSegún corresponda, el director o la persona designada puede comunicarse con las agencias policiales locales en los casos en que el grafiti sea repetitivo, identifique a personas o grupos específicos como blanco, identifique al autor y/o contenga incitaciones a la violencia, amenazas o intimidación. Las fotografías u otras pruebas del vandalismo o grafiti se deberán conservar según sea necesario para la investigación por parte del distrito o de las agencias policiales, y como pruebas en cualquier procedimiento disciplinario del distrito.\n\nEl director o la persona designada deberá asegurarse de que el grafiti en las instalaciones escolares se quite y se cubra lo antes posible y, si es factible, antes del comienzo del día escolar.\n\nUn estudiante que cometa un acto de vandalismo o grafiti en las instalaciones escolares estará sujeto a medidas disciplinarias, incluyendo, entre otras, la suspensión o expulsión de acuerdo con la política de la Mesa Directiva y el reglamento administrativo. Si no se repara el daño, el distrito también puede retener las calificaciones, el diploma y/o las transcripciones de calificaciones del estudiante de acuerdo con la ley.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:54:21.176Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/5131.5-BP.json",
+    "sourceHash": "ca1c985592fe66df7f8a1de3b8363f26688a3c46d6022367969b6fe3c58545be",
+    "cacheFingerprint": "sha256:38c7a8007bdd616e72e8d781627017b15466dce2b4a37d44f5f1e5356d51b4c1",
+    "llmInvocationIds": [
+      "policy-body-5131.5-bp-chunk-1-d20d9da713b20549"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5131.5-bp-chunk-1-d20d9da713b20549",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:496c354fafa985551be13d5838bbe490553e1a15d3dc9e349237eb95b9034fea"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5131.5-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:ca1c985592fe66df7f8a1de3b8363f26688a3c46d6022367969b6fe3c58545be"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5131.5-bp.translation-chunk-1",
+            "hash": "sha256:ca1c985592fe66df7f8a1de3b8363f26688a3c46d6022367969b6fe3c58545be"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:54:16.519Z",
+            "completedAt": "2026-12-24T13:54:21.175Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:496c354fafa985551be13d5838bbe490553e1a15d3dc9e349237eb95b9034fea"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:d564c8b6fe21f632e654d94e5a31c1562e63fc836a9bf650b5ac81c1e4bd80a4",
+            "usage": {
+              "inputTokens": 1153,
+              "outputTokens": 775
+            },
+            "estimatedCost": {
+              "amount": 0.010056,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:d564c8b6fe21f632e654d94e5a31c1562e63fc836a9bf650b5ac81c1e4bd80a4",
+        "cacheFingerprint": "sha256:d20d9da713b20549a277198abaa9cde9af1ed745f58f192f5674337bc27dc6e7"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

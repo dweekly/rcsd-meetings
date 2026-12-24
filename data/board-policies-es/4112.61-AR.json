@@ -2,13 +2,123 @@
   "code": "4112.61",
   "type": "AR",
   "titleEs": "Referencias laborales",
-  "contentTextEs": "Ningún empleado certificado deberá redactar ni firmar ninguna carta o memorando que omita intencionalmente hechos significativos, ni que afirme como hechos cuestiones que el autor no sepa de su propio conocimiento que sean verdaderas, relacionadas con las calificaciones profesionales o la idoneidad personal para desempeñar servicios certificados de cualquier persona que el autor sepa que utilizará la carta o el memorando para obtener empleo profesional. (5 CCR, Section 80332)\n\nNingún empleado certificado deberá acordar proporcionar una carta de recomendación positiva que tergiverse hechos como condición para que otro empleado renuncie o retire una acción en contra del distrito. (5 CCR, Section 80332)",
+  "contentTextEs": "El Superintendente o la persona designada será responsable de procesar las solicitudes de referencias laborales, cartas de recomendación o información sobre los motivos de separación del empleo con respecto a todos los empleados del distrito que no sean el propio Superintendente o la persona designada. Todas las cartas de recomendación que se emitan en nombre del distrito para empleados actuales o anteriores deberán ser aprobadas por el Superintendente o la persona designada. A su discreción, el Superintendente o la persona designada puede negarse a dar una recomendación.\n\nEl Superintendente o la persona designada puede comunicar información sobre el desempeño laboral o las calificaciones de un empleado actual o anterior del distrito cuando dicha información se base en pruebas creíbles y se proporcione a un posible empleador sin malicia y a solicitud de dicho posible empleador.  (Civil Code 47)\n\nCualquier referencia, carta de recomendación o información proporcionada sobre los motivos de separación que se emita en nombre del distrito deberá ofrecer una relación veraz y precisa del desempeño laboral y las calificaciones del empleado.\n\nNingún empleado certificado deberá escribir ni firmar ninguna carta o memorando que intencionalmente omita hechos significativos, o que presente como hechos cuestiones que quien escribe no sabe por conocimiento propio que son ciertas, en relación con las calificaciones profesionales o la aptitud personal para prestar servicios certificados de cualquier persona que quien escribe sabe que utilizará la carta o el memorando para obtener un empleo profesional. (5 CCR, Section 80332)\n\nNingún empleado certificado deberá aceptar proporcionar una carta de recomendación positiva que tergiverse los hechos como condición para que otro empleado renuncie o retire una acción contra el distrito. (5 CCR, Section 80332)",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:05:09.595Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:49:07.827Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/4112.61-AR.json",
-    "sourceHash": "914ba2bab9bb8296244e960b04e6b15b73bb0d800d4a0c7aa1746111c7642c0e",
+    "sourceHash": "be12b09a3f0f3fc7d66da3d95b3a50dec48136b89bfa284f93673258459ec5b8",
+    "cacheFingerprint": "sha256:13464fc85f4b34c8560e3f4673697983f1d2a0b3cd0de6607e7af2efe90e2bb0",
+    "llmInvocationIds": [
+      "policy-body-4112.61-ar-chunk-1-a8b14b4b23e269a8"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4112.61-ar-chunk-1-a8b14b4b23e269a8",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:ad2e67751b8f24b562ca833e8bbc6c05c12252d1a0a9e865a283291f57f7b490"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4112.61-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:be12b09a3f0f3fc7d66da3d95b3a50dec48136b89bfa284f93673258459ec5b8"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4112.61-ar.translation-chunk-1",
+            "hash": "sha256:be12b09a3f0f3fc7d66da3d95b3a50dec48136b89bfa284f93673258459ec5b8"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:49:03.852Z",
+            "completedAt": "2026-12-24T13:49:07.827Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:ad2e67751b8f24b562ca833e8bbc6c05c12252d1a0a9e865a283291f57f7b490"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:de70016c6f9730e5e5413237a37848e4d317d593220d2dcbf732dad72d0822e2",
+            "usage": {
+              "inputTokens": 1071,
+              "outputTokens": 642
+            },
+            "estimatedCost": {
+              "amount": 0.008562,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:de70016c6f9730e5e5413237a37848e4d317d593220d2dcbf732dad72d0822e2",
+        "cacheFingerprint": "sha256:a8b14b4b23e269a884500c7207460e16bda0a5f0c2bd4e4ddbe8081154683731"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

@@ -1,0 +1,124 @@
+{
+  "code": "6142.4",
+  "type": "BP",
+  "titleEs": "Clases de aprendizaje-servicio/servicio comunitario",
+  "contentTextEs": "La Mesa Directiva reconoce que la participación de los estudiantes en el servicio comunitario mejora los resultados académicos, ayuda a los estudiantes a desarrollar las habilidades y los conocimientos necesarios para convertirse en ciudadanos informados y responsables, y contribuye al desarrollo profesional individual. El distrito ofrecerá clases separadas de servicio comunitario y/u oportunidades de aprendizaje-servicio integradas en otros cursos. Dichas clases y actividades se diseñarán para vincular el contenido académico, las habilidades prácticas y contribuciones significativas de servicio a la comunidad.\n\nAprendizaje-servicio\n\nEl Superintendente o la persona designada integrará oportunidades de aprendizaje-servicio en uno o más cursos en los niveles de grado apropiados.\n\nEl Superintendente o la persona designada involucrará a administradores, estudiantes, maestros, padres/tutores y miembros de la comunidad en el desarrollo, la implementación y la evaluación del programa de aprendizaje-servicio del distrito. También colaborarán con agencias públicas locales y organizaciones sin fines de lucro para identificar y desarrollar oportunidades de aprendizaje-servicio que cumplan con los objetivos de aprendizaje educativos y cívicos, estén alineadas con los estándares académicos estatales y locales, y atiendan las necesidades de la comunidad.\n\nCuando las actividades de aprendizaje-servicio se realicen fuera del plantel escolar, el Superintendente o la persona designada organizará el transporte cuando sea necesario y se asegurará de que los estudiantes reciban orientación y supervisión apropiadas.\n\nEl Superintendente o la persona designada proporcionará a la Mesa Directiva informes periódicos sobre el progreso del distrito en el cumplimiento de sus metas de aprendizaje-servicio.\n\nClases de servicio comunitario\n\nEl distrito puede ofrecer clases de servicio comunitario en cualquiera de los grados 7-8. Dichas clases se diseñarán para:\n\n- Familiarizar a los estudiantes con la base histórica del servicio voluntario, su importancia y relevancia, y su conexión con una amplia gama de necesidades identificadas de la escuela y la comunidad\n\n- Incluir oportunidades de voluntariado que apoyen y refuercen la comprensión de los estudiantes sobre la instrucción académica y cómo esta se relaciona con su comunidad\n\n- Contribuir al desarrollo físico, mental, moral, económico y/o cívico de los estudiantes\n\n- Dar a conocer a los estudiantes posibles carreras profesionales\n\nSi se incluyen actividades fuera del plantel escolar, el Superintendente o la persona designada determinará cómo se transportará a los estudiantes al lugar fuera del plantel y se asegurará de que haya una supervisión adecuada de los estudiantes durante la actividad.\n\nNotificaciones\n\nLos padres/tutores recibirán información sobre el aprendizaje-servicio y cualquier oportunidad de servicio comunitario que ofrezca el distrito, así como sobre los beneficios de dichas actividades para la comunidad y el estudiante. El distrito pedirá a los padres/tutores que confirmen haber recibido esta información y que den su consentimiento antes de que su hijo/a participe en cualquier actividad de servicio fuera del plantel escolar.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:05.164Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6142.4-BP.json",
+    "sourceHash": "e0a1caaeba3f3e58a8c769243328db09e20017c9589ddda7aa6bb02fc35eea73",
+    "cacheFingerprint": "sha256:4a2d8bed02f7c16943f3fc51002f6eae239c05ab4fd9995518eacc05ef64a73d",
+    "llmInvocationIds": [
+      "policy-body-6142.4-bp-chunk-1-034955c42c097e53"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6142.4-bp-chunk-1-034955c42c097e53",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:1d0f8c62615b6b9ed1b91a17b839560d3593ad457f438ea6779aa40c60f7eeba"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6142.4-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:e0a1caaeba3f3e58a8c769243328db09e20017c9589ddda7aa6bb02fc35eea73"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6142.4-bp.translation-chunk-1",
+            "hash": "sha256:e0a1caaeba3f3e58a8c769243328db09e20017c9589ddda7aa6bb02fc35eea73"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:55:58.335Z",
+            "completedAt": "2026-12-24T13:56:05.164Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:1d0f8c62615b6b9ed1b91a17b839560d3593ad457f438ea6779aa40c60f7eeba"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:3e3be44c7810968e414a5fece83997ded4737f72f752ad5c73310643b4c6f118",
+            "usage": {
+              "inputTokens": 1332,
+              "outputTokens": 1216
+            },
+            "estimatedCost": {
+              "amount": 0.014824,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:3e3be44c7810968e414a5fece83997ded4737f72f752ad5c73310643b4c6f118",
+        "cacheFingerprint": "sha256:034955c42c097e535c1906eb8b74942696a28c66b50d18b54db883d313d7a1bf"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

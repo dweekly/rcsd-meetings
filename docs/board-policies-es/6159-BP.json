@@ -2,13 +2,123 @@
   "code": "6159",
   "type": "BP",
   "titleEs": "Programa de educación individualizada",
-  "contentTextEs": "La Mesa Directiva desea brindar plenas oportunidades educativas a todos los estudiantes con necesidades excepcionales. Los estudiantes con necesidades excepcionales recibirán una educación pública apropiada y gratuita (FAPE, por sus siglas en inglés) y, en la mayor medida posible, serán educados en el entorno menos restrictivo junto con estudiantes sin discapacidades.\n\nPara cada estudiante con necesidades excepcionales, se desarrollará un programa de educación individualizada (IEP, por sus siglas en inglés) que identifique la instrucción de educación especial y los servicios relacionados que se le proporcionarán al estudiante. El Superintendente o su designado desarrollará reglamentos administrativos relacionados con los miembros del equipo de IEP, la responsabilidad del equipo de desarrollar y revisar periódicamente el IEP, el contenido del IEP, y los procesos de desarrollo, revisión y modificación.\n\nEl distrito pondrá a disposición la FAPE a personas con discapacidades, desde el nivel preescolar hasta el 8.° grado, entre las edades de 3 a 21 años que residan en el distrito, incluyendo: (Education Code 56040; 20 USC 1412; 34 CFR 300.17, 300.101, 300.104)\n\n- Estudiantes que hayan sido suspendidos o expulsados de la escuela\n\n- Estudiantes que el distrito haya colocado en una escuela no pública y no sectaria\n\n- Personas de entre 18 y 21 años de edad que estén recluidas en un establecimiento correccional para adultos y que hayan sido identificadas como personas con discapacidades o que hayan tenido un IEP en su colocación educativa anterior",
+  "contentTextEs": "La Mesa Directiva desea brindar oportunidades educativas plenas a todos los estudiantes con discapacidades. Los estudiantes con discapacidades que requieran educación especial y servicios relacionados para satisfacer sus necesidades particulares recibirán una educación pública apropiada y gratuita (FAPE) y, en la máxima medida posible, serán educados en el ambiente menos restrictivo junto con estudiantes sin discapacidades.\n\nPara cada estudiante con discapacidades, se elaborará un programa de educación individualizada (IEP) que identifique la instrucción de educación especial y los servicios relacionados que se le proporcionarán al estudiante. La integración del equipo del IEP, la responsabilidad del equipo de elaborar y revisar periódicamente el IEP, el contenido del IEP y los procesos de elaboración, revisión y modificación se apegarán al reglamento administrativo que acompaña a esta política.\n\nEl distrito pondrá la FAPE a disposición de las personas con discapacidades, de los grados de preescolar a 8.º grado, de 3 a 21 años de edad, que residan en el distrito, incluidos:  (Education Code 56040, 56440; 20 USC 1412; 34 CFR 300.17, 300.101, 300.104)\n\n- Estudiantes que han sido suspendidos o expulsados de la escuela\n\n- Estudiantes que el distrito ha colocado en una escuela no pública y no sectaria\n\n- Personas de 18 a 21 años de edad que estén encarceladas en un centro correccional para adultos y que hayan sido identificadas como personas con discapacidades o hayan tenido un IEP en su colocación educativa anterior",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:26:12.476Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:20.048Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/6159-BP.json",
-    "sourceHash": "fe8a00de9b4ec72c242c32bf1a261372d972941a72bf9b947670392113008e1e",
+    "sourceHash": "f3b3b879b0f8a920a898a010e91e076e802d18e3f902514496f3efa53c4facba",
+    "cacheFingerprint": "sha256:71752a9efcbed335aa41a94326c3844951654794a36bdce5e58f025fb63a98ac",
+    "llmInvocationIds": [
+      "policy-body-6159-bp-chunk-1-bef043161b492580"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6159-bp-chunk-1-bef043161b492580",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:37efe42af1029fbff7fac40fe4e1a19accd31b90f890f6c3399e2a22108dc813"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6159-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:f3b3b879b0f8a920a898a010e91e076e802d18e3f902514496f3efa53c4facba"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6159-bp.translation-chunk-1",
+            "hash": "sha256:f3b3b879b0f8a920a898a010e91e076e802d18e3f902514496f3efa53c4facba"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:56:16.690Z",
+            "completedAt": "2026-12-24T13:56:20.048Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:37efe42af1029fbff7fac40fe4e1a19accd31b90f890f6c3399e2a22108dc813"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:c88b5be7f59db6987f8671b59f18a90612c12d73e886e8d644bd1c6b23d483cb",
+            "usage": {
+              "inputTokens": 1026,
+              "outputTokens": 576
+            },
+            "estimatedCost": {
+              "amount": 0.007812,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:c88b5be7f59db6987f8671b59f18a90612c12d73e886e8d644bd1c6b23d483cb",
+        "cacheFingerprint": "sha256:bef043161b4925807422fc1d2317f65aa386438b7d62625503fe14cb2a9b74f9"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

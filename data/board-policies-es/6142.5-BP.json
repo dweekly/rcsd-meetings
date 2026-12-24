@@ -2,13 +2,123 @@
   "code": "6142.5",
   "type": "BP",
   "titleEs": "Educación ambiental",
-  "contentTextEs": "La Mesa Directiva reconoce que las escuelas desempeñan un papel fundamental en la educación de los estudiantes sobre la importancia del medio ambiente y en prepararlos para ser guardianes de los recursos naturales. La Mesa Directiva considera que los estudiantes deben valorar el medio ambiente, respetar todas las formas de vida, comprender los principios ecológicos básicos que sostienen el planeta y llevar un estilo de vida ecológicamente responsable.\n\nEl Superintendente o su designado deberá desarrollar un programa de educación ambiental que esté alineado con los estándares académicos estatales y los marcos curriculares. El Superintendente o su designado determinará cómo el programa de educación ambiental del distrito se integrará en el currículo de ciencias del distrito y en otras materias y cursos en los que los conceptos puedan enseñarse de manera explícita y sistemática.\n\nEl objetivo del programa de educación ambiental del distrito será proporcionar a los estudiantes una comprensión de las interacciones y la interdependencia de las sociedades humanas y los sistemas naturales, la dependencia e influencia de las personas en los sistemas naturales, las formas en que los sistemas naturales cambian y cómo las personas pueden beneficiarse de ese cambio e influir en él, el hecho de que no existen fronteras que impidan el flujo de materia entre los sistemas, y el hecho de que las decisiones que afectan los recursos y los sistemas naturales son complejas e involucran muchos factores.\n\nEl programa del distrito deberá enfatizar la coordinación de los recursos de instrucción con la participación activa de los estudiantes en programas de conservación y gestión de recursos en el lugar, así como la promoción de asociaciones de aprendizaje de servicio comunitario.",
+  "contentTextEs": "La Mesa Directiva reconoce que las escuelas desempeñan un papel fundamental en educar a los estudiantes sobre la relación entre los seres humanos y el mundo natural, y en prepararlos para que tengan las habilidades, los conocimientos y los principios necesarios para resolver problemas ambientales.  La Mesa Directiva cree que todos los estudiantes deben comprender los sistemas ecológicos y el impacto de la acción humana en dichos sistemas, incluido, entre otros, el cambio climático.  El programa de educación ambiental del distrito promoverá la alfabetización ambiental y preparará a los estudiantes para ser guardianes de los recursos naturales y llevar un estilo de vida ambientalmente sostenible.\n\nEl plan de contabilidad y control local del distrito puede incluir metas y prioridades locales para la alfabetización ambiental.\n\nEl programa de educación ambiental del distrito puede enseñarse en todo el plan de estudios del distrito en ciencias, historia y ciencias sociales, artes del lenguaje en inglés, salud y, en la medida en que sea factible, matemáticas.  Dicha enseñanza estará alineada con los estándares y marcos curriculares adoptados por el estado y puede incluir, entre otros temas, las interacciones y la interdependencia entre las sociedades humanas y los sistemas naturales, la dependencia de las personas respecto de los sistemas naturales y su influencia en ellos, las maneras en que los sistemas naturales cambian y cómo las personas pueden beneficiarse de ese cambio e influir en él, el hecho de que no existen límites que impidan que la materia fluya entre los sistemas, y el hecho de que las decisiones que afectan los recursos y los sistemas naturales son complejas e implican muchos factores.\n\nEl programa del distrito también puede contemplar la participación activa de los estudiantes en programas de conservación y administración de recursos en las instalaciones escolares y la promoción de colaboraciones de aprendizaje-servicio.  El Superintendente o la persona designada puede colaborar con otras agencias educativas locales y/u organizaciones comunitarias para enriquecer el plan de estudios y las experiencias de aprendizaje que se ofrecen a los estudiantes.\n\nEl Superintendente o la persona designada se asegurará de que las experiencias de aprendizaje basadas en el medio ambiente estén disponibles de manera equitativa y de que el plan de estudios de alfabetización ambiental refleje la diversidad lingüística, étnica y socioeconómica de California.\n\nSegún corresponda, el Superintendente o la persona designada proporcionará desarrollo profesional a los maestros para la elaboración e implementación eficaz de planes de estudios y actividades, dentro y fuera del salón de clases, que promuevan la alfabetización ambiental.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:24:36.340Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:07.242Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/6142.5-BP.json",
-    "sourceHash": "a59d72af26b7ce91f99a3e226d517e6c671c701f1ded89f226836b0c6e0e3b16",
+    "sourceHash": "af9bc16b4aea52f0be140733bca84265d1dbec9c3e382b14e23c4285927796a3",
+    "cacheFingerprint": "sha256:e601dae992fe23c38b6399d4bbf982a4b8ded2647d537ed5c2e19caa83e36ba4",
+    "llmInvocationIds": [
+      "policy-body-6142.5-bp-chunk-1-8864fabe498aad51"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6142.5-bp-chunk-1-8864fabe498aad51",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:79e5ed22fe56f3f18409eba102d1ebaaac9cd07e8fa3c9e9c27c6e6075fd1a39"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6142.5-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:af9bc16b4aea52f0be140733bca84265d1dbec9c3e382b14e23c4285927796a3"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6142.5-bp.translation-chunk-1",
+            "hash": "sha256:af9bc16b4aea52f0be140733bca84265d1dbec9c3e382b14e23c4285927796a3"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:56:01.714Z",
+            "completedAt": "2026-12-24T13:56:07.241Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:79e5ed22fe56f3f18409eba102d1ebaaac9cd07e8fa3c9e9c27c6e6075fd1a39"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:a78326d4aff667f49959f92d5ba9af8dd676060a9a5ee3b293c3a5e934486a9d",
+            "usage": {
+              "inputTokens": 1238,
+              "outputTokens": 973
+            },
+            "estimatedCost": {
+              "amount": 0.012206,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:a78326d4aff667f49959f92d5ba9af8dd676060a9a5ee3b293c3a5e934486a9d",
+        "cacheFingerprint": "sha256:8864fabe498aad51ac7104e4b8a05906d2cd66653f0686e3345c94c5b0c5639d"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

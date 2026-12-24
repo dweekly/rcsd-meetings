@@ -2,13 +2,123 @@
   "code": "9230",
   "type": "AR",
   "titleEs": "Orientación",
-  "contentTextEs": "Orientación para Candidatos a la Mesa Directiva\n\nLa Mesa Directiva desea proporcionar a los candidatos a la Mesa Directiva una orientación que les permita comprender las responsabilidades que conlleva ser miembro de la Mesa Directiva. El Superintendente o su designado proporcionará a todos los candidatos información general sobre los programas escolares, las operaciones del distrito y las responsabilidades de la Mesa Directiva.\n\nLa Mesa Directiva alienta a todos los candidatos a asistir a las reuniones públicas de la Mesa Directiva durante el período de su candidatura. Los candidatos tienen el mismo acceso que los miembros del público al personal del distrito y a su información.\n\nOrientación para Nuevos Miembros de la Mesa Directiva\n\nLa Mesa Directiva y el Superintendente o su designado ayudarán a cada nuevo miembro electo a comprender las operaciones del distrito y las funciones, políticas y procedimientos de la Mesa Directiva, lo antes posible después de la elección. A los miembros entrantes se les entregará una copia del Brown Act y se les informará que deben cumplir con sus requisitos como si ya hubieran asumido el cargo. Los miembros entrantes también recibirán el manual de políticas del distrito y otros materiales relacionados con el sistema escolar y las responsabilidades de los miembros de la Mesa Directiva.\n\nSe alienta a los miembros entrantes a asistir a las reuniones de la Mesa Directiva y a reunirse con el Superintendente o su designado y el presidente de la Mesa Directiva con respecto a su función y responsabilidades. También podrán, con cargo al presupuesto del distrito si este lo permite, asistir a talleres para miembros recién electos.",
+  "contentTextEs": "La Mesa Directiva reconoce la importancia de brindar a todos los miembros de la Mesa Directiva recién elegidos o nombrados el apoyo y la información que les ayuden a convertirse en miembros eficaces de la Mesa Directiva. Los miembros entrantes de la Mesa Directiva recibirán una orientación diseñada para ampliar su conocimiento del distrito y su comprensión de las responsabilidades de su cargo. Dicha orientación puede incluir información, apoyo y/o capacitación relacionados con las funciones, políticas, protocolos y normas de conducta de la Mesa Directiva.\n\nTan pronto como sea posible después de la elección o el nombramiento de miembros de la Mesa Directiva, se llevarán a cabo una o más sesiones de orientación durante una o más reuniones abiertas de la Mesa Directiva. El presidente de la Mesa Directiva y el Superintendente o la persona designada prepararán el orden del día de la reunión o las reuniones e identificarán recursos que puedan ser útiles para los miembros entrantes de la Mesa Directiva.\n\nAl ser elegidos o nombrados, los miembros entrantes de la Mesa Directiva recibirán una copia de la Brown Act y se les informará que, conforme a Government Code 54952.1, deben cumplir con los requisitos de dicha ley como si ya hubieran asumido el cargo. La información adicional para los miembros entrantes de la Mesa Directiva puede incluir, entre otras cosas, los estatutos de la Mesa Directiva relacionados con los límites de la autoridad de cada miembro de la Mesa Directiva, la conducción de las reuniones de la Mesa Directiva y otras operaciones de la Mesa Directiva; las normas de gobernanza para una conducta ética; los requisitos legales relacionados con los conflictos de intereses y las actividades políticas prohibidas; los protocolos para hablar con el personal del distrito, los miembros del público y los medios de comunicación; y publicaciones sobre prácticas eficaces de gobernanza.\n\nAdemás, el Superintendente o la persona designada proporcionará a los miembros entrantes de la Mesa Directiva información específica sobre los antecedentes del distrito, que incluye, entre otras cosas, las declaraciones de visión y metas del distrito, el plan de control local y rendición de cuentas y otros planes integrales, datos demográficos de los estudiantes, datos sobre el rendimiento estudiantil, el manual de políticas del distrito, el presupuesto del distrito y las actas de las reuniones abiertas recientes de la Mesa Directiva.\n\nEl Superintendente o la persona designada puede ofrecer a los miembros entrantes de la Mesa Directiva un recorrido por las escuelas e instalaciones del distrito, y puede presentarles a los administradores del distrito y de las escuelas, así como a otros miembros del personal.\n\nSe anima a los miembros entrantes a asistir, con los gastos a cargo del distrito y con la aprobación de la Mesa Directiva, a talleres y conferencias pertinentes para las necesidades de cada miembro, de la Mesa Directiva en su conjunto o del distrito.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:32:26.049Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:58:02.247Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/9230-AR.json",
-    "sourceHash": "3b71a62df0460cdc0cdf24c5ef02780904805d93606b166a745bc6a3998159cc",
+    "sourceHash": "6dd786d01b21f2fac8019c8b8c429126258041e923ac1f2eb4754e8b66c5d973",
+    "cacheFingerprint": "sha256:a7a3861fb7f30cce86c171318f57790a342ec88aa3a11ad67d003afc7ce3ad2d",
+    "llmInvocationIds": [
+      "policy-body-9230-ar-chunk-1-aab6a21d97ae830f"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-9230-ar-chunk-1-aab6a21d97ae830f",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:bec2b7eb00802dbe851d57398181d4561f9837f80e0807d87dfe373eea25f798"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.9230-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:6dd786d01b21f2fac8019c8b8c429126258041e923ac1f2eb4754e8b66c5d973"
+          },
+          {
+            "datasetId": "rcsd.board-policy.9230-ar.translation-chunk-1",
+            "hash": "sha256:6dd786d01b21f2fac8019c8b8c429126258041e923ac1f2eb4754e8b66c5d973"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:56.026Z",
+            "completedAt": "2026-12-24T13:58:02.247Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:bec2b7eb00802dbe851d57398181d4561f9837f80e0807d87dfe373eea25f798"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:4972eca5b3eefe8a76ef10da3579023e5abb7900406b1041956db80134ee04e0",
+            "usage": {
+              "inputTokens": 1283,
+              "outputTokens": 1105
+            },
+            "estimatedCost": {
+              "amount": 0.013616,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:4972eca5b3eefe8a76ef10da3579023e5abb7900406b1041956db80134ee04e0",
+        "cacheFingerprint": "sha256:aab6a21d97ae830fac6fcdc92b622063085d3b948165b503cee26d3002916874"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

@@ -2,13 +2,123 @@
   "code": "2110",
   "type": "BP",
   "titleEs": "Responsabilidades y funciones del Superintendente",
-  "contentTextEs": "La Mesa Directiva desea establecer una relación de trabajo productiva con el Superintendente y asegurar que el trabajo del Superintendente esté enfocado en el aprendizaje y los logros de los estudiantes, así como en el logro de la visión y los objetivos del distrito. La Mesa Directiva también desea proporcionar una base justa para que el Superintendente rinda cuentas. Las responsabilidades del Superintendente están detalladas en la ley, en el contrato del Superintendente y en todas las políticas de la Mesa Directiva y los reglamentos administrativos.\n\nLa Mesa Directiva deberá aclarar las expectativas y los objetivos para el Superintendente al comienzo de cada año de evaluación.\n\nComo director ejecutivo principal del distrito, el Superintendente deberá implementar todas las decisiones de la Mesa Directiva y administrar las operaciones educativas y no educativas de las escuelas. El Superintendente también forma parte del equipo de gobernanza del distrito y tiene responsabilidades para apoyar las operaciones y la toma de decisiones de la Mesa Directiva.\n\nEl Superintendente puede delegar cualquiera de sus responsabilidades y deberes a otro personal del distrito, pero sigue siendo responsable ante la Mesa Directiva en todas las áreas de operación bajo la autoridad del Superintendente.",
+  "contentTextEs": "La Mesa Directiva desea establecer una relación de trabajo productiva y colaborativa con el Superintendente y asegurar que el trabajo del Superintendente se centre en el aprendizaje, el rendimiento académico y el bienestar de los estudiantes, y en el logro de la visión y las metas del distrito. Además, la Mesa Directiva desea proporcionar una base justa para exigir que el Superintendente rinda cuentas. Las responsabilidades del Superintendente se detallan en la ley, en el contrato del Superintendente y en las políticas y los reglamentos administrativos de la Mesa Directiva.\n\nLa Mesa Directiva deberá establecer expectativas y metas para el Superintendente al comienzo de cada año de evaluación.\n\nComo director ejecutivo del distrito, el Superintendente deberá implementar todas las decisiones de la Mesa Directiva y administrar todas las operaciones de instrucción y las que no son de instrucción. Además, el Superintendente forma parte del equipo de gobierno del distrito y tiene responsabilidades de apoyo a las operaciones y la toma de decisiones de la Mesa Directiva.\n\nEl Superintendente puede delegar cualquiera de las responsabilidades y funciones del Superintendente a otro personal del distrito, pero sigue siendo responsable ante la Mesa Directiva de todas las áreas de operación bajo la autoridad del Superintendente.\n\nA más tardar seis meses después del primer día de servicio en el distrito, y al menos una vez cada dos años a partir de entonces, el Superintendente deberá completar una capacitación en ética de acuerdo con Government Code 53234-53235.2.\n\nEl distrito deberá conservar los registros de la capacitación en ética, que son registros públicos sujetos a divulgación conforme a la ley California Public Records Act, durante al menos cinco años después de que el Superintendente haya recibido la capacitación. El distrito deberá publicar en su sitio web instrucciones claras e información de contacto para solicitar estos registros.  (Government Code 53235.2)",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T16:57:44.558Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:47:28.771Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/2110-BP.json",
-    "sourceHash": "94448e4f0542657e4a539afd32f2e6cc36d80a0a09e69ad14de68740e151298b",
+    "sourceHash": "d511319af886a963bf90b773ef804894c73bc71277dfedffdcdf1b7fddf7c313",
+    "cacheFingerprint": "sha256:996c88697040bb4819dbd7c2f33aa2019fdebe449754e6166ba1b19d5d70b0ea",
+    "llmInvocationIds": [
+      "policy-body-2110-bp-chunk-1-7411dde141a1e7a7"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-2110-bp-chunk-1-7411dde141a1e7a7",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:15483dba8b9f8ac0ffbb2e5e31c72ec217f0d7815c17eefebd18523ec7a2845b"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.2110-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:d511319af886a963bf90b773ef804894c73bc71277dfedffdcdf1b7fddf7c313"
+          },
+          {
+            "datasetId": "rcsd.board-policy.2110-bp.translation-chunk-1",
+            "hash": "sha256:d511319af886a963bf90b773ef804894c73bc71277dfedffdcdf1b7fddf7c313"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:47:23.718Z",
+            "completedAt": "2026-12-24T13:47:28.771Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:15483dba8b9f8ac0ffbb2e5e31c72ec217f0d7815c17eefebd18523ec7a2845b"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:d6f351170abc465ee81539ab013dd67247305a51e330660af6f9cd17256cbaaa",
+            "usage": {
+              "inputTokens": 1120,
+              "outputTokens": 832
+            },
+            "estimatedCost": {
+              "amount": 0.01056,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:d6f351170abc465ee81539ab013dd67247305a51e330660af6f9cd17256cbaaa",
+        "cacheFingerprint": "sha256:7411dde141a1e7a75a35083f33e478007c3d352c8073d6ddf48622cccc899987"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

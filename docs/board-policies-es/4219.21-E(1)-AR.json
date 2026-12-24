@@ -1,0 +1,124 @@
+{
+  "code": "4219.21-E(1)",
+  "type": "AR",
+  "titleEs": "Normas profesionales",
+  "contentTextEs": "CÓDIGO DE ÉTICA\n\nEMPLEADOS CLASIFICADOS\n\nLos empleados escolares que están en contacto diario con muchas fases de la labor educativa deben ser personas cuya conducta sea intachable y que crean sinceramente en el avance de la educación y en el mejoramiento de las condiciones de trabajo; por lo tanto, la California School Employees' Association propone este Código de Ética como norma para sus miembros.\n\nCOMO EMPLEADO ESCOLAR:\n\n\tMe sentiré orgulloso de mi vocación a fin de poder dedicar mis mejores esfuerzos a elevar las normas de mi puesto, de modo que pueda merecer una reputación de alta calidad en el servicio, con el fin de que otros puedan seguir mi ejemplo.\n\n\tSeré una persona íntegra, de lenguaje limpio, hábitos personales convenientes y buena condición física.\n\n\tSeré justo en mis críticas y generoso en mis elogios; para mejorar y no destruir.\n\n\tEn todo momento seré cortés en mis relaciones con los estudiantes, padres, maestros y demás personas.\n\n\tSeré una persona con recursos que se adapta fácilmente a distintos tipos de trabajo y a condiciones cambiantes, y que encuentra mejores maneras de hacer las cosas.\n\n\tMe conduciré con un espíritu de ayuda amistosa hacia mis compañeros de trabajo, de modo que no consideraré legítimo ni ético ningún éxito personal que se logre aprovechándose injustamente de otra persona.\n\n\tMe asociaré con empleados de otros distritos con el propósito de dialogar sobre los problemas escolares y cooperar en el mejoramiento de las condiciones de las escuelas públicas.\n\n\tSiempre cumpliré con mis obligaciones como ciudadano para con mi nación, mi estado, mi distrito escolar y mi comunidad, y les brindaré una lealtad inquebrantable.\n\n\tSiempre tendré presente que el propósito de CSEA es promover la eficiencia y elevar las normas de todos los empleados escolares, y que tendré igualmente la obligación de ayudar a todos mis compañeros de trabajo.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:51:17.329Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4219.21-E(1)-AR.json",
+    "sourceHash": "b96b35e8fee2b89128c31169a834782f6bcf303f160fdb05a1d43646a5a245e0",
+    "cacheFingerprint": "sha256:9d4d1f0a0ec56f719b447d61feb133ca50ac300f42919d6b316ffc40fac11afb",
+    "llmInvocationIds": [
+      "policy-body-4219.21-e-1-ar-chunk-1-50f596e64f8d8ffb"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4219.21-e-1-ar-chunk-1-50f596e64f8d8ffb",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:9bcd5dccc08127097a98f12992baa29926b9fb7c65c44ea80e42ff70561bfd43"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4219.21-e-1-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:b96b35e8fee2b89128c31169a834782f6bcf303f160fdb05a1d43646a5a245e0"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4219.21-e-1-ar.translation-chunk-1",
+            "hash": "sha256:b96b35e8fee2b89128c31169a834782f6bcf303f160fdb05a1d43646a5a245e0"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:51:11.750Z",
+            "completedAt": "2026-12-24T13:51:17.329Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:9bcd5dccc08127097a98f12992baa29926b9fb7c65c44ea80e42ff70561bfd43"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:bb6a6d67c1d92caa5ea511a8dfb35d61fc208290e0726254acdabca808785a9c",
+            "usage": {
+              "inputTokens": 1158,
+              "outputTokens": 864
+            },
+            "estimatedCost": {
+              "amount": 0.010956,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:bb6a6d67c1d92caa5ea511a8dfb35d61fc208290e0726254acdabca808785a9c",
+        "cacheFingerprint": "sha256:50f596e64f8d8ffb91dfd437b5aee74bee2434842900684dac0b8652379aea65"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

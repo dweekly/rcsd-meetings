@@ -1,0 +1,124 @@
+{
+  "code": "6181",
+  "type": "BP",
+  "titleEs": "Escuelas alternativas/Programas de elección",
+  "contentTextEs": "La Mesa Directiva desea ofrecer una variedad de programas educativos innovadores para atender las diversas necesidades de aprendizaje e intereses de los estudiantes, fomentar la participación de los estudiantes en las escuelas y mejorar el rendimiento estudiantil. Con este fin, la Mesa Directiva puede establecer y mantener escuelas alternativas o programas de elección.\n\nUna escuela alternativa o un programa de elección del distrito puede diferir del programa educativo tradicional en su énfasis académico, secuencia del plan de estudios, filosofía educativa, estrategia de enseñanza, estructura, entorno, tamaño, horario, población estudiantil a la que se dirige, proceso de toma de decisiones y/u otros componentes. Todas las escuelas alternativas o programas de elección deberán ofrecer a los estudiantes inscritos la oportunidad de adquirir los conocimientos y las habilidades necesarios para lograr los estándares de contenido del distrito en las materias académicas básicas y deberán proporcionar acceso al curso de estudio requerido para la graduación de la escuela preparatoria.\n\nCualquier miembro del personal, padre/madre/tutor de cualquier estudiante u otra persona interesada puede solicitar a la Mesa Directiva que establezca una escuela alternativa o un programa de elección. El Superintendente o la persona designada deberá establecer procedimientos y criterios para revisar las propuestas. Con base en dichos criterios, deberán evaluar todas las propuestas recibidas y presentar su recomendación a la Mesa Directiva para que tome las medidas correspondientes.\n\nSegún sea necesario para brindar flexibilidad a las escuelas alternativas o programas de elección a fin de mejorar el rendimiento de los estudiantes y/o hacer más eficiente su funcionamiento, el Superintendente o la persona designada puede solicitar que el Superintendente de Instrucción Pública exima del cumplimiento de cualquier disposición del Education Code, excepto las disposiciones especificadas en Education Code 58509.\n\nEl Superintendente o la persona designada deberá establecer procesos para asegurar la comunicación entre el personal de las escuelas alternativas o programas de elección y el personal del programa educativo regular, con el fin de compartir información e ideas.\n\nEvaluación del programa\n\nEl Superintendente o la persona designada deberá realizar una evaluación anual de cada escuela alternativa o programa de elección que incluya exámenes de habilidades básicas para los estudiantes participantes y que identifique las variables que puedan haber afectado el rendimiento académico de los estudiantes. El proceso de evaluación deberá incluir las aportaciones de los maestros, padres/tutores y estudiantes de la escuela alternativa o programa de elección. (Education Code 58510)\n\nLos informes de evaluación deberán enviarse al Superintendente de Instrucción Pública a más tardar el 1 de agosto posterior al cierre del año escolar. (Education Code 58510)\n\nAntes de presentar el informe de evaluación al Superintendente de Instrucción Pública, el Superintendente o la persona designada deberá informar los resultados de la evaluación a la Mesa Directiva. La Mesa Directiva deberá revisar la eficacia de la escuela o del programa en el cumplimiento de los objetivos del programa, comparar los datos de rendimiento estudiantil con los de los estudiantes de otras escuelas del distrito, evaluar los cambios en la escuela o el programa a lo largo del tiempo y hacer modificaciones al programa según sea necesario.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:57:28.682Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6181-BP.json",
+    "sourceHash": "769f33017049362d070769c2f4a3f7c2ec743991848a5c5461e1f753d1ba153c",
+    "cacheFingerprint": "sha256:aa904823369747bac01182f26a9d2f425acf3cc96601590ef77a9db311e77a41",
+    "llmInvocationIds": [
+      "policy-body-6181-bp-chunk-1-c3e2d57da9ce633c"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6181-bp-chunk-1-c3e2d57da9ce633c",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:038625b70acdff990906cc343e24e19101c307cfa306ef5b847e344d1fbcad54"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6181-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:769f33017049362d070769c2f4a3f7c2ec743991848a5c5461e1f753d1ba153c"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6181-bp.translation-chunk-1",
+            "hash": "sha256:769f33017049362d070769c2f4a3f7c2ec743991848a5c5461e1f753d1ba153c"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:21.348Z",
+            "completedAt": "2026-12-24T13:57:28.682Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:038625b70acdff990906cc343e24e19101c307cfa306ef5b847e344d1fbcad54"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:98dbc46cf4c533779cbf9ace4078a09d43391b775be63cd2b921ea8cd77aedfc",
+            "usage": {
+              "inputTokens": 1423,
+              "outputTokens": 1328
+            },
+            "estimatedCost": {
+              "amount": 0.016126,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:98dbc46cf4c533779cbf9ace4078a09d43391b775be63cd2b921ea8cd77aedfc",
+        "cacheFingerprint": "sha256:c3e2d57da9ce633c351ac8877980c0f04c148f15fc6df68992b6f6cc75f99da2"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

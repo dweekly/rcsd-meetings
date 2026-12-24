@@ -1,0 +1,124 @@
+{
+  "code": "4217.11",
+  "type": "AR",
+  "titleEs": "Empleo de medio tiempo previo a la jubilación",
+  "contentTextEs": "Cuando la Mesa Directiva haya adoptado el programa de carga de trabajo reducida, cualquier empleado clasificado puede reducir su carga de trabajo de tiempo completo a tiempo parcial de acuerdo con la ley aplicable, los reglamentos del distrito y el contrato de negociación colectiva.\n\nCuando se autorice de esta manera, cualquier empleado clasificado que sea miembro del Public Employees' Retirement System puede reducir su carga de trabajo de tiempo completo a tiempo parcial sin perder los beneficios de jubilación, si se cumplen todas las siguientes condiciones:  (Education Code 45139)\n\n- El empleado deberá haber cumplido 55 años de edad antes de la reducción de la carga de trabajo.\n\n- El empleado deberá haber estado empleado a tiempo completo en un puesto clasificado durante al menos 10 años, de los cuales los cinco años inmediatamente anteriores hayan sido de empleo a tiempo completo.\n\n- Durante el periodo inmediatamente anterior a una solicitud de reducción de la carga de trabajo, el empleado deberá haber estado empleado a tiempo completo en un puesto clasificado por un total de al menos cinco años sin interrupción en el servicio.\n\n- La opción de empleo a tiempo parcial se ejercerá a solicitud del empleado y solo puede revocarse con el consentimiento mutuo del empleado y del distrito.\n\n- Al empleado se le pagará un salario que sea la parte proporcional del salario que estaría ganando si no hubiera elegido ejercer la opción de empleo a tiempo parcial.\n\n- El empleado conservará todos los demás derechos y beneficios por los cuales haga los pagos que se requerirían si permaneciera en un empleo a tiempo completo. El empleado recibirá los beneficios de salud de la misma manera que un empleado clasificado a tiempo completo.\n\n- El empleo mínimo a tiempo parcial será el equivalente a la mitad del número de horas de servicio que requería el contrato del empleado durante su último año de servicio en un puesto clasificado a tiempo completo.\n\n- El periodo de empleo a tiempo parcial no excederá de cinco años.\n\n- El periodo de empleo a tiempo parcial no se extenderá más allá del final del año escolar durante el cual el empleado cumpla 70 años de edad.\n\nAntes de la reducción de la carga de trabajo de un empleado, el Superintendente o la persona designada verificará que el empleado cumpla con los requisitos para el programa de carga de trabajo reducida.  (Government Code 20905)\n\nEl Superintendente o la persona designada mantendrá los registros necesarios para identificar por separado a cada empleado que participe en el programa de carga de trabajo reducida.  (Government Code 20905)\n\nEl distrito puede permitir que cualquier empleado clasificado que no reúna los requisitos para la reducción de la carga de trabajo conforme a Education Code 45139 reduzca su carga de trabajo de tiempo completo a tiempo parcial después de determinar que esto es en el mejor interés del distrito.  En cualquier caso de este tipo, la Mesa Directiva especificará los términos y condiciones bajo los cuales se llevará a cabo la reducción de la carga de trabajo.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:50:59.243Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4217.11-AR.json",
+    "sourceHash": "10f9f7cac73805ef747ed1615c56a7ff521236df7bf4d2b327b069ec86f39e13",
+    "cacheFingerprint": "sha256:e054f68a7c8a8d189dfb822e981074f8428dffcaded5c69016aa0c74355c22a7",
+    "llmInvocationIds": [
+      "policy-body-4217.11-ar-chunk-1-a24fa8069802ee31"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4217.11-ar-chunk-1-a24fa8069802ee31",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:48facef54b9ec06c5d5f0df3e544b2ea4e276a85e35eb231c66896b394e995e1"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4217.11-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:10f9f7cac73805ef747ed1615c56a7ff521236df7bf4d2b327b069ec86f39e13"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4217.11-ar.translation-chunk-1",
+            "hash": "sha256:10f9f7cac73805ef747ed1615c56a7ff521236df7bf4d2b327b069ec86f39e13"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:50:52.877Z",
+            "completedAt": "2026-12-24T13:50:59.242Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:48facef54b9ec06c5d5f0df3e544b2ea4e276a85e35eb231c66896b394e995e1"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:5891d1623dd810cd58d9fa038e86264fbd655644fadd2d60ef98b57550710b19",
+            "usage": {
+              "inputTokens": 1357,
+              "outputTokens": 1163
+            },
+            "estimatedCost": {
+              "amount": 0.014344,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:5891d1623dd810cd58d9fa038e86264fbd655644fadd2d60ef98b57550710b19",
+        "cacheFingerprint": "sha256:a24fa8069802ee31be02fc572a682f3e2674dfc2e71740b0cec3089bd9377b25"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

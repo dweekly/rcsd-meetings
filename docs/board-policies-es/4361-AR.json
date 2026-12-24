@@ -1,0 +1,124 @@
+{
+  "code": "4361",
+  "type": "AR",
+  "titleEs": "Licencias",
+  "contentTextEs": "No presentarse a trabajar después de un permiso de ausencia\n\nEl distrito podrá dar por terminado el empleo de un empleado certificado que haya estado de permiso de ausencia durante 20 o más días hábiles consecutivos después del 30 de abril del año escolar anterior si se dan todas las siguientes circunstancias:  (Education Code 44842)\n\n- El empleado no se presenta a trabajar, sin causa justificada, al comienzo del año escolar después de haber notificado a la Mesa Directiva su intención de continuar prestando servicios en el distrito conforme a Education Code 44842\n\n- El distrito había notificado específicamente al empleado, con al menos cinco días de anticipación, la hora y el lugar en que debía presentarse a trabajar\n\n- El empleado continúa ausente del trabajo durante 20 días hábiles consecutivos, contados a partir de la fecha en que debía presentarse a trabajar.\n\n- El empleado no solicitó o no se le concedió un permiso de ausencia autorizado por la Mesa Directiva\n\nUso de permisos por parte de empleados clasificados\n\nUn empleado clasificado puede interrumpir o dar por terminado un permiso de vacaciones para comenzar otro tipo de permiso con goce de sueldo sin regresar al servicio activo, siempre y cuando el empleado dé aviso adecuado y proporcione información pertinente que respalde el motivo de dicha interrupción o terminación.  (Education Code 45200)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:53:21.317Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4361-AR.json",
+    "sourceHash": "c0069977966adf9afbc9a80d8ba7e796a3c311663fe093b99c67c371acbba9e9",
+    "cacheFingerprint": "sha256:f40fb9092c5ada09569aa29ba089704d5ec824472b4f5b8e1c09e694b763d5f2",
+    "llmInvocationIds": [
+      "policy-body-4361-ar-chunk-1-15a9cd8ce751ff9a"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4361-ar-chunk-1-15a9cd8ce751ff9a",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:871e36f4f46740ad3f8ebf2c22ca7c51dfa1009f4468d8f2da35b376f7c14cce"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4361-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:c0069977966adf9afbc9a80d8ba7e796a3c311663fe093b99c67c371acbba9e9"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4361-ar.translation-chunk-1",
+            "hash": "sha256:c0069977966adf9afbc9a80d8ba7e796a3c311663fe093b99c67c371acbba9e9"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:53:17.637Z",
+            "completedAt": "2026-12-24T13:53:21.317Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:871e36f4f46740ad3f8ebf2c22ca7c51dfa1009f4468d8f2da35b376f7c14cce"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:9090b83ea595d35edf10f75b99fe6b346cc49180f814e8c37a3fc7e112e843fc",
+            "usage": {
+              "inputTokens": 961,
+              "outputTokens": 552
+            },
+            "estimatedCost": {
+              "amount": 0.007442,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:9090b83ea595d35edf10f75b99fe6b346cc49180f814e8c37a3fc7e112e843fc",
+        "cacheFingerprint": "sha256:15a9cd8ce751ff9a5658d4ea17df594f77bc64acc9c0baf5b78a136ddd400f2d"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

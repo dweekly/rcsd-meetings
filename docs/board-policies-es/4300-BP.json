@@ -2,13 +2,123 @@
   "code": "4300",
   "type": "BP",
   "titleEs": "Personal administrativo y de supervisión",
-  "contentTextEs": "La Mesa Directiva de Educación reconoce que una gestión eficaz es fundamental para el éxito de los estudiantes y los programas del distrito. Se espera que el personal directivo demuestre iniciativa y buen juicio en el desarrollo, la implementación y la supervisión de los programas del distrito. Los supervisores deberán promover la productividad, el desarrollo profesional y el trabajo en equipo del personal del distrito.\n\nLa Mesa Directiva adoptará políticas relacionadas con el personal administrativo y de supervisión en la medida en que sean necesarias para cumplir con la ley y para describir las condiciones de empleo dentro del distrito.\n\nLa Mesa Directiva podrá, mediante resolución, crear o eliminar cualquiera o todos los puestos de la alta dirección del servicio clasificado. Todo empleado que ocupe un puesto de alta dirección que sea eliminado por acción de la Mesa Directiva pasará a ser miembro del servicio clasificado o certificado en un puesto clasificado o certificado dentro del distrito al que tendría derecho si no hubiera ocupado un puesto de alta dirección. (Education Code 45104.5)",
+  "contentTextEs": "La Mesa Directiva cree que una administración eficaz es vital para el éxito del distrito y de sus metas educativas. La Mesa Directiva reconoce la importancia de la iniciativa y el buen juicio en el desarrollo, la implementación y la supervisión de los programas y las operaciones del distrito, y anima al personal directivo a apoyar la productividad, el crecimiento profesional y el trabajo en equipo entre los empleados. Además, la Mesa Directiva reconoce que el personal administrativo y de supervisión se beneficia del desarrollo profesional para cumplir con las expectativas de su puesto, y puede ofrecer o exigir un desarrollo profesional acorde con las prioridades del distrito, las necesidades operativas y los acuerdos aplicables, de modo que los empleados puedan mejorar sus habilidades y buscar la excelencia.\n\nEl Superintendente o la persona designada deberá informar anualmente a la Mesa Directiva sobre el número de puestos certificados/clasificados / de supervisión de los últimos tres años.\n\nCon excepción del Superintendente, quien es contratado por la Mesa Directiva según se especifica en la Política de la Mesa Directiva 2120 - Reclutamiento y selección del Superintendente, el Superintendente o la persona designada deberá seleccionar y recomendar candidatos calificados para los puestos administrativos y de supervisión de acuerdo con los requisitos del puesto y las necesidades del distrito, y la Mesa Directiva deberá ratificar y aprobar los nombramientos de acuerdo con la ley y la política de la Mesa Directiva.\n\nEl Superintendente o la persona designada deberá definir y comunicar las funciones, las responsabilidades y las expectativas de cada puesto administrativo y de supervisión.\n\nCada empleado administrativo y de supervisión será responsable de cumplir con las funciones asignadas de acuerdo con la descripción del puesto correspondiente y será evaluado de acuerdo con la ley, las políticas de la Mesa Directiva y los reglamentos administrativos, según corresponda.\n\nLa Mesa Directiva puede, mediante una resolución y de acuerdo con la ley aplicable, designar puestos como de alta gerencia del servicio clasificado, y puede, mediante una resolución, establecer o eliminar cualquiera de dichos puestos. Un empleado que ocupe un puesto de alta gerencia eliminado por acción de la Mesa Directiva pasará a ser miembro del servicio clasificado o certificado en un puesto al que el empleado tendría derecho de otro modo si no hubiera estado en un puesto de alta gerencia.  (Education Code 45104.5)\n\nEl Superintendente o la persona designada puede ofrecer oportunidades de desarrollo profesional a los empleados administrativos y de supervisión con el propósito de mejorar continuamente los conocimientos y las habilidades relacionados con el puesto del empleado.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:10:51.957Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:52:03.811Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/4300-BP.json",
-    "sourceHash": "9d723631b52aace2aa6a010b6b954404cf047630c5926a623e0fb602b23e387a",
+    "sourceHash": "5a39ee6de37ad7152f19a9536461c258a8728f768e7db6eb75e935505e57ed20",
+    "cacheFingerprint": "sha256:7a8429407a118bf5925f30138e21399dd2ed753abf11eeafdb88ef46fd71867b",
+    "llmInvocationIds": [
+      "policy-body-4300-bp-chunk-1-aeb5e7ede006968a"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4300-bp-chunk-1-aeb5e7ede006968a",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:7429f8da95209eb95eaea79a7cb53e0f1898bca65d0cc12f21f1cde60fed4695"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4300-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:5a39ee6de37ad7152f19a9536461c258a8728f768e7db6eb75e935505e57ed20"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4300-bp.translation-chunk-1",
+            "hash": "sha256:5a39ee6de37ad7152f19a9536461c258a8728f768e7db6eb75e935505e57ed20"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:51:57.494Z",
+            "completedAt": "2026-12-24T13:52:03.811Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:7429f8da95209eb95eaea79a7cb53e0f1898bca65d0cc12f21f1cde60fed4695"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:d611841ef62fef3c4d1a7ce6a69cf203d68f7da44c775b8204d73061929f75b6",
+            "usage": {
+              "inputTokens": 1298,
+              "outputTokens": 1107
+            },
+            "estimatedCost": {
+              "amount": 0.013666,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:d611841ef62fef3c4d1a7ce6a69cf203d68f7da44c775b8204d73061929f75b6",
+        "cacheFingerprint": "sha256:aeb5e7ede006968a179d316a8017cf30507224f6a07091db773b38b66eb212f5"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

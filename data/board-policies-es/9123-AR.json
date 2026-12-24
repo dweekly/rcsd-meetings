@@ -2,13 +2,123 @@
   "code": "9123",
   "type": "AR",
   "titleEs": "Secretario de actas",
-  "contentTextEs": "En la reunión de organización anual, la Mesa Directiva de Educación elegirá un secretario de entre sus propios miembros. (Education Code 35143)\n\nLas funciones del secretario serán:\n\n- Certificar o dar fe de las acciones tomadas por la Mesa Directiva cuando sea requerido\n\n- Mantener los demás registros o informes exigidos por la ley\n\n- Revisar el borrador de las actas antes de publicarlas en las notas de la reunión\n\n- Firmar las actas de las reuniones de la Mesa Directiva después de su aprobación\n\n- Firmar documentos en nombre del distrito según las instrucciones de la Mesa Directiva\n\n- Actuar como presidente en ausencia del presidente y vicepresidente\n\n- Realizar cualquier otra función asignada por la Mesa Directiva",
+  "contentTextEs": "La Mesa Directiva asignará a un secretario de entre sus propios miembros en la reunión organizativa anual.  (Education Code 35143)\n\nLos deberes del secretario serán:\n\n- Certificar o dar fe de las medidas tomadas por la Mesa Directiva cuando se requiera\n\n- Mantener los demás registros o informes que exija la ley\n\n- Revisar el borrador de las actas antes de publicarlas en las notas de la reunión\n\n- Firmar las actas de las reuniones de la Mesa Directiva después de su aprobación\n\n- Firmar documentos en nombre del distrito según lo indique la Mesa Directiva\n\n- Presidir en ausencia del presidente y del vicepresidente\n\n-  Notificar a los miembros de la Mesa Directiva y a los miembros electos la fecha y la hora de la reunión organizativa anual\n\n- Desempeñar cualquier otro deber que le asigne la Mesa Directiva",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:32:06.653Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:57:48.451Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/9123-AR.json",
-    "sourceHash": "3cfb0016c37b4121e3b697a6e19dad56cdb1b8a65b76e262a7f25f117947b704",
+    "sourceHash": "00df77e166a40853326741d10954f2e1122de476d9135dafda7d522e87ae935e",
+    "cacheFingerprint": "sha256:86f23f0a5011a2895d644b0a2de5c670fcaef9dd8af27ebe873ef8b2c57fb668",
+    "llmInvocationIds": [
+      "policy-body-9123-ar-chunk-1-8cb8bba4100539aa"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-9123-ar-chunk-1-8cb8bba4100539aa",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:20681fde51bca6ff2c48720b8899eb69f99b809f578e099246c09639376d9ef2"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.9123-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:00df77e166a40853326741d10954f2e1122de476d9135dafda7d522e87ae935e"
+          },
+          {
+            "datasetId": "rcsd.board-policy.9123-ar.translation-chunk-1",
+            "hash": "sha256:00df77e166a40853326741d10954f2e1122de476d9135dafda7d522e87ae935e"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:46.107Z",
+            "completedAt": "2026-12-24T13:57:48.451Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:20681fde51bca6ff2c48720b8899eb69f99b809f578e099246c09639376d9ef2"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:52eed4666d44f9c781805043ae5feb2c7d3605cec6980282fc1b9384b15b7adf",
+            "usage": {
+              "inputTokens": 842,
+              "outputTokens": 317
+            },
+            "estimatedCost": {
+              "amount": 0.004854,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:52eed4666d44f9c781805043ae5feb2c7d3605cec6980282fc1b9384b15b7adf",
+        "cacheFingerprint": "sha256:8cb8bba4100539aa2e24454290453d5707be3615517fc3c354708683d57b14bd"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }
