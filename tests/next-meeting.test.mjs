@@ -78,7 +78,7 @@ function showAt(iso) {
     return { dataset: { date }, hidden: i > 0, parentNode: banner, el, querySelectorAll: () => [el] };
   });
   class FixedDate extends Date { constructor() { super(iso); } }
-  vm.runInNewContext(nextMeetingScript().replace(/<\/?script>/g, ''),
+  vm.runInNewContext(nextMeetingScript().slice('<script>'.length, -'</script>'.length),
     { document: { querySelectorAll: () => panels }, Date: FixedDate });
   return { shown: panels.filter((p) => !p.hidden).map((p) => p.dataset.date), labels: panels.map((p) => p.el.textContent), banner };
 }
