@@ -49,6 +49,27 @@ export function unverifiedState(id, prior, probedAt) {
   };
 }
 
+/**
+ * A person can open a blocked page in a normal browser and record what it says in
+ * data/manual-fact-checks.json. That counts for as long as the grace period does:
+ * past it, the fact is as unverified as if nobody had looked.
+ *
+ * @param {object} b        a lastRun.blocked entry
+ * @param {object[]} checks `checks` from data/manual-fact-checks.json
+ * @param {number} now      epoch milliseconds
+ * @returns {object|null}   the newest check of the same page still in force
+ */
+export function currentManualCheck(b, checks, now) {
+  return checks
+    .filter((c) => {
+      const at = Date.parse(c.checkedAt);
+      // An unparseable or future date must not count: it would never expire.
+      return c.id === b.id && c.source === b.source && at <= now
+        && now - at <= BLOCKED_GRACE_DAYS * 24 * 60 * 60 * 1000;
+    })
+    .sort((x, y) => Date.parse(y.checkedAt) - Date.parse(x.checkedAt))[0] ?? null;
+}
+
 /** This run's lastRun.blocked entry for one source. */
 export function blockedEntry(id, source, prior, probedAt) {
   return { id, source, ...unverifiedState(id, prior, probedAt) };
