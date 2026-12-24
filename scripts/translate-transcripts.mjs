@@ -25,18 +25,15 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { execFileSync } from 'child_process';
-import { createHash } from 'crypto';
+import { sourceHash } from './lib/transcript-speakers.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 const SLIM_DIR = resolve(ROOT, 'artifacts/transcripts-slim');
 
-// Identity of the translation *input*: the EN utterance texts. Stored in each
-// ES file as _sourceHash so a changed EN transcript invalidates its
+// sourceHash identifies the translation *input* (the EN utterance texts). Stored
+// in each ES file as _sourceHash so a changed EN transcript invalidates its
 // translation; ES files without the field (pre-July-2026) count as stale.
-function sourceHash(en) {
-  return createHash('sha256').update(JSON.stringify((en.utterances || []).map(u => u.text))).digest('hex').slice(0, 16);
-}
 
 const args = process.argv.slice(2);
 const force = args.includes('--force');
