@@ -128,6 +128,11 @@ function loadFormalAgenda(date) {
 // Sorted newest-first.
 const OFFICER_ROTATIONS = [
   {
+    afterDate: '2026-12-16',
+    president: 'Cecilia I. Márquez', vp: 'Jennifer Ng Kwing King', clerk: 'David Li',
+    members: ['Mike Wells', 'David Weekly'],
+  },
+  {
     afterDate: '2025-12-17',
     president: 'David Weekly', vp: 'Cecilia I. Márquez', clerk: 'Jennifer Ng Kwing King',
     members: ['David Li', 'Mike Wells'],
