@@ -1,0 +1,124 @@
+{
+  "code": "1321",
+  "type": "AR",
+  "titleEs": "Solicitud de fondos a estudiantes y por parte de estudiantes",
+  "contentTextEs": "El Superintendente o su designado deberá aprobar todas las actividades de recaudación de fondos al menos 15 días antes de la actividad.  Si el evento implica un contrato con un proveedor comercial, el Superintendente o su designado deberá revisar el contrato.\n\nPara reducir al mínimo las interrupciones al programa educativo, el personal deberá limitar las actividades de recaudación de fondos a los períodos apropiados que designe el director de la escuela.\n\nNo se requerirá que ningún estudiante recaude una cantidad específica de dinero para poder participar en una actividad patrocinada por una organización relacionada con la escuela.\n\nSe espera que los estudiantes que participen en actividades de recaudación de fondos en nombre de la escuela o para proyectos relacionados con la escuela sean corteses y respetuosos con todas las personas y negocios.\n\nVentas de puerta en puerta\n\nLos estudiantes menores de 16 años pueden participar en ventas de puerta en puerta de suscripciones a periódicos o revistas, dulces, galletas, flores u otra mercancía solamente bajo las siguientes condiciones: \n\n- Los estudiantes deberán trabajar en parejas, como equipo, en el mismo lado de la calle o en lados opuestos.  (8 CCR 11706)\n\n- Los estudiantes deberán ser supervisados por un adulto, con un adulto por cada grupo de 10 estudiantes o menos.  (8 CCR 11706)\n\n- Los estudiantes deben estar al alcance de la vista o del oído del adulto que los supervisa al menos una vez cada 15 minutos.  (8 CCR 11706)\n\n- Los estudiantes deberán ser regresados a sus respectivos hogares o lugares de reunión después del trabajo de cada día.  (8 CCR 11706)\n\n- Los estudiantes no deberán realizar ventas de puerta en puerta después del anochecer. \n\n- Los estudiantes no deberán trabajar fuera de su vecindario inmediato.\n\n- Los estudiantes de los grados PreK - 5 no deberán participar en ningún tipo de ventas o solicitudes de puerta en puerta.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:47:24.419Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/1321-AR.json",
+    "sourceHash": "278e5d259bb2f2027031e3f13b79a01a0cd3123ce1a7a21518d6aa050854b62b",
+    "cacheFingerprint": "sha256:c0b965db56aeed25e17301b8d6d305fcb96ecb42c9f14f75c1c51e1620452ea8",
+    "llmInvocationIds": [
+      "policy-body-1321-ar-chunk-1-d96575d78adb4691"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-1321-ar-chunk-1-d96575d78adb4691",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:4eb20cdc3e915dd58f4b19f39f0e8a136d98d0d2b0c8467d24e3a251985182a0"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.1321-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:278e5d259bb2f2027031e3f13b79a01a0cd3123ce1a7a21518d6aa050854b62b"
+          },
+          {
+            "datasetId": "rcsd.board-policy.1321-ar.translation-chunk-1",
+            "hash": "sha256:278e5d259bb2f2027031e3f13b79a01a0cd3123ce1a7a21518d6aa050854b62b"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:47:19.828Z",
+            "completedAt": "2026-12-24T13:47:24.418Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:4eb20cdc3e915dd58f4b19f39f0e8a136d98d0d2b0c8467d24e3a251985182a0"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:0a0fb5a6a3eab2ff859efdad1e4329c7ca8efcfb8a86961af792dc52a0c981a4",
+            "usage": {
+              "inputTokens": 1127,
+              "outputTokens": 737
+            },
+            "estimatedCost": {
+              "amount": 0.009624,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:0a0fb5a6a3eab2ff859efdad1e4329c7ca8efcfb8a86961af792dc52a0c981a4",
+        "cacheFingerprint": "sha256:d96575d78adb46912577d3c53b89d172d79a52b786c49accf7f4263015a62c6e"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

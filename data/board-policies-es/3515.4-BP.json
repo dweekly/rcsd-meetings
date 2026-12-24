@@ -2,13 +2,123 @@
   "code": "3515.4",
   "type": "BP",
   "titleEs": "Recuperación por pérdida o daño de propiedad",
-  "contentTextEs": "La Mesa Directiva buscará el reembolso de daños y recompensas de cualquier individuo o del padre/madre o tutor con custodia de cualquier menor que cometa cualquier acto de robo o vandalismo.\n\nRecompensas\n\nSi las autoridades encargadas del cumplimiento de la ley no pueden determinar la responsabilidad por el robo o vandalismo, la Mesa Directiva podrá autorizar una recompensa en cualquier monto que considere apropiado por información que conduzca a la identificación y aprehensión del culpable.\n\nUna recompensa se pagará únicamente cuando la culpabilidad de la persona responsable del delito haya sido establecida mediante una condena penal u otros procedimientos judiciales apropiados.",
+  "contentTextEs": "La Mesa Directiva desea crear un ambiente de aprendizaje seguro y protegido y reducir al mínimo los actos de vandalismo y los daños a la propiedad escolar. Cuando la propiedad del distrito sufra daños debido a la mala conducta intencional de un estudiante u otra persona, el Superintendente o su designado puede solicitar el reembolso de los daños, dentro de los límites especificados en la ley, al padre/madre/tutor de un menor o a cualquier otra persona responsable.\n\nEl distrito puede cobrar la deuda que un estudiante o exalumno tenga como resultado de vandalismo, o para cubrir el costo de reemplazo de los libros, materiales o bienes del distrito prestados a un estudiante que este no devuelva o que hayan sido cortados, desfigurados o dañados de otra manera intencionalmente. Sin embargo, el Superintendente o su designado no cobrará la deuda por dichos daños cuando hayan sido causados por un estudiante o exalumno que se encuentre sin hogar o que sea un niño o joven en hogar de crianza (foster).  (Education Code 48904, 49014)\n\nRecompensas\n\nLa Mesa Directiva puede ofrecer y pagar una recompensa por información que conduzca a determinar la identidad y lograr la aprehensión de cualquier persona que intencionalmente dañe o destruya cualquier propiedad del distrito.  (Government Code 53069.5)\n\nLa Mesa Directiva autoriza al Superintendente o su designado a ofrecer una recompensa por cualquier cantidad que se considere apropiada, sin exceder $2,500. Una recompensa de más de $2,500 deberá ser autorizada por adelantado por la Mesa Directiva.\n\nEl Superintendente o su designado desembolsará la recompensa cuando la culpabilidad de la persona responsable del acto haya quedado establecida mediante una condena penal u otro procedimiento judicial apropiado. Si más de una persona proporciona información, la recompensa se dividirá entre ellas según corresponda.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:02:04.429Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:48:14.195Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/3515.4-BP.json",
-    "sourceHash": "3502a06b1043f74d6d9c5e263922086f077f3b67210e5590f8a485682edc00fc",
+    "sourceHash": "16a17ed6758ae4bc32a7b3e494663dc23db345f734aa31246525abe57928dfe7",
+    "cacheFingerprint": "sha256:091a51ece866a18e34b0683ca275364c65096d4726a1881503e94f50bf3cc3da",
+    "llmInvocationIds": [
+      "policy-body-3515.4-bp-chunk-1-1e42b807d5d36857"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-3515.4-bp-chunk-1-1e42b807d5d36857",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:aa4a65e050dcbd2a48e3da8d828d0b37919311535308b6da9a1a347ce964b257"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.3515.4-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:16a17ed6758ae4bc32a7b3e494663dc23db345f734aa31246525abe57928dfe7"
+          },
+          {
+            "datasetId": "rcsd.board-policy.3515.4-bp.translation-chunk-1",
+            "hash": "sha256:16a17ed6758ae4bc32a7b3e494663dc23db345f734aa31246525abe57928dfe7"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:48:09.831Z",
+            "completedAt": "2026-12-24T13:48:14.195Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:aa4a65e050dcbd2a48e3da8d828d0b37919311535308b6da9a1a347ce964b257"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:387ae0c1668ab085287e98d62fd369575da0c4c55dd6769d212c26f650792b51",
+            "usage": {
+              "inputTokens": 1095,
+              "outputTokens": 708
+            },
+            "estimatedCost": {
+              "amount": 0.00927,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:387ae0c1668ab085287e98d62fd369575da0c4c55dd6769d212c26f650792b51",
+        "cacheFingerprint": "sha256:1e42b807d5d368577297e596311de3ea84173940d2cfcbefb0b62fe3cff42b22"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

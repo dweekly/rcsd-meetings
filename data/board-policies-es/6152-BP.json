@@ -2,13 +2,123 @@
   "code": "6152",
   "type": "BP",
   "titleEs": "Asignación de grupo",
-  "contentTextEs": "La Mesa Directiva considera que los estudiantes deben ser asignados a clases y/o agrupados de una manera que proporcione el ambiente de aprendizaje más efectivo para todos los estudiantes.\n\nAl asignar estudiantes a clases específicas, el director o su designado puede considerar los siguientes criterios:\n\n- Recomendación del personal, incluyendo, entre otras, las recomendaciones de maestros y consejeros\n\n- Habilidades y estilo de manejo del salón de clase de los maestros individuales\n\n- Nivel de habilidad del estudiante según lo indicado por los datos de rendimiento y evaluaciones\n\n- Balance de estudiantes con rendimiento académico alto, medio y bajo\n\n- Intereses, preparación, comportamiento y motivación del estudiante\n\n- Proporciones de estudiantes por maestro y, si corresponde, consideraciones para la reducción del tamaño de la clase\n\nEl director o su designado puede aceptar de los padres/tutores cualquier información que sea útil para tomar decisiones de colocación. Sin embargo, al padre/tutor que proporcione dicha información se le informará que la solicitud de un maestro específico será uno de los muchos factores que pueden tomarse en cuenta al determinar la colocación de su hijo/a. Los padres con inquietudes adicionales pueden seguir los procedimientos de quejas del distrito.\n\nDurante el año escolar, el director o su designado puede realizar los ajustes en la colocación de clases que considere beneficiosos para el estudiante o el programa educativo.",
+  "contentTextEs": "La Mesa Directiva cree que los estudiantes deben ser asignados a las clases y/o agrupados de una manera que proporcione el ambiente de aprendizaje más eficaz para todos los estudiantes.\n\nAl asignar estudiantes a cursos y clases específicos, el director o la persona designada puede considerar los siguientes criterios según sean apropiados para el grado escolar y el curso:\n\n- Recomendación del personal, lo que incluye, entre otras, las recomendaciones de maestros y consejeros\n\n- Las habilidades y el estilo de manejo del salón de clases de cada maestro\n\n- El nivel de habilidad del estudiante según lo indiquen múltiples medidas académicas objetivas, tales como los resultados de las evaluaciones estudiantiles, el promedio de calificaciones y las calificaciones en los cursos que son requisitos previos\n\n- El equilibrio entre estudiantes de rendimiento académico alto, medio y bajo\n\n- Los intereses, la preparación, el comportamiento y la motivación del estudiante\n\n- La proporción de estudiantes por maestro y, si corresponde, las consideraciones sobre la reducción del tamaño de las clases\n\nEl director o la persona designada puede aceptar de los padres/tutores cualquier información que sea útil para tomar decisiones de colocación. Sin embargo, se le informará al padre/tutor que proporcione dicha información que una solicitud de un maestro específico será uno de muchos factores que pueden tomarse en cuenta al determinar la colocación de su hijo/a.\n\nDurante el año escolar, el director o la persona designada puede hacer cualquier ajuste en la colocación en clases que considere beneficioso para el estudiante o para el programa educativo.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:25:56.936Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:16.689Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/6152-BP.json",
-    "sourceHash": "06d15f7fcf797c9a473ad1f840ee4a8c4018f68eee264af791472cb0d771b360",
+    "sourceHash": "cc8381535e50351d70be5bac14b72699bda3f772383451c6a1691fbb748ea3f8",
+    "cacheFingerprint": "sha256:83b76cd0255d2e636070bc33a0757922869a991b227e41702d34fb3d3525002b",
+    "llmInvocationIds": [
+      "policy-body-6152-bp-chunk-1-48da2a99ebe3207a"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6152-bp-chunk-1-48da2a99ebe3207a",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:e3304aea13ca32832dc5e430250d60e500e6862e4520a5989f237d564620ec95"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6152-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:cc8381535e50351d70be5bac14b72699bda3f772383451c6a1691fbb748ea3f8"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6152-bp.translation-chunk-1",
+            "hash": "sha256:cc8381535e50351d70be5bac14b72699bda3f772383451c6a1691fbb748ea3f8"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:56:13.103Z",
+            "completedAt": "2026-12-24T13:56:16.689Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:e3304aea13ca32832dc5e430250d60e500e6862e4520a5989f237d564620ec95"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:b32dd207b1544d189098778ccb6d93b56632579fe1bb2be77fc867df3d5f36c8",
+            "usage": {
+              "inputTokens": 982,
+              "outputTokens": 587
+            },
+            "estimatedCost": {
+              "amount": 0.007834,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:b32dd207b1544d189098778ccb6d93b56632579fe1bb2be77fc867df3d5f36c8",
+        "cacheFingerprint": "sha256:48da2a99ebe3207a94d3e2b60efafd8d1c174d448b47de0772125aa6ca47b9b4"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

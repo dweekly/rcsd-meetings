@@ -1,0 +1,124 @@
+{
+  "code": "5112.3",
+  "type": "AR",
+  "titleEs": "Permiso de ausencia del estudiante",
+  "contentTextEs": "Previa solicitud, el Superintendente o la persona designada puede conceder a un estudiante un permiso de ausencia de la escuela con el propósito de realizar viajes, estudios, capacitación o trabajo supervisados. Para ser elegible para dicho permiso, el estudiante deberá, al momento en que comience el permiso de ausencia, tener por lo menos 15 años de edad o, si está inscrito en clases de educación de continuación o exento de las clases de educación de continuación conforme a Education Code 48410, tener de 16 a 18 años de edad. (Education Code 48232, 48416)\n\nSe deberá celebrar un acuerdo por escrito firmado por el padre/madre/tutor del estudiante, el director o la persona designada de la escuela a la que el estudiante asistiría de otro modo, un maestro de clase que conozca el progreso académico del estudiante, y el supervisor de bienestar infantil y asistencia escolar del distrito. En el caso de un estudiante de educación de continuación, el estudiante también deberá firmar el acuerdo por escrito. El acuerdo deberá incluir: (Education Code 48232, 48416)\n\n- El propósito del permiso\n\n- La duración del permiso\n\n- Disposición para una reunión o contacto entre el estudiante y un funcionario escolar designado al menos una vez al mes mientras el estudiante esté de permiso\n\n- Una declaración de que el permiso es con el propósito de realizar viajes, estudios, capacitación o trabajo supervisados que no están disponibles para el estudiante mediante otra opción educativa\n\nLa duración del permiso puede ser de hasta un semestre, o de hasta dos semestres para un estudiante de educación de continuación. El permiso puede extenderse por un semestre adicional con la aprobación de todas las partes del acuerdo por escrito y de la junta local de revisión de asistencia escolar. No se puede tomar ningún permiso de ausencia que continúe más allá del final del año escolar en el que se toma el permiso. (Education Code 48232, 48416)\n\nSe deberá permitir que el estudiante regrese a la escuela en cualquier momento y no se le deberá impedir completar sus requisitos académicos en un período de tiempo igual al de sus compañeros de clase que no tomaron un permiso, más un período de tiempo igual al del permiso de ausencia. Si el estudiante se vuelve a inscribir en un momento que no sea el comienzo de un semestre, la escuela no estará obligada a ofrecer sesiones de recuperación por las clases perdidas. (Education Code 48232, 48416)\n\nSi el estudiante no se comunica con el funcionario escolar designado según lo requiere el acuerdo por escrito, el permiso quedará anulado. El acuerdo también puede ser anulado por causa justificada en cualquier momento por cualquiera de las partes del acuerdo. (Education Code 48232, 48416)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:53:53.971Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/5112.3-AR.json",
+    "sourceHash": "00a4fa1bca5bc27a6c707a67b1abf3a5aa53a8aff13f8247cb84e4ea6e7bf894",
+    "cacheFingerprint": "sha256:0b8ac6a05a0fd4d4fcd1ad8e88c8910b74e0fd59267aa2b217dba2d54e783ebb",
+    "llmInvocationIds": [
+      "policy-body-5112.3-ar-chunk-1-a2510da2f57af5d3"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5112.3-ar-chunk-1-a2510da2f57af5d3",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:975061b0c480d74e1b3ee7ebdba3be4be7d7e36a9c0a1c303b406355720e3e7f"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5112.3-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:00a4fa1bca5bc27a6c707a67b1abf3a5aa53a8aff13f8247cb84e4ea6e7bf894"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5112.3-ar.translation-chunk-1",
+            "hash": "sha256:00a4fa1bca5bc27a6c707a67b1abf3a5aa53a8aff13f8247cb84e4ea6e7bf894"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:53:48.315Z",
+            "completedAt": "2026-12-24T13:53:53.971Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:975061b0c480d74e1b3ee7ebdba3be4be7d7e36a9c0a1c303b406355720e3e7f"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:eda17434af91654bdc48fc13e5598c6be4cdcf3275bc7819dcb1c532d3c7e3d8",
+            "usage": {
+              "inputTokens": 1301,
+              "outputTokens": 991
+            },
+            "estimatedCost": {
+              "amount": 0.012512,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:eda17434af91654bdc48fc13e5598c6be4cdcf3275bc7819dcb1c532d3c7e3d8",
+        "cacheFingerprint": "sha256:a2510da2f57af5d3b45b11aa03fc292b642c542662d463bfe9983b147f2dba40"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

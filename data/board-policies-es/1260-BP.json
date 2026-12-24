@@ -2,13 +2,123 @@
   "code": "1260",
   "type": "BP",
   "titleEs": "Fundación educativa",
-  "contentTextEs": "La Mesa Directiva reconoce la importancia del apoyo de la comunidad a los programas del distrito, incluidas las contribuciones económicas voluntarias, para ayudar al distrito a alcanzar sus metas de aprendizaje estudiantil.\n\nLa Mesa Directiva designa al Superintendente para trabajar de manera cooperativa con la fundación educativa en la determinación de los propósitos para los cuales se pueden utilizar los fondos, con el fin de atender las necesidades cambiantes del distrito y sus estudiantes. La Mesa Directiva reconoce que una fundación educativa es una entidad legal independiente, separada del distrito. Sin embargo, se alienta a la fundación a presentar informes periódicos a la Mesa Directiva sobre el estado de su trabajo y a comunicar las formas en que el distrito puede apoyar las actividades de la fundación.\n\nCon el consentimiento del Superintendente o su designado(a), la fundación educativa, según corresponda, podrá usar el nombre del distrito, el nombre de una escuela, o cualquier logotipo atribuible a una escuela o al distrito. El distrito proporcionará información de contacto de los padres de familia con fines de comunicación.\n\nLa Mesa Directiva apoya las asignaciones de la fundación que sirvan a todas las escuelas del distrito de manera equitativa.",
+  "contentTextEs": "La Mesa Directiva reconoce la importancia del apoyo de la comunidad a los programas del distrito, incluidas las contribuciones económicas voluntarias, para ayudar al distrito a lograr sus metas de aprendizaje estudiantil.\n\nLa Mesa Directiva desea trabajar de manera cooperativa con la Redwood City Educational Foundation u otras fundaciones educativas para determinar los fines para los cuales se pueden usar los fondos a fin de satisfacer las necesidades cambiantes del distrito y de sus estudiantes. La Mesa Directiva reconoce que una fundación educativa es una entidad legal aparte, independiente del distrito. Sin embargo, se anima a la fundación a presentar informes periódicos a la Mesa Directiva sobre el estado de su labor y a comunicar las maneras en que el distrito puede ayudar a apoyar las actividades de la fundación.\n\nCon el consentimiento del Superintendente o la persona designada, la fundación educativa, según corresponda, puede usar el nombre del distrito, el nombre de una escuela, el nombre de un equipo escolar o cualquier logotipo atribuible a una escuela o al distrito.\n\nLos expedientes estudiantiles u otra información de identificación personal de los estudiantes no se divulgarán, excepto con el consentimiento de los padres o según lo exija la ley o la política del distrito. La información de directorio de los estudiantes puede divulgarse cuando sea apropiado.\n\nLa Mesa Directiva apoya las asignaciones de la fundación que beneficien de manera equitativa a todas las escuelas del distrito.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T16:56:07.930Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:47:13.859Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/1260-BP.json",
-    "sourceHash": "88730c9b88422e27a5488b857e17ba420584e5a82ecde1492c4c7518f0db0fb6",
+    "sourceHash": "49f524f74a2f7a7bf1c2e9d5c2fb74f8855adf466562f375310529ac85b56624",
+    "cacheFingerprint": "sha256:93a6ef820805293fc28b6b5dc6b657a960055196c21ff892f934f2b06f50d65e",
+    "llmInvocationIds": [
+      "policy-body-1260-bp-chunk-1-2859dd00da6558f6"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-1260-bp-chunk-1-2859dd00da6558f6",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:fc694c175861502d61b4f63192651a85b55fb5a084caaa77a3835fc47138bc17"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.1260-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:49f524f74a2f7a7bf1c2e9d5c2fb74f8855adf466562f375310529ac85b56624"
+          },
+          {
+            "datasetId": "rcsd.board-policy.1260-bp.translation-chunk-1",
+            "hash": "sha256:49f524f74a2f7a7bf1c2e9d5c2fb74f8855adf466562f375310529ac85b56624"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:47:10.274Z",
+            "completedAt": "2026-12-24T13:47:13.859Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:fc694c175861502d61b4f63192651a85b55fb5a084caaa77a3835fc47138bc17"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:0ac0e95c7ccd06e5a1ab64da10a70594bbb38d4d690bfb8be5d521546052f1e0",
+            "usage": {
+              "inputTokens": 950,
+              "outputTokens": 557
+            },
+            "estimatedCost": {
+              "amount": 0.00747,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:0ac0e95c7ccd06e5a1ab64da10a70594bbb38d4d690bfb8be5d521546052f1e0",
+        "cacheFingerprint": "sha256:2859dd00da6558f60dc57def5f55b04344a9445a3883355b6fb66d52339e6bdd"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

@@ -1,0 +1,124 @@
+{
+  "code": "9012",
+  "type": "AR",
+  "titleEs": "Comunicaciones electrónicas de los miembros de la Mesa Directiva",
+  "contentTextEs": "La Mesa Directiva reconoce que la comunicación electrónica es una manera eficiente y conveniente para que los miembros de la Mesa Directiva se comuniquen y agilicen el intercambio de información entre sí, con el personal del distrito y con miembros del público. Los miembros de la Mesa Directiva deberán actuar con precaución para asegurar el cumplimiento de la Brown Act, la Public Records Act y otras leyes aplicables.\n\nUna mayoría de la Mesa Directiva no deberá, fuera de una reunión autorizada, usar una serie de comunicaciones electrónicas de ningún tipo, directamente o a través de intermediarios, para discutir, deliberar o tomar medidas sobre cualquier asunto que esté dentro de la jurisdicción temática de la Mesa Directiva.  (Government Code 54952.2)\n\nLos ejemplos de comunicaciones electrónicas permitidas sobre asuntos del distrito incluyen, entre otros, la distribución de las agendas de las reuniones de la Mesa Directiva y los paquetes de la agenda, los informes de actividades del Superintendente y los recordatorios sobre las horas, fechas y lugares de las reuniones.\n\nLos miembros de la Mesa Directiva pueden participar en conversaciones o comunicaciones por separado con miembros del público en una plataforma de redes sociales para contestar preguntas, proporcionar información o solicitar información sobre un asunto que esté dentro de la jurisdicción temática de la Mesa Directiva, siempre y cuando una mayoría de la Mesa Directiva no use la plataforma para discutir entre sí ningún asunto de naturaleza específica que esté dentro de la jurisdicción temática de la Mesa Directiva. Además, se prohíbe que los miembros de la Mesa Directiva usen íconos digitales, como \"me gusta\" o \"emojis\", que expresen reacciones a las comunicaciones hechas por otros miembros de la Mesa Directiva sobre asuntos que estén dentro de la jurisdicción temática de la Mesa Directiva.  (Government Code 54952.2)\n\nLos miembros de la Mesa Directiva deberán hacer todo lo posible para asegurar que sus comunicaciones electrónicas cumplan con el Estatuto 9010 de la Mesa Directiva - Declaraciones públicas, y deberán remitir cualquier queja o solicitud de información al Superintendente de acuerdo con los estatutos aplicables de la Mesa Directiva.\n\nEn la medida de lo posible, las comunicaciones electrónicas sobre cualquier asunto relacionado con el distrito deberán transmitirse a través de un dispositivo o una cuenta proporcionados por el distrito. Cuando alguna de estas comunicaciones se transmita a través de un dispositivo o una cuenta personal de un miembro de la Mesa Directiva, el miembro de la Mesa Directiva deberá copiar la comunicación a un dispositivo de almacenamiento electrónico del distrito para que se pueda recuperar fácilmente.\n\nEste Estatuto no se aplica a las comunicaciones electrónicas de los miembros de la Mesa Directiva que no estén relacionadas con asuntos del distrito o que un miembro de la Mesa Directiva no realice en su capacidad oficial.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:57:47.898Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/9012-AR.json",
+    "sourceHash": "ce830b846cf0e9f5e733456e4b5e7c1d4e4278df0150c938144fe08d0a3b9421",
+    "cacheFingerprint": "sha256:00fe29fbc491160c4f43e4ef198dc5993cce97c20b34c79b5dfa9a2d9cb6c29d",
+    "llmInvocationIds": [
+      "policy-body-9012-ar-chunk-1-7280804a5e09440f"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-9012-ar-chunk-1-7280804a5e09440f",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:b6b191ad70f700390376b2975f1929e31b2f86edf64fc121f85f42ef0ec9b7f7"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.9012-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:ce830b846cf0e9f5e733456e4b5e7c1d4e4278df0150c938144fe08d0a3b9421"
+          },
+          {
+            "datasetId": "rcsd.board-policy.9012-ar.translation-chunk-1",
+            "hash": "sha256:ce830b846cf0e9f5e733456e4b5e7c1d4e4278df0150c938144fe08d0a3b9421"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:41.685Z",
+            "completedAt": "2026-12-24T13:57:47.898Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:b6b191ad70f700390376b2975f1929e31b2f86edf64fc121f85f42ef0ec9b7f7"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:8c40035f43d106d5b187f84fafb8b8b94d409df3f77144b720c89f9e5d1b9da1",
+            "usage": {
+              "inputTokens": 1340,
+              "outputTokens": 1148
+            },
+            "estimatedCost": {
+              "amount": 0.01416,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:8c40035f43d106d5b187f84fafb8b8b94d409df3f77144b720c89f9e5d1b9da1",
+        "cacheFingerprint": "sha256:7280804a5e09440f12cfdc900993e09942ca07bdd53292a1e27b131e1584198b"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

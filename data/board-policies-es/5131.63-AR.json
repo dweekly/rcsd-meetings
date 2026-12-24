@@ -1,0 +1,124 @@
+{
+  "code": "5131.63",
+  "type": "AR",
+  "titleEs": "Esteroides",
+  "contentTextEs": "El distrito no aceptará un patrocinio de ningún fabricante o distribuidor cuyo nombre aparezca en la etiqueta de un suplemento dietético que contenga sustancias prohibidas por la U.S. Anti-Doping Agency (Agencia Antidopaje de Estados Unidos) y la sustancia sinefrina.  Dichos suplementos no se venderán, distribuirán ni promocionarán en un evento relacionado con la escuela.  (Education Code 49031)\n\nLa promoción comercial incluye, entre otras cosas, la publicidad directa de productos, el suministro de materiales educativos, la promoción de productos por parte de un empleado o voluntario del distrito, la colocación de productos, el obsequio de ropa o equipo, o las becas.  La promoción comercial no incluirá la exhibición involuntaria del nombre o la publicidad de un producto por parte de una persona que no sea fabricante ni distribuidor.  (Education Code 49031)\n\nEl personal escolar y los entrenadores pueden proporcionar a los estudiantes atletas únicamente suplementos nutricionales que no sean para desarrollar músculo, con el fin de aportar calorías y electrolitos adicionales, siempre y cuando no contengan ningún suplemento dietético prohibido por la U.S. Anti-Doping Agency ni la sustancia sinefrina.  Los suplementos nutricionales permitidos que no son para desarrollar músculo se identifican según las siguientes clases:  bebidas con carbohidratos/electrolitos, barras energéticas, potenciadores de carbohidratos, y vitaminas y minerales.\n\nEl personal escolar, incluidos los entrenadores, deberá seguir las recomendaciones del fabricante al hablar con un estudiante atleta sobre el uso de cualquier medicamento o suplemento alimenticio.  Para reducir al mínimo los riesgos para la salud y la seguridad de los estudiantes atletas, el personal escolar no proporcionará ni recomendará ninguna droga, medicamento o suplemento alimenticio para mejorar el rendimiento de un atleta.\n\nAviso\n\nEl director o la persona designada deberá asegurarse de que la siguiente advertencia, reproducida en letra negrita de 10 puntos, se coloque en todos los vestidores de las escuelas con clases de 7.º y 8.º grado y se incluya en todo contrato de arrendamiento o alquiler de las instalaciones deportivas de la escuela:  (Civil Code 1812.97)\n\nAdvertencia:  El uso de esteroides para aumentar la fuerza o el crecimiento puede causar problemas graves de salud.  Los esteroides pueden impedir que los adolescentes alcancen su estatura completa; también pueden causar enfermedades del corazón, derrames cerebrales y daño a la función del hígado.\n\nLos hombres y las mujeres que usan esteroides pueden desarrollar problemas de fertilidad, cambios de personalidad y acné.  Los hombres también pueden sufrir calvicie prematura y desarrollo de tejido mamario.  Estos peligros para la salud se suman a las sanciones civiles y penales por la venta, el uso o el intercambio no autorizados de esteroides anabólicos.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:54:24.698Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/5131.63-AR.json",
+    "sourceHash": "1147f0d98c3196b1bff42154b97a19c361a6bdc4d7cabb4bfe97d4ba9ce9805d",
+    "cacheFingerprint": "sha256:559513979130d8e93d737bb18a705b0040e2a0b2a09cc0536b28e43dd01f9463",
+    "llmInvocationIds": [
+      "policy-body-5131.63-ar-chunk-1-28abab9d4215edf1"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5131.63-ar-chunk-1-28abab9d4215edf1",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:887b3fd0ddeb1ba1198fbad1d9f43c3cd16f93da9390c0afe9adbd3c086c9156"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5131.63-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:1147f0d98c3196b1bff42154b97a19c361a6bdc4d7cabb4bfe97d4ba9ce9805d"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5131.63-ar.translation-chunk-1",
+            "hash": "sha256:1147f0d98c3196b1bff42154b97a19c361a6bdc4d7cabb4bfe97d4ba9ce9805d"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:54:17.185Z",
+            "completedAt": "2026-12-24T13:54:24.698Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:887b3fd0ddeb1ba1198fbad1d9f43c3cd16f93da9390c0afe9adbd3c086c9156"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:9d47a1941c8356251cc9776e56e956bbfccd39a90ed696dc03f4f46b7b213871",
+            "usage": {
+              "inputTokens": 1376,
+              "outputTokens": 1283
+            },
+            "estimatedCost": {
+              "amount": 0.015582,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:9d47a1941c8356251cc9776e56e956bbfccd39a90ed696dc03f4f46b7b213871",
+        "cacheFingerprint": "sha256:28abab9d4215edf1294dc5022abd8ffe17b0976f21977e3e9453e925caad34ca"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

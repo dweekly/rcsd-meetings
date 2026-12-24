@@ -2,9 +2,457 @@
   "_metadata": {
     "source": "data/policies-index.json (scraped from https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030397)",
     "method": "AI translation of policy titles and section names via the Claude API (scripts/translate-policy-titles.mjs); batched 50/request with structured JSON output; duplicate English titles translated once for consistency",
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T08:12:57.744Z",
-    "note": "Machine-generated Spanish translations of official English policy titles. Titles only — policy body text is not translated. May contain errors; the English titles and Simbli are authoritative."
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T11:42:27.598Z",
+    "carriedOver": [
+      {
+        "model": "claude-sonnet-4-6",
+        "generatedAt": "2026-06-10T08:12:57.744Z"
+      }
+    ],
+    "note": "Machine-generated Spanish translations of official English policy titles. Titles only — policy body text is not translated. May contain errors; the English titles and Simbli are authoritative.",
+    "cacheFingerprints": {
+      "sections": {},
+      "titles": {
+        "0000-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "0500-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "2210-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "3231-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "3311.3-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "3311.4-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "3515.6-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "3552-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "3552-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4111-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4211-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4311-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4112.1-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4312.1-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4112.22-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4113.5-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4213.5-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4313.5-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4117.11-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4217.11-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4317.11-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4141-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4241-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4143-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4243-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4144-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4244-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4344-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4161.1-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4261.1-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4361.1-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4161.11-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4261.11-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4361.11-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4161.2-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4261.2-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4361.2-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4161.9-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4261.9-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4361.9-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4212-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "4217.3-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "5113.11-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "5113.2-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "5131.5-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "5131.63-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "5131.63-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "5141.75-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "5148-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6112-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6112-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6120-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6142.2-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6142.2-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6142.4-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6146.5-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6152.1-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6152.1-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6159.1-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6159.1-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6159.4-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6172.1-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6172.1-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6173.2-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6173.2-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6173.4-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6176-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6181-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "6181-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "7111-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "7131-BP": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "9012-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "9240-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "9320.1-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee",
+        "9321-AR": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee"
+      }
+    },
+    "llmInvocationIds": {
+      "sections": {},
+      "titles": {
+        "0000-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "0500-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "2210-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "3231-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "3311.3-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "3311.4-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "3515.6-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "3552-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "3552-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4111-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4211-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4311-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4112.1-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4312.1-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4112.22-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4113.5-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4213.5-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4313.5-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4117.11-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4217.11-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4317.11-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4141-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4241-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4143-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4243-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4144-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4244-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4344-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4161.1-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4261.1-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4361.1-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4161.11-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4261.11-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4361.11-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4161.2-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4261.2-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4361.2-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4161.9-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4261.9-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4361.9-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4212-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "4217.3-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "5113.11-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "5113.2-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "5131.5-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "5131.63-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "5131.63-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "5141.75-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "5148-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6112-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6112-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6120-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6142.2-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6142.2-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6142.4-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6146.5-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6152.1-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6152.1-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6159.1-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6159.1-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6159.4-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6172.1-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6172.1-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6173.2-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6173.2-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6173.4-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6176-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6181-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "6181-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "7111-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "7131-BP": "policy-title-batch-t0000-9f52fab6487d1755",
+        "9012-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "9240-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "9320.1-AR": "policy-title-batch-t0000-9f52fab6487d1755",
+        "9321-AR": "policy-title-batch-t0000-9f52fab6487d1755"
+      }
+    },
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-title-batch-t0000-9f52fab6487d1755",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 16000,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-title-translation-system-v1",
+          "systemTemplateHash": "sha256:6ab43531b8781fc07cace1ee62ed4c1306f026b74696c9b400751afd8865e4fa",
+          "renderedSystemHash": "sha256:6ab43531b8781fc07cace1ee62ed4c1306f026b74696c9b400751afd8865e4fa",
+          "userTemplateId": "policy-title-translation-user-v1",
+          "userTemplateHash": "sha256:3057801f4ca103fbfe6110009b50ecf322366c9727a9a79f0a7c79873599ad5d",
+          "renderedUserHash": "sha256:e8de97256f9d94422366ab50e50fadb44e66640477959af2a023298b8c464590"
+        },
+        "outputContract": {
+          "schemaId": "policy-title-translations-v1",
+          "schemaHash": "sha256:116a28828c9c82bef3132545e8e7aaeab038a9db84973c5c43a69c4e3ffb4afa",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0000",
+            "hash": "sha256:5ed2c39c06eece1d05df8b6eaf00f2a788a800d691ec7f9412731a8b73b45071"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0001",
+            "hash": "sha256:d0c0999d3b6767dcdd7e15e51d64175ee79bed34c93ceea1b92abe51ee94c12e"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0002",
+            "hash": "sha256:927cf35a3bd7721a8c8dac84e16ae4a558c36a405a86652c907eceba13dfe5ef"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0003",
+            "hash": "sha256:77a3aa0620fcf1b6c037bb80543e7301fe581902090b56733bf7355a3d293e1e"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0004",
+            "hash": "sha256:d8ae8dd8285431fec79e4ecbbd2f831ced7a6e792b6e3d61fc39c71bf5f11ae5"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0005",
+            "hash": "sha256:8492ee8f127cdb0a2b4f58456c46435d6c6a2e23499ec695fd7c15549dda3de7"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0006",
+            "hash": "sha256:fd37d6ddad4c6495298869e97881f183890df660d76e60159aa206678ab6d1fc"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0007",
+            "hash": "sha256:2116179e0e2eb457307dea0e8f0c93d69147c57bf1ddebcd7468cba718dd8ea5"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0008",
+            "hash": "sha256:7dc3fcd6a506021107cd9410f8f9dabfc88ef80edb67f5cac92c4983fe98ad5c"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0009",
+            "hash": "sha256:75ef6b11b175d21ff8049f4b1dbdc378da1362983deda8585ddccda3936b8df0"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0010",
+            "hash": "sha256:fced7d61d0c46cbcecf38dcee35fa33fb254623ada4d5ea6a95e7e664a892dfe"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0011",
+            "hash": "sha256:2782d335d0d33da37ca340db4d0ddb15c635a310c1c1f684025999f08cea044e"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0012",
+            "hash": "sha256:2b198089ebd199ffa7715d8bcb2c159cbe0183f988d8031acf31ae1fd43834fe"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0013",
+            "hash": "sha256:9a054c0cb9045d4e5474cf131bf2996974cd6f2875f7a3b602eebc58e743a665"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0014",
+            "hash": "sha256:30aa6b4e50d70832de13583774edb7cd92fe19582c20d39a88ae2289bf0ef792"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0015",
+            "hash": "sha256:64d1a865c1da4a1a57e6de40df11106364df76f21a337f5a21dc394972164ee2"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0016",
+            "hash": "sha256:93836e70b1784b74d75e1f5c551546f5e3f8de4c50e97ec0f81dde839792757d"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0017",
+            "hash": "sha256:319db9fdfbfe91d74dfd27cc9ccc68775dafbc5101822b95638297a7d14e4031"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0018",
+            "hash": "sha256:86622d9c81845b7a5811192125fdacb5f98054b13f6b97fa7153f4228e5eba3a"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0019",
+            "hash": "sha256:564f4a984bcfdd4b75bb3a59d6777f7b3d1d9f6f657821288ca9cd6165f39ef0"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0020",
+            "hash": "sha256:ed2f3149d6ca2e0f1176121d1324a76dcd10a807d5bfa216cc1a587d731ef372"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0021",
+            "hash": "sha256:b897f1b18281e5a84d6384e68f1bb9321c2931e43e98551cbb7faacf5cb0e841"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0022",
+            "hash": "sha256:31f821de7bba0ce9d8f47c1f1e8f3d1fb405d57425be2f53b01a3d7a8937757f"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0023",
+            "hash": "sha256:146bb0b25d1807026b94310957f4205dd1cf186539e0c330ad8c6e1d1e53dc29"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0024",
+            "hash": "sha256:a52a95c79c2ee46d0a500b0d68a7fea183114cba64b32c79368486b06b80a23f"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0025",
+            "hash": "sha256:ce7ee750c9d5ec7f71c2ccbbd7b056986325898252adb856ee01fff58b2db1fe"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0026",
+            "hash": "sha256:616a032a54afe69ba60f0967e5737966f836eb4b6354a1b73ab2b82f53316e55"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0027",
+            "hash": "sha256:8df6bd0ac8a0a11b16b9499abab87770ea805db93b47bd0b9c8b63e48f4ecf74"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0028",
+            "hash": "sha256:3d92515cd544ee9d070c7483c321b19b84f82dc58806ba87cb37b27fa2c6854d"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0029",
+            "hash": "sha256:9f63a153b723a8266eab9cce1be57a5fa7d83e09bec4cb25278030e14c0bef49"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0030",
+            "hash": "sha256:26c910aadaca93db79590b1ca59e52e7b1f41bf2464ef22557f43db56335424e"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0031",
+            "hash": "sha256:448c4c6c0104a3ebd447de731c2fbd59faae04756b72f6502672374b8d86a254"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0032",
+            "hash": "sha256:abd8a814e0b168b6380b0111d6fe11f5b3529e771587005bf7d1a487642e84a7"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0033",
+            "hash": "sha256:50d204615069790a05d907f0724ed5c346e8a82c2fcc45e8a74fea30a6b5176c"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0034",
+            "hash": "sha256:670dd584190a1ba50f138c09502ef1023f3217823bdad8af5770f5691244f06b"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0035",
+            "hash": "sha256:91f41911c13ab2df925c8fc637c52d91878645118287fe12a0c6c9f4ba85a07a"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0036",
+            "hash": "sha256:1676fcc8b825ed5293304097c3648e524f6819fe72dd7c518b4da94f661f6b7a"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0037",
+            "hash": "sha256:b72486354f2eb66ffa75f9d3c45ef7ebb3392356d370a6a5d75e31752571bef1"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0038",
+            "hash": "sha256:09fd7e4455a3f5aba6e5665cb4bafbb17ff082ccdd4e76e943e4da40778842d7"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0039",
+            "hash": "sha256:ce690945b28a27183f9a3679f81a4c281510968cd0056a40c07ab98fcbc02d80"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0040",
+            "hash": "sha256:3ffd762f34ce51595228f4121520e585ff4f2baf453350300a70e53963ff59ba"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0041",
+            "hash": "sha256:7f4a20648a34995905ae11e1a1cc985aa7eaf030052cc12723c9965477c5e6cc"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0042",
+            "hash": "sha256:5a1df75caf72b3a83224cd2fe4c8b94139404e6b65d4bb0c8e81d03f7681f99c"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0043",
+            "hash": "sha256:03fcf454716f561b3e438a0631078a96440130145583788629eda04e60650cfd"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0044",
+            "hash": "sha256:f4ee359c78cd083601a88b8f5be345f6e195e7d006c866d9a4da817522e8fd6f"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0045",
+            "hash": "sha256:f2c1d2d90cff2ed5ec91e0f6bf28c356c6d74d47f1457f850513c102b8310818"
+          },
+          {
+            "datasetId": "rcsd.policy-index.title-batch-input.t0046",
+            "hash": "sha256:ed20fb88c187e04291740709a2ccd9690f7256ca2d8387bae71a61ca95d47311"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "batchSize": 50,
+          "retryLimit": 2,
+          "validation": "exact-id-set-v1"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T11:42:19.892Z",
+            "completedAt": "2026-12-24T11:42:27.598Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:6ab43531b8781fc07cace1ee62ed4c1306f026b74696c9b400751afd8865e4fa",
+              "user": "sha256:e8de97256f9d94422366ab50e50fadb44e66640477959af2a023298b8c464590"
+            },
+            "outcome": "succeeded",
+            "finishReason": "end_turn",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "usage": {
+              "inputTokens": 2331,
+              "outputTokens": 1327
+            },
+            "estimatedCost": {
+              "amount": 0.017932,
+              "currency": "USD"
+            },
+            "responseHash": "sha256:a824c18e0f445a4e583a8717c4d8ed527107b301fb413203f9bbba3e87044981"
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:55cf0e394c2c5207d91966502e885034e604db62f533db5097ee5d02ebeea330",
+        "cacheFingerprint": "sha256:9f52fab6487d17557c538a7d5721dfa3dd5be4e563365a911813982550e75aee"
+      }
+    ]
   },
   "sections": {
     "1000": {
@@ -45,6 +493,10 @@
     }
   },
   "titles": {
+    "0000-BP": {
+      "en": "Vision",
+      "es": "Visión"
+    },
     "0100-BP": {
       "en": "Philosophy",
       "es": "Filosofía"
@@ -132,6 +584,10 @@
     "0460-BP": {
       "en": "Local Control And Accountability Plan",
       "es": "Plan de control local y rendición de cuentas"
+    },
+    "0500-BP": {
+      "en": "Accountability",
+      "es": "Rendición de cuentas"
     },
     "0510-AR": {
       "en": "School Accountability Report Card",
@@ -285,6 +741,10 @@
       "en": "Civility",
       "es": "Civismo"
     },
+    "1321-AR": {
+      "en": "Solicitation Of Funds From And By Students",
+      "es": "Solicitud de fondos a estudiantes y por parte de estudiantes"
+    },
     "1321-BP": {
       "en": "Solicitation Of Funds From And By Students",
       "es": "Solicitud de fondos a estudiantes y por parte de estudiantes"
@@ -357,6 +817,10 @@
       "en": "Evaluation Of The Superintendent",
       "es": "Evaluación del Superintendente"
     },
+    "2210-BP": {
+      "en": "Administrative Discretion Regarding Board Policy",
+      "es": "Discreción administrativa respecto a las políticas de la Mesa Directiva"
+    },
     "2230-BP": {
       "en": "Representative And Deliberative Groups",
       "es": "Grupos representativos y deliberativos"
@@ -388,6 +852,10 @@
     "3230-BP": {
       "en": "Federal Grant Funds",
       "es": "Fondos de subvenciones federales"
+    },
+    "3231-AR": {
+      "en": "Impact Aid",
+      "es": "Ayuda por impacto federal (Impact Aid)"
     },
     "3250-AR": {
       "en": "Transportation Fees",
@@ -444,6 +912,14 @@
     "3311.1-BP": {
       "en": "Uniform Public Construction Cost Accounting Procedures",
       "es": "Procedimientos uniformes de contabilidad de costos de construcción pública"
+    },
+    "3311.3-AR": {
+      "en": "Design-Build Contracts",
+      "es": "Contratos de diseño y construcción"
+    },
+    "3311.4-AR": {
+      "en": "Procurement Of Technological Equipment",
+      "es": "Adquisición de equipo tecnológico"
     },
     "3312-BP": {
       "en": "Contracts",
@@ -629,6 +1105,10 @@
       "en": "Sex Offender Notification",
       "es": "Notificación sobre delincuentes sexuales"
     },
+    "3515.6-AR": {
+      "en": "Criminal Background Checks For Contractors",
+      "es": "Verificación de antecedentes penales de contratistas"
+    },
     "3515.7-BP": {
       "en": "Firearms On School Grounds",
       "es": "Armas de fuego en los predios escolares"
@@ -660,6 +1140,10 @@
     "3516.5-BP": {
       "en": "Emergency Schedules",
       "es": "Horarios de emergencia"
+    },
+    "3517-AR": {
+      "en": "Facilities Inspection",
+      "es": "Inspección de instalaciones"
     },
     "3517-BP": {
       "en": "Facilities Inspection",
@@ -728,6 +1212,14 @@
     "3551-BP": {
       "en": "Food Service Operations/Cafeteria Fund",
       "es": "Operaciones del servicio de alimentos y fondo de cafetería"
+    },
+    "3552-AR": {
+      "en": "Summer Meal Program",
+      "es": "Programa de comidas de verano"
+    },
+    "3552-BP": {
+      "en": "Summer Meal Program",
+      "es": "Programa de comidas de verano"
     },
     "3553-AR": {
       "en": "Free And Reduced Price Meals",
@@ -805,13 +1297,21 @@
       "en": "Certificated Personnel",
       "es": "Personal certificado"
     },
+    "4111-BP": {
+      "en": "Recruitment And Selection",
+      "es": "Reclutamiento y selección"
+    },
+    "4111.2-AR": {
+      "en": "Legal Status Requirement",
+      "es": "Requisito de estatus legal"
+    },
     "4111.2-BP": {
       "en": "Legal Status Requirement",
       "es": "Requisito de estatus legal"
     },
     "4112.1-AR": {
-      "en": "Contracts",
-      "es": "Contratos"
+      "en": "Employment Contracts",
+      "es": "Contratos de empleo"
     },
     "4112.2-AR": {
       "en": "Certification",
@@ -820,6 +1320,10 @@
     "4112.2-BP": {
       "en": "Certification",
       "es": "Certificación"
+    },
+    "4112.3-AR": {
+      "en": "Oath Or Affirmation",
+      "es": "Juramento o promesa"
     },
     "4112.4-AR": {
       "en": "Health Examinations",
@@ -853,9 +1357,17 @@
       "en": "Interns",
       "es": "Practicantes"
     },
+    "4112.22-AR": {
+      "en": "Staff Teaching English Learners",
+      "es": "Personal que enseña a estudiantes aprendices de inglés"
+    },
     "4112.23-AR": {
       "en": "Special Education Staff",
       "es": "Personal de educación especial"
+    },
+    "4112.41-AR": {
+      "en": "Employee Drug Testing",
+      "es": "Pruebas de detección de drogas para empleados"
     },
     "4112.42-BP": {
       "en": "Drug And Alcohol Testing For School Bus Drivers",
@@ -884,6 +1396,14 @@
     "4113.4-BP": {
       "en": "Temporary Modified/Light-Duty Assignment",
       "es": "Asignación temporal modificada o de trabajo ligero"
+    },
+    "4113.5-BP": {
+      "en": "Working Remotely",
+      "es": "Trabajo a distancia"
+    },
+    "4114-BP": {
+      "en": "Transfers",
+      "es": "Transferencias"
     },
     "4115-AR": {
       "en": "Evaluation/Supervision",
@@ -917,6 +1437,10 @@
       "en": "Employment Status Reports",
       "es": "Informes de situación laboral"
     },
+    "4117.11-AR": {
+      "en": "Preretirement Part-Time Employment",
+      "es": "Empleo de medio tiempo previo a la jubilación"
+    },
     "4117.13-BP": {
       "en": "Early Retirement Option",
       "es": "Opción de jubilación anticipada"
@@ -945,11 +1469,15 @@
       "en": "Sexual Harassment",
       "es": "Acoso sexual"
     },
+    "4119.12-AR": {
+      "en": "Title IX Sexual Harassment Complaint Procedures",
+      "es": "Procedimientos de quejas por acoso sexual del Título IX"
+    },
     "4119.21-BP": {
       "en": "Professional Standards",
       "es": "Normas profesionales"
     },
-    "4119.21-E PDF(1)-AR": {
+    "4119.21-E(1)-AR": {
       "en": "Professional Standards",
       "es": "Normas profesionales"
     },
@@ -1001,6 +1529,10 @@
       "en": "Temporary/Substitute Personnel",
       "es": "Personal temporal/sustituto"
     },
+    "4121-BP": {
+      "en": "Temporary/Substitute Personnel",
+      "es": "Personal temporal/sustituto"
+    },
     "4127-BP": {
       "en": "Temporary Athletic Team Coaches",
       "es": "Entrenadores temporales de equipos deportivos"
@@ -1012,6 +1544,10 @@
     "4131-BP": {
       "en": "Staff Development",
       "es": "Desarrollo del personal"
+    },
+    "4131.1-AR": {
+      "en": "Teacher Support And Guidance",
+      "es": "Apoyo y orientación al maestro"
     },
     "4131.1-BP": {
       "en": "Teacher Support And Guidance",
@@ -1041,17 +1577,41 @@
       "en": "Bargaining Units",
       "es": "Unidades de negociación colectiva"
     },
+    "4141-BP": {
+      "en": "Collective Bargaining Agreement",
+      "es": "Contrato colectivo de trabajo"
+    },
+    "4141.6-AR": {
+      "en": "Concerted Action/Work Stoppage",
+      "es": "Acción concertada/paro laboral"
+    },
     "4141.6-BP": {
       "en": "Concerted Action/Work Stoppage",
       "es": "Acción concertada/paro laboral"
+    },
+    "4143-BP": {
+      "en": "Negotiations/Consultation",
+      "es": "Negociaciones/Consultas"
+    },
+    "4143.1-AR": {
+      "en": "Public Notice - Personnel Negotiations",
+      "es": "Aviso público - Negociaciones de personal"
     },
     "4143.1-BP": {
       "en": "Public Notice - Personnel Negotiations",
       "es": "Aviso público - Negociaciones de personal"
     },
+    "4144-BP": {
+      "en": "Complaints",
+      "es": "Quejas"
+    },
     "4151-BP": {
       "en": "Employee Compensation",
       "es": "Compensación de empleados"
+    },
+    "4154-AR": {
+      "en": "Health And Welfare Benefits",
+      "es": "Beneficios de salud y bienestar"
     },
     "4154-BP": {
       "en": "Health And Welfare Benefits",
@@ -1073,6 +1633,10 @@
       "en": "Employee Safety",
       "es": "Seguridad del empleado"
     },
+    "4157.1-AR": {
+      "en": "Work-Related Injuries",
+      "es": "Lesiones relacionadas con el trabajo"
+    },
     "4157.1-BP": {
       "en": "Work-Related Injuries",
       "es": "Lesiones relacionadas con el trabajo"
@@ -1093,9 +1657,21 @@
       "en": "Employee Assistance Programs",
       "es": "Programas de asistencia al empleado"
     },
+    "4161-AR": {
+      "en": "Leaves",
+      "es": "Licencias"
+    },
     "4161-BP": {
       "en": "Leaves",
       "es": "Licencias"
+    },
+    "4161.1-AR": {
+      "en": "Personal Illness/Injury Leave",
+      "es": "Permiso por enfermedad o lesión personal"
+    },
+    "4161.2-AR": {
+      "en": "Personal Leaves",
+      "es": "Permisos personales"
     },
     "4161.3-BP": {
       "en": "Professional Leaves",
@@ -1109,6 +1685,14 @@
       "en": "Family Care And Medical Leave",
       "es": "Licencia por cuidado familiar y médico"
     },
+    "4161.9-BP": {
+      "en": "Catastrophic Leave Program",
+      "es": "Programa de permiso por catástrofe"
+    },
+    "4161.11-AR": {
+      "en": "Industrial Accident/Illness Leave",
+      "es": "Permiso por accidente o enfermedad de trabajo"
+    },
     "4200-AR": {
       "en": "Classified Personnel",
       "es": "Personal clasificado"
@@ -1117,9 +1701,37 @@
       "en": "Classified Personnel",
       "es": "Personal clasificado"
     },
+    "4211-BP": {
+      "en": "Recruitment And Selection",
+      "es": "Reclutamiento y selección"
+    },
+    "4211.2-AR": {
+      "en": "Legal Status Requirement",
+      "es": "Requisito de estatus legal"
+    },
     "4211.2-BP": {
       "en": "Legal Status Requirement",
       "es": "Requisito de estatus legal"
+    },
+    "4212-AR": {
+      "en": "Appointment And Conditions Of Employment",
+      "es": "Nombramiento y condiciones de empleo"
+    },
+    "4212.3-AR": {
+      "en": "Oath Or Affirmation",
+      "es": "Juramento o promesa"
+    },
+    "4212.4-AR": {
+      "en": "Health Examinations",
+      "es": "Exámenes médicos"
+    },
+    "4212.5-AR": {
+      "en": "Criminal Record Check",
+      "es": "Verificación de antecedentes penales"
+    },
+    "4212.6-AR": {
+      "en": "Personnel Files",
+      "es": "Expedientes del personal"
     },
     "4212.8-BP": {
       "en": "Employment Of Relatives",
@@ -1133,9 +1745,25 @@
       "en": "Employee Drug Testing",
       "es": "Pruebas de detección de drogas para empleados"
     },
+    "4212.42-BP": {
+      "en": "Drug And Alcohol Testing For School Bus Drivers",
+      "es": "Pruebas de drogas y alcohol para conductores de autobús escolar"
+    },
+    "4212.61-AR": {
+      "en": "Employment References",
+      "es": "Referencias laborales"
+    },
     "4213.4-BP": {
       "en": "Temporary Modified/Light-Duty Assignment",
       "es": "Asignación temporal modificada o de trabajo ligero"
+    },
+    "4213.5-BP": {
+      "en": "Working Remotely",
+      "es": "Trabajo a distancia"
+    },
+    "4215-BP": {
+      "en": "Evaluation/Supervision",
+      "es": "Evaluación y supervisión"
     },
     "4216-BP": {
       "en": "Probationary/Permanent Status",
@@ -1144,6 +1772,18 @@
     "4217.2-BP": {
       "en": "Resignation",
       "es": "Renuncia"
+    },
+    "4217.3-AR": {
+      "en": "Layoff/Rehire",
+      "es": "Despido por reducción de personal/Recontratación"
+    },
+    "4217.5-AR": {
+      "en": "Termination Agreements",
+      "es": "Acuerdos de terminación de empleo"
+    },
+    "4217.11-AR": {
+      "en": "Preretirement Part-Time Employment",
+      "es": "Empleo de medio tiempo previo a la jubilación"
     },
     "4218-AR": {
       "en": "Dismissal/Suspension/Disciplinary Action",
@@ -1173,6 +1813,10 @@
       "en": "Professional Standards",
       "es": "Normas profesionales"
     },
+    "4219.21-E(1)-AR": {
+      "en": "Professional Standards",
+      "es": "Normas profesionales"
+    },
     "4219.22-BP": {
       "en": "Dress And Grooming",
       "es": "Vestimenta y arreglo personal"
@@ -1184,6 +1828,10 @@
     "4219.24-BP": {
       "en": "Maintaining Appropriate Adult-Student Interactions",
       "es": "Mantenimiento de interacciones apropiadas entre adultos y estudiantes"
+    },
+    "4219.25-AR": {
+      "en": "Political Activities Of Employees",
+      "es": "Actividades políticas de los empleados"
     },
     "4219.25-BP": {
       "en": "Political Activities Of Employees",
@@ -1205,9 +1853,17 @@
       "en": "Universal Precautions",
       "es": "Precauciones universales"
     },
+    "4222-AR": {
+      "en": "Teacher Aides/Paraprofessionals",
+      "es": "Asistentes de maestro/paraprofesionales"
+    },
     "4222-BP": {
       "en": "Teacher Aides/Paraprofessionals",
       "es": "Asistentes de maestro/paraprofesionales"
+    },
+    "4227-AR": {
+      "en": "Temporary Athletic Team Coaches",
+      "es": "Entrenadores temporales de equipos deportivos"
     },
     "4227-BP": {
       "en": "Temporary Athletic Team Coaches",
@@ -1217,6 +1873,10 @@
       "en": "Staff Development",
       "es": "Desarrollo del personal"
     },
+    "4232-BP": {
+      "en": "Publication Or Creation Of Materials",
+      "es": "Publicación o creación de materiales"
+    },
     "4235-BP": {
       "en": "Soliciting And Selling",
       "es": "Solicitudes y ventas"
@@ -1225,17 +1885,45 @@
       "en": "Nonschool Employment",
       "es": "Empleo fuera de la escuela"
     },
+    "4240-BP": {
+      "en": "Bargaining Units",
+      "es": "Unidades de negociación colectiva"
+    },
+    "4241-BP": {
+      "en": "Collective Bargaining Agreement",
+      "es": "Contrato colectivo de trabajo"
+    },
+    "4241.6-AR": {
+      "en": "Concerted Action/Work Stoppage",
+      "es": "Acción concertada/paro laboral"
+    },
     "4241.6-BP": {
       "en": "Concerted Action/Work Stoppage",
       "es": "Acción concertada/paro laboral"
+    },
+    "4243-BP": {
+      "en": "Negotiations/Consultation",
+      "es": "Negociaciones/Consultas"
+    },
+    "4243.1-AR": {
+      "en": "Public Notice - Personnel Negotiations",
+      "es": "Aviso público - Negociaciones de personal"
     },
     "4243.1-BP": {
       "en": "Public Notice - Personnel Negotiations",
       "es": "Aviso público - Negociaciones de personal"
     },
+    "4244-BP": {
+      "en": "Complaints",
+      "es": "Quejas"
+    },
     "4251-BP": {
       "en": "Employee Compensation",
       "es": "Compensación de empleados"
+    },
+    "4254-AR": {
+      "en": "Health And Welfare Benefits",
+      "es": "Beneficios de salud y bienestar"
     },
     "4254-BP": {
       "en": "Health And Welfare Benefits",
@@ -1245,6 +1933,10 @@
       "en": "Awards And Recognition",
       "es": "Premios y reconocimientos"
     },
+    "4256.3-BP": {
+      "en": "Employee Property Reimbursement",
+      "es": "Reembolso de bienes personales de empleados"
+    },
     "4257-AR": {
       "en": "Employee Safety",
       "es": "Seguridad del empleado"
@@ -1252,6 +1944,14 @@
     "4257-BP": {
       "en": "Employee Safety",
       "es": "Seguridad del empleado"
+    },
+    "4257.1-AR": {
+      "en": "Work-Related Injuries",
+      "es": "Lesiones relacionadas con el trabajo"
+    },
+    "4257.2-AR": {
+      "en": "Ergonomics",
+      "es": "Ergonomía"
     },
     "4258-AR": {
       "en": "Employee Security",
@@ -1265,9 +1965,21 @@
       "en": "Employee Assistance Programs",
       "es": "Programas de asistencia al empleado"
     },
+    "4261-AR": {
+      "en": "Leaves",
+      "es": "Licencias"
+    },
     "4261-BP": {
       "en": "Leaves",
       "es": "Licencias"
+    },
+    "4261.1-AR": {
+      "en": "Personal Illness/Injury Leave",
+      "es": "Permiso por enfermedad o lesión personal"
+    },
+    "4261.2-AR": {
+      "en": "Personal Leaves",
+      "es": "Permisos personales"
     },
     "4261.3-BP": {
       "en": "Professional Leaves",
@@ -1281,6 +1993,18 @@
       "en": "Family Care And Medical Leave",
       "es": "Licencia por cuidado familiar y médico"
     },
+    "4261.9-BP": {
+      "en": "Catastrophic Leave Program",
+      "es": "Programa de permiso por catástrofe"
+    },
+    "4261.11-AR": {
+      "en": "Industrial Accident/Illness Leave",
+      "es": "Permiso por accidente o enfermedad de trabajo"
+    },
+    "4300-AR": {
+      "en": "Administrative And Supervisory Personnel",
+      "es": "Personal administrativo y de supervisión"
+    },
     "4300-BP": {
       "en": "Administrative And Supervisory Personnel",
       "es": "Personal administrativo y de supervisión"
@@ -1289,13 +2013,37 @@
       "en": "Administrative Staff Organization",
       "es": "Organización del personal administrativo"
     },
+    "4311-BP": {
+      "en": "Recruitment And Selection",
+      "es": "Reclutamiento y selección"
+    },
+    "4311.2-AR": {
+      "en": "Legal Status Requirement",
+      "es": "Requisito de estatus legal"
+    },
     "4311.2-BP": {
       "en": "Legal Status Requirement",
       "es": "Requisito de estatus legal"
     },
     "4312.1-BP": {
-      "en": "Contracts",
-      "es": "Contratos"
+      "en": "Employment Contracts",
+      "es": "Contratos de empleo"
+    },
+    "4312.3-AR": {
+      "en": "Oath Or Affirmation",
+      "es": "Juramento o promesa"
+    },
+    "4312.4-AR": {
+      "en": "Health Examinations",
+      "es": "Exámenes médicos"
+    },
+    "4312.5-AR": {
+      "en": "Criminal Record Check",
+      "es": "Verificación de antecedentes penales"
+    },
+    "4312.6-AR": {
+      "en": "Personnel Files",
+      "es": "Expedientes del personal"
     },
     "4312.8-BP": {
       "en": "Employment Of Relatives",
@@ -1305,9 +2053,25 @@
       "en": "Employee Notifications",
       "es": "Notificaciones al personal"
     },
+    "4312.41-AR": {
+      "en": "Employee Drug Testing",
+      "es": "Pruebas de detección de drogas para empleados"
+    },
     "4312.41-BP": {
       "en": "Employee Drug Testing",
       "es": "Pruebas de detección de drogas para empleados"
+    },
+    "4312.42-AR": {
+      "en": "Drug And Alcohol Testing For School Bus Drivers",
+      "es": "Pruebas de drogas y alcohol para conductores de autobús escolar"
+    },
+    "4312.42-BP": {
+      "en": "Drug And Alcohol Testing For School Bus Drivers",
+      "es": "Pruebas de drogas y alcohol para conductores de autobús escolar"
+    },
+    "4313.2-AR": {
+      "en": "Demotion/Reassignment",
+      "es": "Degradación/reasignación"
     },
     "4313.2-BP": {
       "en": "Demotion/Reassignment",
@@ -1317,7 +2081,15 @@
       "en": "Temporary Modified/Light-Duty Assignment",
       "es": "Asignación temporal modificada o de trabajo ligero"
     },
+    "4313.5-BP": {
+      "en": "Working Remotely",
+      "es": "Trabajo a distancia"
+    },
     "4314-AR": {
+      "en": "Transfers",
+      "es": "Transferencias"
+    },
+    "4314-BP": {
       "en": "Transfers",
       "es": "Transferencias"
     },
@@ -1329,9 +2101,25 @@
       "en": "Resignation",
       "es": "Renuncia"
     },
+    "4317.5-AR": {
+      "en": "Termination Agreements",
+      "es": "Acuerdos de terminación de empleo"
+    },
+    "4317.7-AR": {
+      "en": "Employment Status Reports",
+      "es": "Informes de situación laboral"
+    },
+    "4317.11-AR": {
+      "en": "Preretirement Part-Time Employment",
+      "es": "Empleo de medio tiempo previo a la jubilación"
+    },
     "4317.13-BP": {
       "en": "Early Retirement Option",
       "es": "Opción de jubilación anticipada"
+    },
+    "4317.14-AR": {
+      "en": "Postretirement Employment",
+      "es": "Empleo tras la jubilación"
     },
     "4319.1-BP": {
       "en": "Civil And Legal Rights",
@@ -1353,13 +2141,25 @@
       "en": "Professional Standards",
       "es": "Normas profesionales"
     },
+    "4319.21-E(1)-AR": {
+      "en": "Professional Standards",
+      "es": "Normas profesionales"
+    },
     "4319.22-BP": {
       "en": "Dress And Grooming",
       "es": "Vestimenta y arreglo personal"
     },
+    "4319.23-BP": {
+      "en": "Unauthorized Release Of Confidential/Privileged Information",
+      "es": "Divulgación no autorizada de información confidencial/privilegiada"
+    },
     "4319.24-BP": {
       "en": "Maintaining Appropriate Adult-Student Interactions",
       "es": "Mantenimiento de interacciones apropiadas entre adultos y estudiantes"
+    },
+    "4319.25-BP": {
+      "en": "Political Activities Of Employees",
+      "es": "Actividades políticas de los empleados"
     },
     "4319.41-BP": {
       "en": "Employees With Infectious Disease",
@@ -1389,6 +2189,10 @@
       "en": "Staff Development",
       "es": "Desarrollo del personal"
     },
+    "4332-BP": {
+      "en": "Publication Or Creation Of Materials",
+      "es": "Publicación o creación de materiales"
+    },
     "4335-BP": {
       "en": "Soliciting And Selling",
       "es": "Solicitudes y ventas"
@@ -1397,13 +2201,33 @@
       "en": "Nonschool Employment",
       "es": "Empleo fuera de la escuela"
     },
+    "4340-BP": {
+      "en": "Bargaining Units",
+      "es": "Unidades de negociación colectiva"
+    },
+    "4344-BP": {
+      "en": "Complaints",
+      "es": "Quejas"
+    },
     "4351-BP": {
       "en": "Employee Compensation",
       "es": "Compensación de empleados"
     },
+    "4354-AR": {
+      "en": "Health And Welfare Benefits",
+      "es": "Beneficios de salud y bienestar"
+    },
     "4354-BP": {
       "en": "Health And Welfare Benefits",
       "es": "Beneficios de salud y bienestar"
+    },
+    "4356.2-BP": {
+      "en": "Awards And Recognition",
+      "es": "Premios y reconocimientos"
+    },
+    "4356.3-BP": {
+      "en": "Employee Property Reimbursement",
+      "es": "Reembolso de bienes personales de empleados"
     },
     "4357-AR": {
       "en": "Employee Safety",
@@ -1412,6 +2236,14 @@
     "4357-BP": {
       "en": "Employee Safety",
       "es": "Seguridad del empleado"
+    },
+    "4357.1-AR": {
+      "en": "Work-Related Injuries",
+      "es": "Lesiones relacionadas con el trabajo"
+    },
+    "4357.2-AR": {
+      "en": "Ergonomics",
+      "es": "Ergonomía"
     },
     "4358-AR": {
       "en": "Employee Security",
@@ -1425,9 +2257,21 @@
       "en": "Employee Assistance Programs",
       "es": "Programas de asistencia al empleado"
     },
+    "4361-AR": {
+      "en": "Leaves",
+      "es": "Licencias"
+    },
     "4361-BP": {
       "en": "Leaves",
       "es": "Licencias"
+    },
+    "4361.1-AR": {
+      "en": "Personal Illness/Injury Leave",
+      "es": "Permiso por enfermedad o lesión personal"
+    },
+    "4361.2-AR": {
+      "en": "Personal Leaves",
+      "es": "Permisos personales"
     },
     "4361.5-AR": {
       "en": "Military Leave",
@@ -1436,6 +2280,14 @@
     "4361.8-AR": {
       "en": "Family Care And Medical Leave",
       "es": "Licencia por cuidado familiar y médico"
+    },
+    "4361.9-BP": {
+      "en": "Catastrophic Leave Program",
+      "es": "Programa de permiso por catástrofe"
+    },
+    "4361.11-AR": {
+      "en": "Industrial Accident/Illness Leave",
+      "es": "Permiso por accidente o enfermedad de trabajo"
     },
     "5000-BP": {
       "en": "Concepts And Roles",
@@ -1481,10 +2333,6 @@
       "en": "District Residency",
       "es": "Residencia en el distrito"
     },
-    "5111.12-AR": {
-      "en": "^Residency Based On Parent/Guardian Employment",
-      "es": "^Residencia basada en el empleo del padre/madre/tutor"
-    },
     "5111.16-AR": {
       "en": "^Residency For Homeless Children",
       "es": "^Residencia para niños sin hogar"
@@ -1500,6 +2348,10 @@
     "5112.2-AR": {
       "en": "Exclusions From Attendance",
       "es": "Exclusiones de asistencia escolar"
+    },
+    "5112.3-AR": {
+      "en": "Student Leave Of Absence",
+      "es": "Permiso de ausencia del estudiante"
     },
     "5112.3-BP": {
       "en": "Student Leave Of Absence",
@@ -1524,6 +2376,14 @@
     "5113.1-BP": {
       "en": "Chronic Absence And Truancy",
       "es": "Ausencia crónica y ausentismo escolar"
+    },
+    "5113.2-BP": {
+      "en": "Work Permits",
+      "es": "Permisos de trabajo"
+    },
+    "5113.11-AR": {
+      "en": "Attendance Supervision",
+      "es": "Supervisión de la asistencia escolar"
     },
     "5113.12-AR": {
       "en": "District School Attendance Review Board",
@@ -1637,6 +2497,10 @@
       "en": "Student Disturbances",
       "es": "Alteraciones del orden por estudiantes"
     },
+    "5131.5-BP": {
+      "en": "Vandalism And Graffiti",
+      "es": "Vandalismo y grafiti"
+    },
     "5131.6-AR": {
       "en": "Alcohol And Other Drugs",
       "es": "Alcohol y otras drogas"
@@ -1672,6 +2536,14 @@
     "5131.62-BP": {
       "en": "Tobacco",
       "es": "Tabaco"
+    },
+    "5131.63-AR": {
+      "en": "Steroids",
+      "es": "Esteroides"
+    },
+    "5131.63-BP": {
+      "en": "Steroids",
+      "es": "Esteroides"
     },
     "5132-AR": {
       "en": "Dress And Grooming",
@@ -1724,6 +2596,10 @@
     "5141.5-BP": {
       "en": "Mental Health",
       "es": "Salud mental"
+    },
+    "5141.6-AR": {
+      "en": "School Health Services",
+      "es": "Servicios de salud escolar"
     },
     "5141.6-BP": {
       "en": "School Health Services",
@@ -1801,6 +2677,10 @@
       "en": "Suicide Prevention",
       "es": "Prevención del suicidio"
     },
+    "5141.75-BP": {
+      "en": "Weather Safety",
+      "es": "Seguridad ante las condiciones del clima"
+    },
     "5142-AR": {
       "en": "Safety",
       "es": "Seguridad"
@@ -1848,6 +2728,10 @@
     "5144.2-AR": {
       "en": "Suspension And Expulsion/Due Process (Students With Disabilities)",
       "es": "Suspensión y expulsión/debido proceso (estudiantes con discapacidades)"
+    },
+    "5144.4-AR": {
+      "en": "Required Parental Attendance",
+      "es": "Asistencia obligatoria de padres o madres"
     },
     "5144.4-BP": {
       "en": "Required Parental Attendance",
@@ -1901,6 +2785,10 @@
       "en": "Questioning And Apprehension By Law Enforcement",
       "es": "Interrogatorio y detención por parte de las autoridades policiales"
     },
+    "5145.12-AR": {
+      "en": "Search And Seizure",
+      "es": "Registro e incautación"
+    },
     "5145.12-BP": {
       "en": "Search And Seizure",
       "es": "Registro e incautación"
@@ -1924,6 +2812,10 @@
     "5147-BP": {
       "en": "Dropout Prevention",
       "es": "Prevención del abandono escolar"
+    },
+    "5148-BP": {
+      "en": "Child Care And Development",
+      "es": "Cuidado y desarrollo infantil"
     },
     "5148.2-AR": {
       "en": "Before/After School Programs",
@@ -1973,7 +2865,19 @@
       "en": "School Calendar",
       "es": "Calendario escolar"
     },
+    "6112-AR": {
+      "en": "School Day",
+      "es": "Jornada escolar"
+    },
+    "6112-BP": {
+      "en": "School Day",
+      "es": "Jornada escolar"
+    },
     "6115-AR": {
+      "en": "Ceremonies And Observances",
+      "es": "Ceremonias y conmemoraciones"
+    },
+    "6115-BP": {
       "en": "Ceremonies And Observances",
       "es": "Ceremonias y conmemoraciones"
     },
@@ -1984,6 +2888,10 @@
     "6116-BP": {
       "en": "Classroom Interruptions",
       "es": "Interrupciones en el salón de clases"
+    },
+    "6120-BP": {
+      "en": "Response To Instruction And Intervention",
+      "es": "Respuesta a la instrucción e intervención"
     },
     "6141-BP": {
       "en": "Curriculum Development And Evaluation",
@@ -2009,9 +2917,21 @@
       "en": "Sexual Health And HIV/AIDS Prevention Instruction",
       "es": "Instrucción sobre salud sexual y prevención del VIH/SIDA"
     },
+    "6142.2-AR": {
+      "en": "World Language Instruction",
+      "es": "Enseñanza de idiomas del mundo"
+    },
+    "6142.2-BP": {
+      "en": "World Language Instruction",
+      "es": "Enseñanza de idiomas del mundo"
+    },
     "6142.3-BP": {
       "en": "Civic Education",
       "es": "Educación cívica"
+    },
+    "6142.4-BP": {
+      "en": "Service Learning/Community Service Classes",
+      "es": "Clases de aprendizaje-servicio/servicio comunitario"
     },
     "6142.5-BP": {
       "en": "Environmental Education",
@@ -2089,6 +3009,10 @@
       "en": "Assemblies And Special Events",
       "es": "Asambleas y eventos especiales"
     },
+    "6146.5-BP": {
+      "en": "Elementary/Middle School Graduation Requirements",
+      "es": "Requisitos de graduación de primaria y secundaria (middle school)"
+    },
     "6151-AR": {
       "en": "Class Size",
       "es": "Tamaño de grupo"
@@ -2100,6 +3024,14 @@
     "6152-BP": {
       "en": "Class Assignment",
       "es": "Asignación de grupo"
+    },
+    "6152.1-AR": {
+      "en": "Placement In Mathematics Courses",
+      "es": "Colocación en cursos de matemáticas"
+    },
+    "6152.1-BP": {
+      "en": "Placement In Mathematics Courses",
+      "es": "Colocación en cursos de matemáticas"
     },
     "6153-AR": {
       "en": "School-Sponsored Trips",
@@ -2133,6 +3065,14 @@
       "en": "Individualized Education Program",
       "es": "Programa de educación individualizada"
     },
+    "6159.1-AR": {
+      "en": "Procedural Safeguards And Complaints For Special Education",
+      "es": "Garantías procesales y quejas de educación especial"
+    },
+    "6159.1-BP": {
+      "en": "Procedural Safeguards And Complaints For Special Education",
+      "es": "Garantías procesales y quejas de educación especial"
+    },
     "6159.2-AR": {
       "en": "Nonpublic, Nonsectarian School And Agency Services For Special Education",
       "es": "Servicios de escuelas y agencias no públicas y no confesionales para educación especial"
@@ -2148,6 +3088,10 @@
     "6159.3-BP": {
       "en": "Appointment Of Surrogate Parent For Special Education Students",
       "es": "Nombramiento de padre/madre sustituto para estudiantes de educación especial"
+    },
+    "6159.4-AR": {
+      "en": "Behavioral Interventions For Special Education Students",
+      "es": "Intervenciones de conducta para estudiantes de educación especial"
     },
     "6161-BP": {
       "en": "^Equipment, Books and Materials",
@@ -2281,6 +3225,14 @@
       "en": "Gifted And Talented Student Program",
       "es": "Programa para estudiantes con talento y capacidades sobresalientes"
     },
+    "6172.1-AR": {
+      "en": "Concurrent Enrollment In College Classes",
+      "es": "Inscripción simultánea en clases universitarias"
+    },
+    "6172.1-BP": {
+      "en": "Concurrent Enrollment In College Classes",
+      "es": "Inscripción simultánea en clases universitarias"
+    },
     "6173-AR": {
       "en": "Education For Homeless Children",
       "es": "Educación para niños en situación de calle"
@@ -2300,6 +3252,18 @@
     "6173.1-BP": {
       "en": "Education For Foster Youth",
       "es": "Educación para jóvenes en el sistema de crianza temporal"
+    },
+    "6173.2-AR": {
+      "en": "Education Of Children Of Military Families",
+      "es": "Educación de hijos de familias militares"
+    },
+    "6173.2-BP": {
+      "en": "Education Of Children Of Military Families",
+      "es": "Educación de hijos de familias militares"
+    },
+    "6173.4-BP": {
+      "en": "Education For American Indian Students",
+      "es": "Educación para estudiantes indígenas estadounidenses"
     },
     "6174-AR": {
       "en": "Education For English Learners",
@@ -2321,6 +3285,10 @@
       "en": "Migrant Education Program",
       "es": "Programa de educación para estudiantes migrantes"
     },
+    "6176-BP": {
+      "en": "Weekend/Saturday Classes",
+      "es": "Clases de fin de semana/sábado"
+    },
     "6177-BP": {
       "en": "Summer Learning Programs",
       "es": "Programas de aprendizaje de verano"
@@ -2332,6 +3300,14 @@
     "6179-BP": {
       "en": "Supplemental Instruction",
       "es": "Instrucción suplementaria"
+    },
+    "6181-AR": {
+      "en": "Alternative Schools/Programs Of Choice",
+      "es": "Escuelas alternativas/Programas de elección"
+    },
+    "6181-BP": {
+      "en": "Alternative Schools/Programs Of Choice",
+      "es": "Escuelas alternativas/Programas de elección"
     },
     "6183-AR": {
       "en": "Home And Hospital Instruction",
@@ -2353,9 +3329,21 @@
       "en": "^Preschool/Early Childhood Education",
       "es": "^Educación preescolar / educación de la primera infancia"
     },
+    "7000-BP": {
+      "en": "Concepts And Roles",
+      "es": "Conceptos y funciones"
+    },
     "7110-BP": {
       "en": "Facilities Master Plan",
       "es": "Plan maestro de instalaciones"
+    },
+    "7111-AR": {
+      "en": "Evaluating Existing Buildings",
+      "es": "Evaluación de los edificios existentes"
+    },
+    "7131-BP": {
+      "en": "Relations With Local Agencies",
+      "es": "Relaciones con agencias locales"
     },
     "7140-BP": {
       "en": "Architectural And Engineering Services",
@@ -2380,6 +3368,10 @@
     "7210-BP": {
       "en": "Facilities Financing",
       "es": "Financiamiento de instalaciones"
+    },
+    "7211-AR": {
+      "en": "Developer Fees",
+      "es": "Cargos a desarrolladores"
     },
     "7211-BP": {
       "en": "Developer Fees",
@@ -2412,6 +3404,10 @@
     "9011-AR": {
       "en": "Disclosure Of Confidential/Privileged Information",
       "es": "Divulgación de información confidencial o privilegiada"
+    },
+    "9012-AR": {
+      "en": "Board Member Electronic Communications",
+      "es": "Comunicaciones electrónicas de los miembros de la Mesa Directiva"
     },
     "9100-AR": {
       "en": "Organization",
@@ -2469,6 +3465,10 @@
       "en": "Orientation",
       "es": "Orientación"
     },
+    "9240-AR": {
+      "en": "Board Training",
+      "es": "Capacitación de la Mesa Directiva"
+    },
     "9250-AR": {
       "en": "Remuneration, Reimbursement And Other Benefits",
       "es": "Remuneración, reembolso y otros beneficios"
@@ -2496,6 +3496,14 @@
     "9320-AR": {
       "en": "Meetings And Notices",
       "es": "Reuniones y avisos"
+    },
+    "9320.1-AR": {
+      "en": "Remote Meetings and Attendance",
+      "es": "Reuniones y asistencia a distancia"
+    },
+    "9321-AR": {
+      "en": "Closed Session",
+      "es": "Sesión a puerta cerrada"
     },
     "9321.1-AR": {
       "en": "^Closed Session Actions And Reports",

@@ -1,0 +1,124 @@
+{
+  "code": "4144",
+  "type": "BP",
+  "titleEs": "Quejas",
+  "contentTextEs": "Personal certificado\n\nLa Mesa Directiva reconoce la necesidad de establecer un proceso que permita que las inquietudes de los empleados y solicitantes de empleo se escuchen de manera expedita e imparcial. La Mesa Directiva espera que los empleados hagan todo lo posible por resolver las quejas y los desacuerdos de manera informal antes de presentar una queja formal.\n\nLa Mesa Directiva prohíbe las represalias contra los denunciantes. El Superintendente o la persona designada puede mantener confidencial la identidad del denunciante, excepto en la medida en que sea necesario para investigar la queja.\n\nTodos los asuntos relacionados con una queja se mantendrán confidenciales, y cualquier documento, comunicación o registro relativo a la queja se colocará en un expediente separado y no se colocará en el expediente personal de ningún empleado.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:49:59.203Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4144-BP.json",
+    "sourceHash": "8f8b24325a132d2bcb2b4ed5405b731951a5db8d97269c876538ed672fd0c3f9",
+    "cacheFingerprint": "sha256:6ea7895cebdecb7c36e42c6adcf5d008c18c8bdf7a2060b5e6d465c31ab4f521",
+    "llmInvocationIds": [
+      "policy-body-4144-bp-chunk-1-1aa8ebdbb0b6703b"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4144-bp-chunk-1-1aa8ebdbb0b6703b",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:6b68203953bc21de0d173ba88994606ecb88d6fb796a52b84fd511e4c0ae2c13"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4144-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:8f8b24325a132d2bcb2b4ed5405b731951a5db8d97269c876538ed672fd0c3f9"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4144-bp.translation-chunk-1",
+            "hash": "sha256:8f8b24325a132d2bcb2b4ed5405b731951a5db8d97269c876538ed672fd0c3f9"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:49:56.659Z",
+            "completedAt": "2026-12-24T13:49:59.203Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:6b68203953bc21de0d173ba88994606ecb88d6fb796a52b84fd511e4c0ae2c13"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:a430b4401976be179cabe779e2c81e4d8770b0cc7b0fc6ac66179986f72a6d81",
+            "usage": {
+              "inputTokens": 834,
+              "outputTokens": 299
+            },
+            "estimatedCost": {
+              "amount": 0.004658,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:a430b4401976be179cabe779e2c81e4d8770b0cc7b0fc6ac66179986f72a6d81",
+        "cacheFingerprint": "sha256:1aa8ebdbb0b6703b5e7dd60251b596f1978f3ec8b4949e0881d957b268aa291e"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

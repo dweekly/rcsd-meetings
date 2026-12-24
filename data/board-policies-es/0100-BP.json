@@ -2,13 +2,123 @@
   "code": "0100",
   "type": "BP",
   "titleEs": "Filosofía",
-  "contentTextEs": "Como parte de su responsabilidad de establecer una visión orientadora para el distrito, la Mesa Directiva de Educación desarrollará y revisará regularmente un conjunto de principios fundamentales que describa las creencias, valores o principios del distrito. La Mesa Directiva y el personal del distrito incorporarán esta filosofía en todos los programas y actividades del distrito.\n\nCreemos que los niños aprenden y tienen éxito\n\n- En un ambiente seguro con instrucción desafiante y enriquecedora.\n\n- Cuando todos los estudiantes y el personal cumplen con altas expectativas.\n\n- Cuando cada uno de nosotros apoya su desarrollo intelectual, físico, social y emocional.\n\n- Cuando tienen adultos que se preocupan por ellos en sus vidas.\n\n- En una comunidad que respeta los diversos orígenes y trata a todos de manera equitativa.\n\n- Cuando sus ideas y participación son alentadas y respetadas.\n\n- Cuando las familias apoyan activamente su aprendizaje.\n\n- Cuando trabajamos en asociación con las familias y la comunidad.\n\n- Cuando todos los empleados están altamente calificados, son valorados y respetados.\n\n- Cuando cada uno de nosotros actúa con la convicción de que cada niño puede y va a aprender.",
+  "contentTextEs": "Con el fin de establecer y apoyar una visión rectora para el distrito, la Mesa Directiva deberá desarrollar y revisar periódicamente principios fundamentales que describan las creencias, los valores y los postulados esenciales del distrito. La Mesa Directiva y el personal del distrito deberán incorporar esta filosofía en todos los programas y actividades del distrito.\n\nSi bien el mejoramiento escolar es un proceso dinámico que requiere flexibilidad e innovación para satisfacer las necesidades de los estudiantes en un mundo cambiante, creemos que todos los niños pueden y deben tener la oportunidad de aprender y tener éxito:\n\n\tEn un entorno seguro con una enseñanza estimulante y enriquecedora.\n\n\tCuando se tienen altas expectativas de todos los estudiantes y del personal.\n\n\tEl desarrollo profesional de la Mesa Directiva y del personal del distrito es esencial para el crecimiento y el éxito del distrito y de sus estudiantes.\n\n\tLas dificultades de aprendizaje y de conducta se identifican a tiempo y se atienden con apoyo e intervención oportunos y adecuados.\n\n\tCuando cada uno de nosotros apoya su desarrollo intelectual, físico, social y emocional para atender las necesidades del niño en su totalidad.\n\n\tCuando tienen en su vida adultos que se preocupan por ellos.\n\n\tEn una comunidad que respeta la diversidad de orígenes y trata a todos de manera equitativa.\n\n\tCuando se fomentan y respetan sus ideas y su participación.\n\n\tCuando las familias apoyan activamente su aprendizaje.\n\n\tCuando trabajamos en colaboración con las familias y la comunidad.\n\n\tCuando todos los empleados están altamente calificados, son valorados y respetados, y tienen la capacidad de guiar a los estudiantes hacia el logro y el crecimiento individual.\n\n\tCuando cada uno de nosotros actúa con la convicción de que todos los niños pueden aprender y aprenderán.\n\n\tSe deben atender las necesidades del niño en su totalidad, ya que la capacidad de los niños para aprender se ve afectada por las condiciones sociales, de salud y económicas, así como por otros factores fuera del salón de clases.\n\n\tLa identificación temprana de las dificultades de aprendizaje y de conducta, junto con el apoyo y la intervención oportunos y adecuados, contribuyen al éxito de los estudiantes.\n\n\tEl mejoramiento escolar es un proceso dinámico que requiere flexibilidad e innovación para satisfacer las necesidades de los estudiantes en un mundo cambiante.\n\n\tLa Mesa Directiva tiene la responsabilidad de abogar en nombre de todos los estudiantes, mantenerse al día sobre los asuntos legislativos que afectan la educación y establecer relaciones positivas con los representantes locales, estatales y federales.\n\n\tLa responsabilidad de los programas y las operaciones del distrito es compartida por toda la comunidad educativa, y la responsabilidad final recae en la Mesa Directiva como la expresión básica del gobierno representativo.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T16:52:48.783Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T11:42:34.389Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/0100-BP.json",
-    "sourceHash": "fd6d807b12ca5d1b9329929bfa3fb60994deac09f2c119604f83250b76ef3b1d",
+    "sourceHash": "1d508ae9640a3bbb912f822bf13b26830930ada52e36e8a981927c5193e7ae13",
+    "cacheFingerprint": "sha256:838b40978feecc0c5e4bd06bf3ef8bad913a7333ed926be99da0c1f59f39a436",
+    "llmInvocationIds": [
+      "policy-body-0100-bp-chunk-1-0f4843087be8a8d5"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-0100-bp-chunk-1-0f4843087be8a8d5",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:8884b641b9308880d2e454ba4368dc78444f3c06767156aa091c70e531ecc00f"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.0100-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:1d508ae9640a3bbb912f822bf13b26830930ada52e36e8a981927c5193e7ae13"
+          },
+          {
+            "datasetId": "rcsd.board-policy.0100-bp.translation-chunk-1",
+            "hash": "sha256:1d508ae9640a3bbb912f822bf13b26830930ada52e36e8a981927c5193e7ae13"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T11:42:27.865Z",
+            "completedAt": "2026-12-24T11:42:34.389Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:8884b641b9308880d2e454ba4368dc78444f3c06767156aa091c70e531ecc00f"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:f55c2990fc0880de206d8f8302abd39702391afa5a228e378744d46c1bacfaad",
+            "usage": {
+              "inputTokens": 1289,
+              "outputTokens": 1082
+            },
+            "estimatedCost": {
+              "amount": 0.013398,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:f55c2990fc0880de206d8f8302abd39702391afa5a228e378744d46c1bacfaad",
+        "cacheFingerprint": "sha256:0f4843087be8a8d5492ee9d1e7a33e55023731ee4d7f0885a79450de23a4b794"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

@@ -1,0 +1,124 @@
+{
+  "code": "5144.4",
+  "type": "AR",
+  "titleEs": "Asistencia obligatoria de padres o madres",
+  "contentTextEs": "Siempre que un maestro requiera que un padre/madre/tutor asista con su hijo/a a una parte del día escolar porque el menor haya cometido un acto especificado en Education Code 48900(i) o (k), el director deberá enviar al padre/madre/tutor un aviso por escrito de que su asistencia es obligatoria conforme a la ley.  (Education Code 48900.1)\n\nEl aviso deberá:\n\n- Informar al padre/madre/tutor la fecha en que se espera su presencia, la duración de la visita y por qué medios puede programar otra fecha\n\n- Indicar que, si el padre/madre/tutor no tiene medio de transporte a la escuela, puede viajar en el autobús escolar con el estudiante\n\n- Indicar al padre/madre/tutor que se reúna con el director después de la visita y antes de salir de la escuela\n\n- Indicar al padre/madre/tutor que se comunique con la escuela si hay factores razonables que le impedirían cumplir con el requisito de asistencia\n\nLa asistencia del padre/madre/tutor se limitará a la clase de la cual se sacó al estudiante. (Education Code 48900.1)\n\nEl padre/madre/tutor que haya recibido un aviso por escrito deberá asistir a la clase según se especifique en el aviso. Después de completar la visita al salón de clases y antes de salir de las instalaciones escolares, el padre/madre/tutor también deberá reunirse con el director o la persona designada.  (Education Code 48900.1)\n\nEn la reunión con el padre/madre/tutor del estudiante, el director o la persona designada deberá explicar las políticas de disciplina del distrito y de la escuela, incluidas las estrategias disciplinarias que pueden utilizarse para lograr una conducta adecuada de los estudiantes.\n\nCuando un padre/madre/tutor no responda a la solicitud de asistir a la escuela, el director o la persona designada deberá comunicarse con esa persona por cualquier método que mantenga la confidencialidad de los expedientes del estudiante.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:55:04.753Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/5144.4-AR.json",
+    "sourceHash": "355351c343be8fee6f24610a2bc26d7ca10a50e235d1162914fd68cd2c8c7f4c",
+    "cacheFingerprint": "sha256:9bdfe9317c2dfd20ffbc98aa6a8df7a7baa166be7a9e755358a53113a691f5d3",
+    "llmInvocationIds": [
+      "policy-body-5144.4-ar-chunk-1-069ec82599c2b192"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5144.4-ar-chunk-1-069ec82599c2b192",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:82fbcfdfdfe4012339bebc0f981a33fce989ea5d663f323f2ee223ddff9d3f9c"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5144.4-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:355351c343be8fee6f24610a2bc26d7ca10a50e235d1162914fd68cd2c8c7f4c"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5144.4-ar.translation-chunk-1",
+            "hash": "sha256:355351c343be8fee6f24610a2bc26d7ca10a50e235d1162914fd68cd2c8c7f4c"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:55:00.526Z",
+            "completedAt": "2026-12-24T13:55:04.752Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:82fbcfdfdfe4012339bebc0f981a33fce989ea5d663f323f2ee223ddff9d3f9c"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:91285b9342313d3223cf179333c03b5d0e81fde595efa57bbcc777f8fa332eb6",
+            "usage": {
+              "inputTokens": 1112,
+              "outputTokens": 693
+            },
+            "estimatedCost": {
+              "amount": 0.009154,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:91285b9342313d3223cf179333c03b5d0e81fde595efa57bbcc777f8fa332eb6",
+        "cacheFingerprint": "sha256:069ec82599c2b192571078fecb48d9c827846c1a6101a188b51b9297597f1fe8"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

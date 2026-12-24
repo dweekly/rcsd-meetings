@@ -1,0 +1,124 @@
+{
+  "code": "4219.25",
+  "type": "AR",
+  "titleEs": "Actividades políticas de los empleados",
+  "contentTextEs": "Ningún empleado tendrá prohibido solicitar o recibir fondos o contribuciones políticas para promover el apoyo o la derrota de una medida electoral durante el tiempo no laboral, incluyendo antes y después de la escuela, el periodo del almuerzo u otra interrupción programada del trabajo durante el día escolar.  (Education Code 7056)\n\nLos empleados del distrito no deberán:\n\n- Usar fondos, servicios, suministros, equipo, horas de trabajo u otros recursos públicos del distrito para instar a apoyar o rechazar cualquier medida electoral o candidato, incluyendo cualquier candidato a la elección de la Mesa Directiva  (Education Code 7054, 7056; Government Code 8314)\n\n- Usar el sello del distrito en cualquier material de campaña o envío postal masivo con la intención de engañar a los votantes, incluyendo, entre otras cosas, el uso de una reproducción o facsímil del sello de una manera que cree una impresión engañosa, errónea o falsa de que el documento está autorizado por la Mesa Directiva, un miembro de la Mesa Directiva o el distrito  (Elections Code 18304)\n\n- Durante las horas de trabajo, solicitar o recibir fondos o contribuciones políticas para promover la aprobación o la derrota de una medida electoral que afectaría la tasa de pago, las horas de trabajo, la jubilación, el servicio civil u otras condiciones de trabajo  (Education Code 7056)\n\n- Durante las horas de trabajo, solicitar o recibir fondos o contribuciones políticas para promover la aprobación o la derrota de otros tipos de medidas electorales\n\n- Usar equipo del distrito para la preparación o reproducción de materiales de campaña política\n\n- Colocar o distribuir materiales de campaña política en los salones de clases, a través de plataformas de aprendizaje a distancia o en la propiedad del distrito\n\n- Difundir materiales de campaña política a través del servicio de correo del distrito, el correo electrónico o los buzones del personal\n\n- Usar a los estudiantes para escribir, poner la dirección o distribuir materiales de campaña política\n\n- Presentar puntos de vista sobre determinados candidatos o medidas electorales en el salón de clases sin dar el mismo tiempo a la presentación de todas las perspectivas\n\n- Usar botones, gorras u otras prendas de vestir que expresen opiniones políticas sobre medidas electorales o candidatos durante el tiempo de instrucción\n\nActividades políticas de las organizaciones de empleados\n\nLas organizaciones de empleados no deberán usar fondos, servicios, suministros o equipo del distrito, tales como los buzones del personal o el sistema de correo del distrito, para instar a apoyar o rechazar cualquier medida electoral o candidato, incluyendo cualquier candidato a la elección de la Mesa Directiva.  (Education Code 7054)\n\nNinguna organización de empleados ni sus funcionarios, agentes o representantes tendrán prohibido solicitar o recibir fondos o contribuciones políticas para promover la aprobación o la derrota de una medida electoral durante el tiempo no laboral, incluyendo antes y después de la escuela, el periodo del almuerzo u otra interrupción programada del trabajo durante el día escolar.  (Education Code 7056)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:51:23.096Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4219.25-AR.json",
+    "sourceHash": "0d82acfe493ef59c8a14705166c9a288f94bce8c616b01f7c07a97e528c1ee29",
+    "cacheFingerprint": "sha256:3fe71f693289e7cdeeee04d2a79dbe11220d7e66624cc8ead6bbd409e0012dbf",
+    "llmInvocationIds": [
+      "policy-body-4219.25-ar-chunk-1-3d96c92d7e0d46f4"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4219.25-ar-chunk-1-3d96c92d7e0d46f4",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:f9cfdb8e512eaedaa8c371ae87f285ae8e3a20e7f37d1210901ca0ca2d19bef2"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4219.25-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:0d82acfe493ef59c8a14705166c9a288f94bce8c616b01f7c07a97e528c1ee29"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4219.25-ar.translation-chunk-1",
+            "hash": "sha256:0d82acfe493ef59c8a14705166c9a288f94bce8c616b01f7c07a97e528c1ee29"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:51:16.088Z",
+            "completedAt": "2026-12-24T13:51:23.096Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:f9cfdb8e512eaedaa8c371ae87f285ae8e3a20e7f37d1210901ca0ca2d19bef2"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:e650f6f29e01c3b3c71db2bbe4cca0242e286bcb54847bae6fee7931c0a040eb",
+            "usage": {
+              "inputTokens": 1428,
+              "outputTokens": 1251
+            },
+            "estimatedCost": {
+              "amount": 0.015366,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:e650f6f29e01c3b3c71db2bbe4cca0242e286bcb54847bae6fee7931c0a040eb",
+        "cacheFingerprint": "sha256:3d96c92d7e0d46f439f7d7a532ff6ad34a3fa87c6a6d4950fa81dab28111c6b6"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

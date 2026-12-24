@@ -1,0 +1,124 @@
+{
+  "code": "4314",
+  "type": "BP",
+  "titleEs": "Transferencias",
+  "contentTextEs": "Empleados administrativos y de supervisión\n\nLa Mesa Directiva reconoce la importancia de colocar a los empleados en puestos que aprovechen al máximo sus habilidades y talentos, ayuden a mejorar el rendimiento estudiantil y brinden el mayor beneficio al distrito. \n\nPor recomendación del Superintendente o su designado, la Mesa Directiva aprobará el traslado o la rotación del personal administrativo o de supervisión al mismo puesto en otro lugar por razones que incluyen, entre otras, la necesidad de mejorar el rendimiento estudiantil y la eficiencia operativa, utilizar de manera más eficaz las habilidades y los talentos del empleado, brindar oportunidades de crecimiento profesional, ofrecer la oportunidad de evaluar a los empleados en diferentes entornos escolares o lugares, y atender de la mejor manera las necesidades generales del distrito.\n\nEl Superintendente o su designado establecerá procedimientos que permitan al personal administrativo o de supervisión solicitar un traslado a un puesto vacante.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:52:38.070Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4314-BP.json",
+    "sourceHash": "da1f8071166c62b1e4f1a1c99c308badf47a1d343e2f9ef506ff91cfdc16007d",
+    "cacheFingerprint": "sha256:f984d3457a124cbc1099ce8afa444024baf780a60c8e833fdd687101ab66d924",
+    "llmInvocationIds": [
+      "policy-body-4314-bp-chunk-1-53b2d8fbc9d0ff06"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4314-bp-chunk-1-53b2d8fbc9d0ff06",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:3db827cc271a8a31a13baf10d15bfb6cee6861caa88117b193da00f159387bca"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4314-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:da1f8071166c62b1e4f1a1c99c308badf47a1d343e2f9ef506ff91cfdc16007d"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4314-bp.translation-chunk-1",
+            "hash": "sha256:da1f8071166c62b1e4f1a1c99c308badf47a1d343e2f9ef506ff91cfdc16007d"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:52:35.500Z",
+            "completedAt": "2026-12-24T13:52:38.070Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:3db827cc271a8a31a13baf10d15bfb6cee6861caa88117b193da00f159387bca"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:aca9a6e0a52d851837c50c06853ea17b07ffbc9cc4bd8799471ab47e631c3fd2",
+            "usage": {
+              "inputTokens": 881,
+              "outputTokens": 376
+            },
+            "estimatedCost": {
+              "amount": 0.005522,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:aca9a6e0a52d851837c50c06853ea17b07ffbc9cc4bd8799471ab47e631c3fd2",
+        "cacheFingerprint": "sha256:53b2d8fbc9d0ff06be99c3ee285d3254c220a4908496fb1b3b9ec5c76ccac9d9"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

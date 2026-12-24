@@ -2,13 +2,123 @@
   "code": "4313.2",
   "type": "BP",
   "titleEs": "Degradación/reasignación",
-  "contentTextEs": "La Mesa Directiva podrá autorizar la degradación o reasignación de cualquier empleado administrativo o de supervisión, a recomendación del Superintendente o su designado, y cuando se determine que dicha acción es en el mejor interés del distrito.\n\nEl Superintendente o su designado se asegurará de que el distrito cumpla con todos los plazos legales aplicables y los procedimientos de debido proceso cuando un empleado vaya a ser degradado o reasignado.",
+  "contentTextEs": "Empleados administrativos certificados\n\nEl personal directivo certificado permanente no tiene derecho a derechos de antigüedad en sus puestos administrativos. Sin embargo, dicho personal obtendrá y/o conservará la antigüedad que haya adquirido por su servicio como maestro de aula o administrador de plantel de conformidad con Education Code 44893, 44894 o 44956.5.\n\nRelevo o reasignación de administradores certificados al final del año\n\nA más tardar el 15 de marzo, se notificará al empleado, ya sea por correo registrado o en persona, que puede ser relevado de su puesto o reasignado para el siguiente año escolar. Si el aviso se entrega al empleado en persona, el distrito deberá obtener su firma como acuse de recibo del aviso en la copia del aviso por escrito que conserva el distrito. (Education Code 44951)\n\nSi el aviso del 15 de marzo indica que el relevo o la reasignación es solo una posibilidad, la Mesa Directiva deberá tomar medidas adicionales para relevar o reasignar al empleado antes del nuevo año escolar y deberá enviarle un segundo aviso a más tardar el 30 de junio en el que se indique que ha sido relevado o reasignado.\n\nSi el empleado va a ser relevado o reasignado a un puesto de maestro, la Mesa Directiva deberá entregarle, a solicitud del empleado, una declaración por escrito de los motivos del relevo o la reasignación. Si los motivos incluyen incompetencia como administrador o supervisor, el distrito deberá haber completado una evaluación del empleado dentro del período de 60 días inmediatamente anterior a la fecha del aviso. (Education Code 44896)",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:11:12.903Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:52:35.499Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/4313.2-BP.json",
-    "sourceHash": "a0a30f543d9be6ffdd0fca5f1398b39d2354759a6d55caeb16c6f9ae244af87d",
+    "sourceHash": "c73b99fece7e61cc06228ddf4c2424d23c8e92ce8fb74c9d42253478b2aa8464",
+    "cacheFingerprint": "sha256:bf31a467e874e77e0f694905d587285463c32075d2b17eeec5c05f5dc7e7e54f",
+    "llmInvocationIds": [
+      "policy-body-4313.2-bp-chunk-1-cee445ac04267134"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4313.2-bp-chunk-1-cee445ac04267134",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:84b0490830c627b8d4163d00d2493cc8886459d2793df9498e9d2cd818d7f56a"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4313.2-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:c73b99fece7e61cc06228ddf4c2424d23c8e92ce8fb74c9d42253478b2aa8464"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4313.2-bp.translation-chunk-1",
+            "hash": "sha256:c73b99fece7e61cc06228ddf4c2424d23c8e92ce8fb74c9d42253478b2aa8464"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:52:30.726Z",
+            "completedAt": "2026-12-24T13:52:35.499Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:84b0490830c627b8d4163d00d2493cc8886459d2793df9498e9d2cd818d7f56a"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:00a5313cdf6624c0de43ab77cf8891721fc77ce7201f13a61af05bcfe15508a6",
+            "usage": {
+              "inputTokens": 1044,
+              "outputTokens": 688
+            },
+            "estimatedCost": {
+              "amount": 0.008968,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:00a5313cdf6624c0de43ab77cf8891721fc77ce7201f13a61af05bcfe15508a6",
+        "cacheFingerprint": "sha256:cee445ac0426713441927f0995f13294159b4a99048c512d9c5fab9dd3ffc2f4"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

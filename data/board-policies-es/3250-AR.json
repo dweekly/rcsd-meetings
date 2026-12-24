@@ -2,13 +2,123 @@
   "code": "3250",
   "type": "AR",
   "titleEs": "Tarifas de transporte",
-  "contentTextEs": "Cuando la Mesa Directiva lo apruebe, el distrito podrá cobrar tarifas de transporte a los estudiantes que viajan hacia y desde la escuela. (Education Code 39807.5)\n\nCon la aprobación de la Mesa Directiva, el distrito también podrá cobrar tarifas de transporte por:\n\n\tParticipantes en un programa comunitario de recreación ofrecido conforme a Education Code 10900-10914.5 (Education Code 10913, 39835)\n\tEstudiantes que viajan entre las escuelas regulares de tiempo completo a las que asisten y las clases ocupacionales regulares de tiempo completo proporcionadas por un centro o programa de ocupaciones regional (Education Code 39807.5)\n\tEstudiantes que viajan hacia y desde un lugar de empleo durante el verano en relación con un programa de empleo de verano para jóvenes (Education Code 39837)\n\nEl monto total que el distrito reciba del estado y de las tarifas de los padres/tutores no deberá exceder el costo operativo real del transporte de casa a la escuela durante el año fiscal. Si se cobran tarifas en exceso debido a errores en los costos estimados, las tarifas se reducirán en los años siguientes. (Education Code 10913, 39801.5, 39809.5, 39837)\n\nLos pases y boletos de autobús se venderán de forma electrónica, cuando estén disponibles, y en todas las escuelas del distrito y en la oficina del distrito. No se cobrará dinero en los autobuses escolares.",
+  "contentTextEs": "Cuando la Mesa Directiva lo apruebe, el distrito podrá cobrar cuotas de transporte a los estudiantes que viajen de ida y vuelta a la escuela. (Education Code 39807.5)\n\nCon la aprobación de la Mesa Directiva, el distrito también podrá cobrar cuotas de transporte para:\n\n- Los participantes en un programa de recreación comunitaria que se ofrezca conforme a Education Code 10900-0914.5 (Education Code 10913, 39835)\n\n- Los estudiantes que viajen entre las escuelas a las que asisten regularmente a tiempo completo y las clases ocupacionales regulares de tiempo completo que ofrezca un centro o programa ocupacional regional (Education Code 39807.5)\n\n- Los estudiantes que viajen de ida y vuelta a un lugar de empleo durante el verano en relación con un programa de empleo de verano para jóvenes (Education Code 39837)\n\nLa cantidad total que el distrito reciba del estado y de las cuotas de los padres/tutores no deberá exceder el costo real de operación del transporte entre el hogar y la escuela durante el año fiscal. Si se cobran cuotas en exceso debido a errores en los costos estimados, las cuotas se reducirán en los años siguientes. (Education Code 10913, 39801.5, 39809.5, 39837)\n\nLos pases y boletos de autobús se venderán de manera electrónica, si está disponible, y en todas las escuelas del distrito y en la oficina del distrito. No se cobrará dinero en los autobuses escolares.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T16:58:25.584Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:47:38.910Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/3250-AR.json",
-    "sourceHash": "0fc3f1dd9a527b5b21af3ec0c7a4a0116f7e1d5efb72ce504f24e0d3d403734b",
+    "sourceHash": "5238def927743e97f5920de5631f2ccdae54996b28a7009a21c99c0c3a8c72b2",
+    "cacheFingerprint": "sha256:d6100568a32786368ca1a278d849ddfc320ab7140f42782d07cd9f366722490b",
+    "llmInvocationIds": [
+      "policy-body-3250-ar-chunk-1-f54748d9074a7b21"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-3250-ar-chunk-1-f54748d9074a7b21",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:99d8b0bb096e5547ccbb440a326c9e9842fe9cc04bad5ec05ff5b14e18f70e94"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.3250-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:5238def927743e97f5920de5631f2ccdae54996b28a7009a21c99c0c3a8c72b2"
+          },
+          {
+            "datasetId": "rcsd.board-policy.3250-ar.translation-chunk-1",
+            "hash": "sha256:5238def927743e97f5920de5631f2ccdae54996b28a7009a21c99c0c3a8c72b2"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:47:35.298Z",
+            "completedAt": "2026-12-24T13:47:38.910Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:99d8b0bb096e5547ccbb440a326c9e9842fe9cc04bad5ec05ff5b14e18f70e94"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:3efeae401469fd15527dbb9697ef612749cc0f162291aba4f4c324b380b8ffbf",
+            "usage": {
+              "inputTokens": 979,
+              "outputTokens": 574
+            },
+            "estimatedCost": {
+              "amount": 0.007698,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:3efeae401469fd15527dbb9697ef612749cc0f162291aba4f4c324b380b8ffbf",
+        "cacheFingerprint": "sha256:f54748d9074a7b21f263b125e3a4e9c09ce4159f1c75ebcbd1a98c30b651af26"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

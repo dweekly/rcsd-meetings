@@ -2,13 +2,123 @@
   "code": "1000",
   "type": "BP",
   "titleEs": "Conceptos y funciones",
-  "contentTextEs": "La Mesa Directiva desea representar a la comunidad y ejercer liderazgo en la atención de los asuntos comunitarios relacionados con la educación. Con el fin de identificar las inquietudes de la comunidad y obtener su apoyo para las escuelas, la Mesa Directiva establecerá sistemas efectivos de comunicación bidireccional entre las escuelas y la comunidad.\n\nLas escuelas, los padres/tutores, los miembros de la comunidad y las organizaciones locales deben colaborar continuamente como socios. La Mesa Directiva y el Superintendente o su designado trabajarán junto con las agencias y organizaciones municipales y del condado para promover y facilitar servicios coordinados para los niños, y procurarán desarrollar alianzas con los negocios locales.\n\nLa Mesa Directiva reconoce que las escuelas son un recurso comunitario importante y alienta a los miembros de la comunidad a hacer un uso apropiado de las instalaciones escolares. También se alienta a los miembros de la comunidad a asistir a las reuniones de la Mesa Directiva, participar en las actividades escolares y tomar un interés activo en los asuntos que afectan a las escuelas. La Mesa Directiva y el Superintendente o su designado mantendrán bien informados a los miembros de la comunidad sobre las necesidades y los logros del distrito, y se asegurarán de que tengan oportunidades de participar en el desarrollo de políticas, programas y procesos de evaluación educativa.\n\nLa Mesa Directiva reconoce que su capacidad para cumplir con las expectativas de la comunidad en cuanto a un programa educativo de alta calidad depende del nivel de apoyo proporcionado por los gobiernos estatal y federal, así como por la comunidad. Por lo tanto, la Mesa Directiva estudiará los procesos y asuntos legislativos, establecerá relaciones continuas con los líderes estatales y locales y con los medios de comunicación, adoptará posiciones sobre asuntos clave, establecerá prioridades de promoción, y colaborará con otras organizaciones y coaliciones en los esfuerzos de promoción legislativa y legal.",
+  "contentTextEs": "La Mesa Directiva desea representar a la comunidad y ejercer liderazgo al atender los intereses de la comunidad relacionados con la educación. Con el fin de fomentar el apoyo al distrito y a las escuelas del distrito, promover la colaboración entre el distrito, los padres/tutores, los miembros de la comunidad y las organizaciones locales, e identificar y responder a las prioridades de la comunidad, la Mesa Directiva establecerá sistemas eficaces de comunicación en ambos sentidos entre el distrito y la comunidad.\n\nLa Mesa Directiva y el Superintendente o la persona designada trabajarán en conjunto con la ciudad, el condado y otras agencias y organizaciones locales para promover y facilitar servicios coordinados para los niños, y procurarán desarrollar alianzas con negocios y organizaciones locales.\n\nLa Mesa Directiva reconoce que las escuelas del distrito son un recurso importante para la comunidad y anima a los miembros de la comunidad a hacer un uso apropiado de las instalaciones escolares. También se anima a los miembros de la comunidad a asistir a las reuniones de la Mesa Directiva, participar en las actividades del distrito y de las escuelas, e interesarse activamente en los asuntos que afectan al distrito y a sus escuelas. La Mesa Directiva y el Superintendente o la persona designada mantendrán a los miembros de la comunidad bien informados sobre los programas, las necesidades y los logros del distrito y se asegurarán de que tengan oportunidades de participar en la elaboración de las decisiones del distrito, de acuerdo con el Estatuto de la Mesa Directiva 9005 - Normas de gobernanza.\n\nLa Mesa Directiva reconoce que su capacidad para cumplir con las expectativas de la comunidad de un programa educativo de alta calidad depende del nivel de financiamiento que proporcionen los gobiernos estatal y federal y del apoyo de la comunidad. En un esfuerzo por brindar la mejor experiencia educativa a los estudiantes del distrito, la Mesa Directiva estudiará los procesos y asuntos legislativos, establecerá relaciones continuas con líderes federales, estatales y locales y con los medios de comunicación, adoptará posturas sobre asuntos clave, fijará prioridades para las gestiones de defensa de intereses y colaborará con otras organizaciones y coaliciones en las gestiones de defensa legislativa y legal.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T16:55:13.954Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:46:59.922Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/1000-BP.json",
-    "sourceHash": "ec4155890585bf8af1f4d125dc39c05e91fda6cb24d8d8ade5aa7518f95b0109",
+    "sourceHash": "eccd3a823100cdbdca9ad3a68bf5e7886e62ce26e3516823bd23808ada0ca3d3",
+    "cacheFingerprint": "sha256:3875610322924a87f51734a69ff3510b537b64dcce7b18f1e65b539c86f43143",
+    "llmInvocationIds": [
+      "policy-body-1000-bp-chunk-1-58f1a4f131e5b481"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-1000-bp-chunk-1-58f1a4f131e5b481",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:fb6f0de684edb5de939bfbe13ca14ebf0e8aa6b5f607320a2bcbe2e4175af165"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.1000-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:eccd3a823100cdbdca9ad3a68bf5e7886e62ce26e3516823bd23808ada0ca3d3"
+          },
+          {
+            "datasetId": "rcsd.board-policy.1000-bp.translation-chunk-1",
+            "hash": "sha256:eccd3a823100cdbdca9ad3a68bf5e7886e62ce26e3516823bd23808ada0ca3d3"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:46:54.501Z",
+            "completedAt": "2026-12-24T13:46:59.922Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:fb6f0de684edb5de939bfbe13ca14ebf0e8aa6b5f607320a2bcbe2e4175af165"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:2a74b537002d2abff4e19f5a8432d72b0bf204d68d8ae591ec30dcbea94fa800",
+            "usage": {
+              "inputTokens": 1138,
+              "outputTokens": 858
+            },
+            "estimatedCost": {
+              "amount": 0.010856,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:2a74b537002d2abff4e19f5a8432d72b0bf204d68d8ae591ec30dcbea94fa800",
+        "cacheFingerprint": "sha256:58f1a4f131e5b481e6c76af489b8d37fce9427be8d6039921b8b4d0ffdde3303"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

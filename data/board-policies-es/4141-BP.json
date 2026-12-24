@@ -1,0 +1,124 @@
+{
+  "code": "4141",
+  "type": "BP",
+  "titleEs": "Contrato colectivo de trabajo",
+  "contentTextEs": "Personal certificado\n\nLa Mesa Directiva reconoce que los contratos colectivos de trabajo son acuerdos bilaterales y jurídicamente vinculantes con los representantes exclusivos de los empleados, relativos a los términos y condiciones de empleo. La Mesa Directiva se compromete a cumplir las disposiciones de cada contrato y espera que los contratos se administren de manera congruente y uniforme.\n\nDespués de la adopción del contrato colectivo de trabajo, el Superintendente o la persona designada revisará las políticas relacionadas de la Mesa Directiva y recomendará a la Mesa Directiva cualquier medida necesaria para mantener la congruencia con el contrato. Cuando una política de la Mesa Directiva esté en conflicto con una disposición del contrato colectivo de trabajo, el contrato será vinculante para los empleados cubiertos por los términos del contrato.  Cuando una ley esté en conflicto con una disposición del contrato colectivo de trabajo, la ley prevalecerá con respecto a los empleados a quienes se aplique dicha ley.\n\nA solicitud de la Public Employment Relations Board (Junta de Relaciones de Empleo Público), el Superintendente o la persona designada proporcionará, dentro de los 15 días siguientes a la solicitud, una copia del contrato por escrito y de cualquier enmienda.  (8 CCR 32120)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:49:48.783Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4141-BP.json",
+    "sourceHash": "b000ff620f176b1304dafb266f69a41239219ac6f6771b0c12bcc11c5d6d51d6",
+    "cacheFingerprint": "sha256:9ce0540a4b355a4065b0bb839e47328a453883c3fdafee472ae5e558b3d1fcdc",
+    "llmInvocationIds": [
+      "policy-body-4141-bp-chunk-1-bf7d438419339f5c"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4141-bp-chunk-1-bf7d438419339f5c",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:bf0c3000bd698e8e924f42cd4fe3dfd776769368e6c6567ba7c60409f05ef3e4"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4141-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:b000ff620f176b1304dafb266f69a41239219ac6f6771b0c12bcc11c5d6d51d6"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4141-bp.translation-chunk-1",
+            "hash": "sha256:b000ff620f176b1304dafb266f69a41239219ac6f6771b0c12bcc11c5d6d51d6"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:49:45.776Z",
+            "completedAt": "2026-12-24T13:49:48.782Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:bf0c3000bd698e8e924f42cd4fe3dfd776769368e6c6567ba7c60409f05ef3e4"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:91e1379df76f26ecf65a463cc2dafb4412d55f002145c0fc5d827a0838aae2d4",
+            "usage": {
+              "inputTokens": 957,
+              "outputTokens": 484
+            },
+            "estimatedCost": {
+              "amount": 0.006754,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:91e1379df76f26ecf65a463cc2dafb4412d55f002145c0fc5d827a0838aae2d4",
+        "cacheFingerprint": "sha256:bf7d438419339f5c08c97cebf9a5c4e07b4352b8bec8796f313716f1af557f2a"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

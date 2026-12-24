@@ -1,0 +1,124 @@
+{
+  "code": "6146.5",
+  "type": "BP",
+  "titleEs": "Requisitos de graduación de primaria y secundaria (middle school)",
+  "contentTextEs": "Para reconocer que se ha completado con éxito la educación primaria y secundaria intermedia, la Mesa Directiva otorgará diplomas de promoción de las escuelas primarias e intermedias, así como de las clases diurnas especiales y las clases vespertinas de los grados de primaria e intermedia.\n\nLos diplomas se otorgarán únicamente a los estudiantes que hayan completado el curso de estudios establecido por la ley y por el distrito. (Education Code 51402)\n\nAdemás, los estudiantes deberán cumplir con los requisitos del distrito para la promoción, con base en las calificaciones, las evaluaciones u otros indicadores, según se especifica en la política de la Mesa Directiva y en el reglamento administrativo.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:13.101Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6146.5-BP.json",
+    "sourceHash": "fc4148d2e3a731f6dbd40de730313bb633f04fdd54a056eff39d6ea2585f0bfe",
+    "cacheFingerprint": "sha256:e70f0aa08bedac965b584a71bdd4b34e5d13b5c377aa3a51f618c43429ab2a9b",
+    "llmInvocationIds": [
+      "policy-body-6146.5-bp-chunk-1-373d231fd542c18d"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6146.5-bp-chunk-1-373d231fd542c18d",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:986e2abfc85f9b8af63d1c998486b66f6f255e49ed10fe18e9df29cfac4f4c43"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6146.5-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:fc4148d2e3a731f6dbd40de730313bb633f04fdd54a056eff39d6ea2585f0bfe"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6146.5-bp.translation-chunk-1",
+            "hash": "sha256:fc4148d2e3a731f6dbd40de730313bb633f04fdd54a056eff39d6ea2585f0bfe"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:56:10.469Z",
+            "completedAt": "2026-12-24T13:56:13.101Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:986e2abfc85f9b8af63d1c998486b66f6f255e49ed10fe18e9df29cfac4f4c43"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:35f2607002bd0502164ecb7fa28a957e5260ec03cc4a6c48c1f4995e31496146",
+            "usage": {
+              "inputTokens": 770,
+              "outputTokens": 326
+            },
+            "estimatedCost": {
+              "amount": 0.0048,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:35f2607002bd0502164ecb7fa28a957e5260ec03cc4a6c48c1f4995e31496146",
+        "cacheFingerprint": "sha256:373d231fd542c18da085905d4773cb1ec96f9ba65bf8dbb76fcca51dc1c9046e"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

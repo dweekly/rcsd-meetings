@@ -2,13 +2,123 @@
   "code": "5141.23",
   "type": "BP",
   "titleEs": "Manejo del asma",
-  "contentTextEs": "La Mesa Directiva desea proporcionar sistemas de apoyo para los estudiantes con asma con el fin de reducir las ausencias escolares, ayudar a garantizar que dichos estudiantes reciban la intervención adecuada si los síntomas se presentan en la escuela, y permitirles participar en el programa educativo y en las actividades escolares en la mayor medida posible.\n\nEl Superintendente o su designado deberá involucrar a enfermeros escolares, otros profesionales de la salud, administradores escolares y educadores de salud en el desarrollo de estrategias para ayudar a proporcionar un entorno escolar saludable y seguro para los estudiantes con asma. También podrá involucrar a consejos o comités de salud escolar y a otras personas interesadas para garantizar que las estrategias del distrito estén coordinadas con otros programas y prácticas de salud escolar.\n\nLas estrategias del distrito incluirán, entre otras, procedimientos para identificar y atender las necesidades individuales de los estudiantes, brindar desarrollo profesional efectivo sobre los síntomas del asma y las responsabilidades del personal, e identificar y reducir los factores ambientales en las escuelas que puedan desencadenar y/o agravar los síntomas del asma.",
+  "contentTextEs": "La Mesa Directiva desea proporcionar sistemas de apoyo para los estudiantes con asma a fin de reducir las ausencias escolares, ayudar a asegurar que estos estudiantes reciban una intervención apropiada si se presentan síntomas en la escuela, y permitirles participar en el programa educativo y en las actividades escolares en la medida posible.\n\nEl Superintendente o su designado deberá involucrar a enfermeros escolares, otros profesionales de la salud, administradores escolares y educadores de salud en el desarrollo de estrategias para ayudar a proporcionar un ambiente escolar saludable y seguro para los estudiantes con asma. El Superintendente o su designado también puede involucrar a consejos de salud escolar, consejos de bienestar escolar y otras personas interesadas o comités pertinentes para asegurar que las estrategias del distrito se coordinen con otros programas y prácticas de salud escolar.\n\nLas estrategias del distrito deberán incluir, entre otros, procedimientos para identificar y atender las necesidades individuales de los estudiantes, proporcionar capacitación profesional eficaz sobre los síntomas del asma y las responsabilidades del personal, e identificar y reducir los factores ambientales en las escuelas que puedan desencadenar y/o empeorar los síntomas del asma.\n\nComo parte de las estrategias del distrito, el Superintendente o su designado puede hacer que haya inhaladores de albuterol de reserva disponibles en cada escuela para brindar ayuda médica de emergencia a cualquier persona que sufra, o que razonablemente se crea que sufre, dificultad respiratoria.  (Education Code 49414.7)\n\nLa administración de inhaladores de albuterol de reserva a los estudiantes deberá realizarse de acuerdo con la Política de la Mesa Directiva y el Reglamento Administrativo 5141.21 - Administración de medicamentos y monitoreo de condiciones de salud.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:18:16.254Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:54:34.116Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/5141.23-BP.json",
-    "sourceHash": "d2f1719615132e8718799a717779f92aa345a656ca032dc54bc361d68ee7df75",
+    "sourceHash": "5441dd46361d21ebf661d61c4c6c726cfa76dd22320956a711597c9cb3bc88f8",
+    "cacheFingerprint": "sha256:956d29b2c2ba1dd37549e82d55e80dc7dc059eeb9897b9c4b9b34dc766ec0e1b",
+    "llmInvocationIds": [
+      "policy-body-5141.23-bp-chunk-1-0b5b09f1185847f4"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5141.23-bp-chunk-1-0b5b09f1185847f4",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:b1ad267c51add228deac83aaf5ae7ab97425b74b6865498ef083d863f7c6acec"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5141.23-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:5441dd46361d21ebf661d61c4c6c726cfa76dd22320956a711597c9cb3bc88f8"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5141.23-bp.translation-chunk-1",
+            "hash": "sha256:5441dd46361d21ebf661d61c4c6c726cfa76dd22320956a711597c9cb3bc88f8"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:54:30.053Z",
+            "completedAt": "2026-12-24T13:54:34.115Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:b1ad267c51add228deac83aaf5ae7ab97425b74b6865498ef083d863f7c6acec"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:6e4062e1c1ec441afe13e622c5394b64d099b6f5e2f6375961252686db984481",
+            "usage": {
+              "inputTokens": 1060,
+              "outputTokens": 674
+            },
+            "estimatedCost": {
+              "amount": 0.00886,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:6e4062e1c1ec441afe13e622c5394b64d099b6f5e2f6375961252686db984481",
+        "cacheFingerprint": "sha256:0b5b09f1185847f447332055ee29f8a95f3c6e10de616621ffdb4aafbc4737d8"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

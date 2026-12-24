@@ -1,0 +1,124 @@
+{
+  "code": "6172.1",
+  "type": "AR",
+  "titleEs": "Inscripción simultánea en clases universitarias",
+  "contentTextEs": "Crédito\n\nEl estudiante, el padre/madre/tutor, el director de la escuela y el representante de la universidad deberán firmar un acuerdo por escrito con respecto a la inscripción del estudiante en cursos postsecundarios y los créditos que se otorgarán al completarlos satisfactoriamente. Se le informará al estudiante si los créditos que se obtendrán se consideran créditos académicos o créditos electivos, si los créditos cuentan para los requisitos de graduación de la preparatoria y si será necesario volver a completar el curso durante los años universitarios para cumplir con los requisitos de graduación universitaria.\n\nPara recibir crédito del distrito por los cursos completados en un colegio comunitario o en una universidad de cuatro años, el estudiante o el padre/madre/tutor deberá presentar un expediente académico que muestre que se completó el curso con una calificación aprobatoria.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:54.947Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6172.1-AR.json",
+    "sourceHash": "43b041af168e7b03b8317be10967e34463f33aa01cf068389de4ff34ef2849ad",
+    "cacheFingerprint": "sha256:7dae35f0dc6e1803b6f2b9fba8149cea6ce7ce64a13b21cfc0fbc5c10fa03b94",
+    "llmInvocationIds": [
+      "policy-body-6172.1-ar-chunk-1-e269caef9b778636"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6172.1-ar-chunk-1-e269caef9b778636",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:b28e205c895dd64758d548ec25ad9109b7e4bce298e27b788f13b6891f438ff8"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6172.1-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:43b041af168e7b03b8317be10967e34463f33aa01cf068389de4ff34ef2849ad"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6172.1-ar.translation-chunk-1",
+            "hash": "sha256:43b041af168e7b03b8317be10967e34463f33aa01cf068389de4ff34ef2849ad"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:56:52.532Z",
+            "completedAt": "2026-12-24T13:56:54.946Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:b28e205c895dd64758d548ec25ad9109b7e4bce298e27b788f13b6891f438ff8"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:21be4a4dc02828050ea4359cd5e41f1a98edfc96c25568c0597ef4402b85a5bd",
+            "usage": {
+              "inputTokens": 809,
+              "outputTokens": 308
+            },
+            "estimatedCost": {
+              "amount": 0.004698,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:21be4a4dc02828050ea4359cd5e41f1a98edfc96c25568c0597ef4402b85a5bd",
+        "cacheFingerprint": "sha256:e269caef9b7786367795fe719afee7f1bde0e24f6cb0bd92bb8a4d31a7146429"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

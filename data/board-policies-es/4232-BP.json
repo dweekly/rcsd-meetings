@@ -1,0 +1,124 @@
+{
+  "code": "4232",
+  "type": "BP",
+  "titleEs": "Publicación o creación de materiales",
+  "contentTextEs": "Empleados Clasificados\n\nLa Mesa Directiva reconoce la importancia de crear un ambiente de trabajo que anime a los empleados a innovar en la creación y el desarrollo de materiales de alta calidad para mejorar el rendimiento de los estudiantes y la eficiencia de las operaciones del distrito.\n\nEl Superintendente o la persona designada deberá supervisar el desarrollo de materiales de instrucción, programas de computadora y otros materiales que puedan protegerse con derechos de autor, creados por empleados, contratistas independientes y consultores. Un empleado, contratista independiente o consultor deberá notificar al Superintendente o a la persona designada su intención de publicar o registrar una obra desarrollada, en su totalidad o en parte, dentro del alcance de su empleo.\n\nLos materiales de instrucción, programas de computadora y otros materiales que puedan protegerse con derechos de autor desarrollados por un empleado dentro del alcance de su empleo serán propiedad del distrito.\n\nSi un empleado ha desarrollado material que puede protegerse con derechos de autor tanto en horas de trabajo como fuera de ellas, y el trabajo estaba dentro del alcance de su empleo, el Superintendente o la persona designada deberá negociar un contrato con el empleado para proteger el derecho del distrito en cuanto a la propiedad total o parcial de los derechos de autor.\n\nEl Superintendente o la persona designada deberá asegurarse de que todo contrato con un contratista independiente o consultor contenga una disposición que especifique el derecho del distrito a ser propietario de los derechos de autor de cualquier obra que el contratista o consultor produzca para el distrito.\n\nEl Superintendente o la persona designada puede obtener derechos de autor a nombre del distrito para todas las obras que puedan protegerse con derechos de autor desarrolladas por el distrito. Todas las regalías o ingresos provenientes de estos derechos de autor se usarán en beneficio del distrito. (Education Code 35170)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:51:30.426Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4232-BP.json",
+    "sourceHash": "415a0d035d89b0a84f4e0bee506e1fbcfa6242d27492f4b7c26181105524f4c2",
+    "cacheFingerprint": "sha256:7371a1ed347110d99f5ef9bf5901c2efb28f6335e27d262ca17e5e5719df046d",
+    "llmInvocationIds": [
+      "policy-body-4232-bp-chunk-1-03b398bbbd2e4cf6"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4232-bp-chunk-1-03b398bbbd2e4cf6",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:684c63e035767dc9dc6a7cf4d40b169f1f71f1f387436312df30c1105c8f9161"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4232-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:415a0d035d89b0a84f4e0bee506e1fbcfa6242d27492f4b7c26181105524f4c2"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4232-bp.translation-chunk-1",
+            "hash": "sha256:415a0d035d89b0a84f4e0bee506e1fbcfa6242d27492f4b7c26181105524f4c2"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:51:26.281Z",
+            "completedAt": "2026-12-24T13:51:30.425Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:684c63e035767dc9dc6a7cf4d40b169f1f71f1f387436312df30c1105c8f9161"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:6b5bd910bf4cb402e8f54004c85bb48d671099c3c3a139ed2ce056e30662100a",
+            "usage": {
+              "inputTokens": 1066,
+              "outputTokens": 691
+            },
+            "estimatedCost": {
+              "amount": 0.009042,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:6b5bd910bf4cb402e8f54004c85bb48d671099c3c3a139ed2ce056e30662100a",
+        "cacheFingerprint": "sha256:03b398bbbd2e4cf6442bdbba66029e1f41f84c1c2125f8aeb36709be40622802"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

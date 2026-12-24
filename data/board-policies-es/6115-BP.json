@@ -1,0 +1,124 @@
+{
+  "code": "6115",
+  "type": "BP",
+  "titleEs": "Ceremonias y conmemoraciones",
+  "contentTextEs": "La Mesa Directiva reconoce la importancia de que los estudiantes observen los días festivos, celebren acontecimientos de importancia cultural, histórica o actual, y reconozcan las contribuciones de personas sobresalientes en la sociedad. En los días designados por la Mesa Directiva, y según lo requiera la ley, el personal deberá ofrecer a los estudiantes actividades conmemorativas y experiencias educativas apropiadas para que puedan adquirir los conocimientos, las habilidades y los principios esenciales para ejercer una ciudadanía informada y responsable en una sociedad democrática.\n\nLas escuelas del distrito permanecerán cerradas en los días festivos especificados en Education Code 37220 y en cualquier otro día que la Mesa Directiva designe como festivo. La Mesa Directiva puede, mediante la adopción de una resolución, modificar la fecha en que las escuelas cierran en observancia de cualquier día festivo, excepto el Día de los Veteranos (Veterans Day), que se celebrará en su fecha real.  (Education Code 37220)\n\nAdemás, la Mesa Directiva puede, mediante la adopción de una resolución, autorizar que se exhiban banderas o pancartas simbólicas en apoyo de meses específicos de concientización.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:55:52.604Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6115-BP.json",
+    "sourceHash": "2695a4dbc1804e522e93eabe6e779e83eaf1848cd41cbd083287028587eaac79",
+    "cacheFingerprint": "sha256:a2ba9db56c35d20b06720378fdbf4bd121de3641a73410644387f8e895cef88f",
+    "llmInvocationIds": [
+      "policy-body-6115-bp-chunk-1-842f733d72ffe4be"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6115-bp-chunk-1-842f733d72ffe4be",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:9eed763f895516528e95d2dfc20fdd613956759b4c9e6dd95a39d6d67b4dd3c1"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6115-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:2695a4dbc1804e522e93eabe6e779e83eaf1848cd41cbd083287028587eaac79"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6115-bp.translation-chunk-1",
+            "hash": "sha256:2695a4dbc1804e522e93eabe6e779e83eaf1848cd41cbd083287028587eaac79"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:55:49.614Z",
+            "completedAt": "2026-12-24T13:55:52.604Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:9eed763f895516528e95d2dfc20fdd613956759b4c9e6dd95a39d6d67b4dd3c1"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:62c5ad362eda736707b540f515effe369e53df4107841dd4a76a1727c64f9565",
+            "usage": {
+              "inputTokens": 921,
+              "outputTokens": 443
+            },
+            "estimatedCost": {
+              "amount": 0.006272,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:62c5ad362eda736707b540f515effe369e53df4107841dd4a76a1727c64f9565",
+        "cacheFingerprint": "sha256:842f733d72ffe4be5ea85667392f11cfe1a4bb4acbb2a16fbd97b03103bc1833"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

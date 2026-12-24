@@ -2,13 +2,123 @@
   "code": "3270",
   "type": "BP",
   "titleEs": "Venta y disposición de libros, equipos y materiales",
-  "contentTextEs": "Cuando los libros, equipos y suministros de propiedad del distrito se vuelvan inutilizables, queden obsoletos o ya no sean necesarios, el Superintendente o su designado deberá identificar estos artículos ante la Mesa Directiva, junto con su valor estimado y una recomendación de que sean vendidos o desechados mediante uno de los métodos establecidos en la ley y en los reglamentos administrativos. Con la aprobación de la Mesa Directiva, el Superintendente o su designado organizará la venta o el desecho de dichos artículos.\n\nLos materiales didácticos podrán considerarse obsoletos o inutilizables cuando:\n\n- Contengan información que haya quedado inexacta o incompleta debido a nuevos descubrimientos o tecnologías\n\n- Hayan sido reemplazados por versiones o ediciones más recientes del mismo material y no tengan ningún valor previsible en otras áreas de instrucción\n\n- Contengan referencias denigrantes, estereotipadas o condescendientes hacia personas por razón de su sexo u orientación sexual, miembros de grupos raciales, étnicos, religiosos, vocacionales o culturales, o personas con discapacidades físicas o mentales\n\n- Hayan sido inspeccionados y se haya determinado que están dañados más allá de su uso o reparación\n\nEl Superintendente o su designado establecerá los procedimientos que se utilizarán al vender equipos respecto de los cuales el gobierno federal tiene derecho a recibir la totalidad o parte de los ingresos obtenidos. Dichos procedimientos deberán garantizar un nivel razonable de competencia con el fin de obtener los mayores ingresos posibles.",
+  "contentTextEs": "La Mesa Directiva reconoce su responsabilidad fiscal de maximizar el uso de los equipos, suministros, materiales de instrucción y otros bienes muebles del distrito, al mismo tiempo que proporciona recursos actualizados que faciliten el aprendizaje de los estudiantes y el funcionamiento eficaz del distrito. Cuando la Mesa Directiva, por recomendación del Superintendente o su designado, declare que cualquier bien mueble propiedad del distrito es inservible, obsoleto o ya no se necesita, la Mesa Directiva determinará el valor estimado del bien y decidirá si este se donará, se venderá o se desechará de otra manera, según lo dispuesto por la ley y el reglamento administrativo.\n\nLa Mesa Directiva aprobará el precio y las condiciones de cualquier venta o arrendamiento de bienes muebles del distrito.\n\nSi los miembros de la Mesa Directiva que estén presentes en una reunión acuerdan por unanimidad que el valor de los bienes, ya sea uno o más artículos, no supera los $2,500, los bienes podrán venderse sin anunciar una convocatoria para recibir ofertas.  (Education Code 17546)\n\nSi los miembros de la Mesa Directiva que estén presentes en una reunión determinan por unanimidad que el valor de los bienes es insuficiente para cubrir los costos de organizar una venta, los bienes podrán donarse a una organización benéfica que la Mesa Directiva considere apropiada o podrán desecharse en el basurero público local.  (Education Code 17546)\n\nLos materiales de instrucción se considerarán obsoletos o inservibles para el distrito si han sido reemplazados por ediciones más recientes o por nuevos materiales seleccionados por la Mesa Directiva, no están alineados con las normas académicas o el plan de estudios del distrito y no tienen un valor previsible en otras áreas de instrucción. Dichos materiales podrán venderse o donarse si continúan cumpliendo fines educativos que beneficiarían a otras personas fuera del distrito. Los materiales de instrucción no son apropiados para la venta o donación si cumplen con cualquiera de los siguientes criterios:\n\n\tContienen información que ha quedado inexacta o incompleta debido a nuevas investigaciones o tecnologías\n\n\tContienen referencias degradantes, estereotipadas o condescendientes hacia cualquier grupo de personas protegido contra la discriminación por la ley o por una política de la Mesa Directiva\n\n\tEstán dañados al grado de que ya no se pueden usar ni reparar\n\nEl Superintendente o su designado establecerá los procedimientos que se deberán seguir siempre que el distrito venda equipos o suministros adquiridos originalmente con una subvención o subsubvención federal. Dichos procedimientos deberán estar diseñados para garantizar el mayor rendimiento posible.  (2 CFR 200.313)",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T16:58:56.471Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:47:44.998Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/3270-BP.json",
-    "sourceHash": "43cefdcbbdf7229151c0d3036afc1a178b518621ffa281690c5988335591401c",
+    "sourceHash": "d4a2d098d49143fc1a0e9187d1edcddb2d56ac8ba38346d32faa2828f576af0d",
+    "cacheFingerprint": "sha256:71570a9f60fb918206205dbc1cebf3b142a1dc53c32bc967bad0a68d55983d4a",
+    "llmInvocationIds": [
+      "policy-body-3270-bp-chunk-1-ba0e70255624e060"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-3270-bp-chunk-1-ba0e70255624e060",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:48a6906e632c7e36871fe2d75ca19b505ee38bfe82c66bb8d7da6e50d203d613"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.3270-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:d4a2d098d49143fc1a0e9187d1edcddb2d56ac8ba38346d32faa2828f576af0d"
+          },
+          {
+            "datasetId": "rcsd.board-policy.3270-bp.translation-chunk-1",
+            "hash": "sha256:d4a2d098d49143fc1a0e9187d1edcddb2d56ac8ba38346d32faa2828f576af0d"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:47:38.912Z",
+            "completedAt": "2026-12-24T13:47:44.997Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:48a6906e632c7e36871fe2d75ca19b505ee38bfe82c66bb8d7da6e50d203d613"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:74765e24e72f75be3ac6c6d4986794353d70adf21d17ff6cdecf3e747581804d",
+            "usage": {
+              "inputTokens": 1317,
+              "outputTokens": 1015
+            },
+            "estimatedCost": {
+              "amount": 0.012784,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:74765e24e72f75be3ac6c6d4986794353d70adf21d17ff6cdecf3e747581804d",
+        "cacheFingerprint": "sha256:ba0e70255624e0602b2df0782fb27a3dbaace4abbdb81cf9a8d6b34c83100e9d"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

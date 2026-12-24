@@ -2,13 +2,123 @@
   "code": "6164.5",
   "type": "BP",
   "titleEs": "Equipos de éxito estudiantil",
-  "contentTextEs": "La Mesa Directiva fomenta la colaboración entre padres/tutores, maestros, personal de recursos, administradores y estudiantes para evaluar las fortalezas y necesidades de los estudiantes que presentan dificultades académicas, de asistencia escolar o de conducta, y para identificar estrategias y programas que puedan ayudarles. El Superintendente o su designado establecerá equipos de éxito estudiantil según sea necesario para atender las necesidades individuales de los estudiantes.\n\nEl Superintendente o su designado establecerá un proceso para iniciar las referencias de estudiantes al equipo de éxito estudiantil.\n\nCada equipo de éxito estudiantil desarrollará estrategias de intervención para apoyar al estudiante. Dichas estrategias pueden incluir cambios en la ubicación del programa o en los métodos de enseñanza, recomendación de servicios educativos complementarios, estrategias de participación de los padres, intervenciones de conducta, disciplina, referencias a otras agencias o recursos, y/u otras intervenciones apropiadas.\n\nEl equipo de éxito estudiantil supervisará el progreso del estudiante, evaluará en qué medida se han implementado las estrategias recomendadas y desarrollará intervenciones adicionales según sea necesario.",
+  "contentTextEs": "La Mesa Directiva fomenta la colaboración de los padres/tutores, el personal certificado y clasificado, los administradores y/o el estudiante, según corresponda, para evaluar las fortalezas y necesidades de los estudiantes que tengan dificultades académicas, de asistencia, sociales, emocionales o de conducta, y para identificar estrategias y programas que puedan ayudar a dichos estudiantes a desarrollar al máximo su potencial.  El Superintendente o la persona designada establecerá equipos para el éxito estudiantil (student success teams, SST), según sea necesario, para atender las necesidades individuales de los estudiantes.\n\nEl Superintendente o la persona designada establecerá y mantendrá un proceso para iniciar la remisión de estudiantes a los SST, la cual puede incluir la remisión por parte del personal del distrito, los padres/tutores y/o representantes de agencias.  El Superintendente o la persona designada también puede establecer y mantener un proceso para responder a las remisiones a los SST, el cual puede incluir una determinación por parte del distrito sobre si se convocará un SST para un estudiante en particular.\n\nCada SST recopilará y analizará los datos pertinentes del estudiante, según corresponda.  El SST también puede revisar el historial educativo del estudiante, muestras de su trabajo, sus fortalezas y áreas de crecimiento, e identificar los recursos y estrategias disponibles.\n\nCada SST desarrollará un plan para apoyar al estudiante que incorpore estrategias de intervención.  Dichas estrategias pueden incluir cambios en la colocación en programas o en los métodos de enseñanza, la recomendación de servicios educativos suplementarios, estrategias de participación de los padres, intervenciones sociales, emocionales y/o de conducta, medidas disciplinarias, remisiones a otras agencias o recursos, y/u otras intervenciones apropiadas.\n\nEl SST supervisará el progreso del estudiante, evaluará en qué medida se han implementado las estrategias recomendadas, hará ajustes al plan y desarrollará intervenciones adicionales según sea necesario.\n\nEl proceso del SST no retrasará ni negará una remisión para una evaluación a fin de determinar la elegibilidad para educación especial, según lo exijan las leyes estatales o federales.\n\nEl Superintendente o la persona designada puede integrar los SST al sistema de apoyo de múltiples niveles del distrito, incluyendo la identificación de los estudiantes que necesitan apoyo adicional, el o los niveles de apoyo, las intervenciones apropiadas, la supervisión del progreso y si se ha cumplido la meta de la intervención.\n\nPara fortalecer la eficacia de los SST, el Superintendente o la persona designada puede ofrecer capacitación al personal en la identificación de estudiantes que puedan necesitar apoyo adicional, la implementación de intervenciones medibles y específicas, y la supervisión del progreso y del logro de las metas.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:28:22.035Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:56:53.679Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/6164.5-BP.json",
-    "sourceHash": "7fc61d7cc9fe225fce9bfcdf91f061c9298ecec471b94a35178cdbe89979d441",
+    "sourceHash": "de73044ceb18741b0fd5e7d3ac8dab419f9362241bf1826b1ca78a8010cdc6b4",
+    "cacheFingerprint": "sha256:8aa59e92147825a8554ba21b8845b32484ef026084daf560eaa17a14c692ed31",
+    "llmInvocationIds": [
+      "policy-body-6164.5-bp-chunk-1-552ea961035abeed"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6164.5-bp-chunk-1-552ea961035abeed",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:264999968a93b61f6cca98e2daa89bd3302c3ca40a70b21c9c1cde047528f0e1"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6164.5-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:de73044ceb18741b0fd5e7d3ac8dab419f9362241bf1826b1ca78a8010cdc6b4"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6164.5-bp.translation-chunk-1",
+            "hash": "sha256:de73044ceb18741b0fd5e7d3ac8dab419f9362241bf1826b1ca78a8010cdc6b4"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:56:47.883Z",
+            "completedAt": "2026-12-24T13:56:53.679Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:264999968a93b61f6cca98e2daa89bd3302c3ca40a70b21c9c1cde047528f0e1"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:900c9a7ea5274a607648469f804e8d0ec8db1269fea4c5c2f55901743e1327f7",
+            "usage": {
+              "inputTokens": 1312,
+              "outputTokens": 1033
+            },
+            "estimatedCost": {
+              "amount": 0.012954,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:900c9a7ea5274a607648469f804e8d0ec8db1269fea4c5c2f55901743e1327f7",
+        "cacheFingerprint": "sha256:552ea961035abeed719358c21825c5327c3baff44a2f12d2d9c8ad704783b5f7"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

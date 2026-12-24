@@ -1,0 +1,124 @@
+{
+  "code": "0000",
+  "type": "BP",
+  "titleEs": "Visión",
+  "contentTextEs": "La Mesa Directiva considera que un propósito y un rumbo claramente establecidos para el distrito constituyen la base para la mejora continua y la rendición de cuentas. La Mesa Directiva adoptará una visión a largo plazo para los programas y actividades del distrito que se centre en el rendimiento y el bienestar de todos los estudiantes y que refleje la importancia de preparar a los estudiantes para el futuro en lo académico, profesional y personal. La visión reconocerá el papel singular de los estudiantes, padres/tutores, personal y socios comunitarios en contribuir a una educación de alta calidad para todos los estudiantes. La visión del distrito puede incorporarse en su declaración de misión o propósito, filosofía o lema, metas a largo plazo, objetivos a corto plazo y planes integrales, como el Plan de Control Local y Rendición de Cuentas (Local Control and Accountability Plan, LCAP).\n\nEl Superintendente o la persona designada recomendará un proceso adecuado, con procedimientos, plazos y responsabilidades claramente definidos, para establecer, revisar y actualizar las declaraciones de visión del distrito. Este proceso incluirá una revisión de los documentos y datos pertinentes del distrito, incluyendo, entre otros, información sobre las características demográficas de los estudiantes, el rendimiento estudiantil, los programas actuales y los temas educativos emergentes. El proceso incorporará un análisis e identificación de las fortalezas del distrito y de las áreas en las que se necesita crecimiento. Se solicitarán las opiniones y sugerencias de los padres/tutores, estudiantes, personal y miembros de la comunidad por medio de métodos como encuestas, grupos de enfoque, comités asesores y/o reuniones y foros públicos.\n\nLa Mesa Directiva revisará anualmente las declaraciones de visión del distrito, junto con la actualización del LCAP, para asegurar la coherencia entre todos los documentos que establecen el rumbo del distrito. Después de estas revisiones, la Mesa Directiva puede modificar o reafirmar el rumbo que ha establecido para el distrito.\n\nEl Superintendente o la persona designada comunicará la visión del distrito al personal, a los padres/tutores y a la comunidad.\n\nLas decisiones de la Mesa Directiva sobre el plan de estudios, las políticas, el presupuesto, los contratos colectivos de trabajo y otras operaciones del distrito estarán en consonancia con la visión del distrito. Además, el Superintendente o la persona designada se asegurará de que la implementación por parte del personal de los programas y actividades del distrito apoye el logro de la visión del distrito.\n\nEl Superintendente o la persona designada informará periódicamente a la Mesa Directiva sobre el progreso del distrito hacia la visión.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T11:42:34.027Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/0000-BP.json",
+    "sourceHash": "0393c0e25f60acbf7f936ed4d1fdff13c0004b96f60726834512127c8d557ccc",
+    "cacheFingerprint": "sha256:382722245a705fa5f8d179e9951787c7e4c973ca342ec525f4cb84c4a37e0054",
+    "llmInvocationIds": [
+      "policy-body-0000-bp-chunk-1-c6e36ce9ea928ef0"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-0000-bp-chunk-1-c6e36ce9ea928ef0",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:d8b9f4f08d34bef9511c4274accfa0e77f4fccc127582233661651480a371bfd"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.0000-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:0393c0e25f60acbf7f936ed4d1fdff13c0004b96f60726834512127c8d557ccc"
+          },
+          {
+            "datasetId": "rcsd.board-policy.0000-bp.translation-chunk-1",
+            "hash": "sha256:0393c0e25f60acbf7f936ed4d1fdff13c0004b96f60726834512127c8d557ccc"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T11:42:27.851Z",
+            "completedAt": "2026-12-24T11:42:34.027Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:d8b9f4f08d34bef9511c4274accfa0e77f4fccc127582233661651480a371bfd"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:7bbbe850f99ff5d83e66f0d82826cb16575fde0346b3372807259c8c8efbf1f6",
+            "usage": {
+              "inputTokens": 1288,
+              "outputTokens": 976
+            },
+            "estimatedCost": {
+              "amount": 0.012336,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:7bbbe850f99ff5d83e66f0d82826cb16575fde0346b3372807259c8c8efbf1f6",
+        "cacheFingerprint": "sha256:c6e36ce9ea928ef00ed17f53018fe1c5d578e466e824e3f0cebd970b1f3cd6e1"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "code": "7111",
+  "type": "AR",
+  "titleEs": "Evaluación de los edificios existentes",
+  "contentTextEs": "El Superintendente o la persona designada evaluará periódicamente la idoneidad, el diseño y las condiciones de las instalaciones existentes del distrito para determinar si satisfacen las necesidades del programa de instrucción y ofrecen un ambiente saludable y agradable para los estudiantes y el personal. También determinará si las instalaciones del distrito cumplen con los requisitos legales de seguridad y solidez estructural, acceso para las personas con discapacidades y conservación de energía.\n\nAdemás, el Superintendente o la persona designada calculará con regularidad la capacidad de los edificios escolares existentes para alojar adecuadamente a los estudiantes actuales del distrito y la inscripción proyectada.\n\nToda necesidad identificada de reparación, modernización o construcción se incorporará al proceso de planificación de instalaciones del distrito.\n\nSeguridad estructural\n\nEn caso de que el Department of General Services, o cualquier ingeniero estructural con licencia o arquitecto con licencia, determine e informe a la Mesa Directiva que un edificio del distrito no es seguro para su uso, el Superintendente o la persona designada obtendrá de inmediato un estimado del costo de las reparaciones o la reconstrucción necesarias para que el edificio cumpla con las normas legales de seguridad estructural. La Mesa Directiva establecerá un sistema de prioridades para la reparación, reconstrucción o reemplazo de los edificios escolares que no sean seguros.  (Education Code 17367)\n\nTodo edificio o estructura escolar reubicable deberá cumplir con los requisitos de Education Code 17280-17317 y 17365-17374 relativos a la seguridad estructural. (Education Code 17291)\n\nEficiencia energética\n\nEn la medida en que haya servicios disponibles, el Superintendente o la persona designada organizará la auditoría energética de los edificios escolares para identificar el tipo y la cantidad de trabajo necesario para hacer mejoras de acondicionamiento en los edificios y obtener un estimado del ahorro de energía proyectado. El distrito puede celebrar contratos con empresas calificadas capaces de realizar estas mejoras de acondicionamiento en los edificios y puede pedir prestados fondos que no excedan la cantidad del ahorro de energía que se acumulará gracias a las mejoras de los edificios.  (Education Code 17651-17653)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:57:35.054Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/7111-AR.json",
+    "sourceHash": "0758a136c8d320d94bd2494a9a986415cdf2dfba0aeaa0b6d4fef74761961bc7",
+    "cacheFingerprint": "sha256:3f3aaf2c36fb13e29b157e255764453da73cc0db34bcbfae9efc7ecae3e67cd3",
+    "llmInvocationIds": [
+      "policy-body-7111-ar-chunk-1-26c7052c8f76b719"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-7111-ar-chunk-1-26c7052c8f76b719",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:13cf2679ff48013ba19a09f51b7f790c6401729749c9ffcdb6c7f66c79155160"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.7111-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:0758a136c8d320d94bd2494a9a986415cdf2dfba0aeaa0b6d4fef74761961bc7"
+          },
+          {
+            "datasetId": "rcsd.board-policy.7111-ar.translation-chunk-1",
+            "hash": "sha256:0758a136c8d320d94bd2494a9a986415cdf2dfba0aeaa0b6d4fef74761961bc7"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:30.276Z",
+            "completedAt": "2026-12-24T13:57:35.054Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:13cf2679ff48013ba19a09f51b7f790c6401729749c9ffcdb6c7f66c79155160"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:a65918496933c5c355e616b28adb3af41f36cd13725b0dac997933d13518a7a4",
+            "usage": {
+              "inputTokens": 1202,
+              "outputTokens": 818
+            },
+            "estimatedCost": {
+              "amount": 0.010584,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:a65918496933c5c355e616b28adb3af41f36cd13725b0dac997933d13518a7a4",
+        "cacheFingerprint": "sha256:26c7052c8f76b719007da68ec8281bf859662e6f0212912cf77a96436483ba58"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

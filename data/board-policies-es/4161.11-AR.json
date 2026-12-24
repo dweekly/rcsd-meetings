@@ -1,0 +1,124 @@
+{
+  "code": "4161.11",
+  "type": "AR",
+  "titleEs": "Permiso por accidente o enfermedad de trabajo",
+  "contentTextEs": "Personal certificado\n\nUn empleado que cumpla los requisitos tendrá derecho a una licencia por un accidente o enfermedad laboral que surja durante el desempeño de sus funciones asignadas.  (Education Code 44984, 45192)\n\nPara dicha licencia, al empleado se le concederán no más de 60 días hábiles en cualquier año fiscal por el mismo accidente o enfermedad laboral.\n\nPara tener derecho a la licencia por accidente o enfermedad laboral, un empleado certificado deberá haber prestado servicio en el distrito de manera continua durante al menos tres años.\n\nLa licencia permitida por accidente o enfermedad laboral no se acumulará de un año a otro.  (Education Code 44984, 45192)\n\nCuando un empleado se ausente de sus funciones debido a un accidente o enfermedad laboral: (Education Code 44043, 44044, 44984, 45192)\n\n- La licencia comenzará el primer día de ausencia.\n\n- Durante el período de ausencia, al empleado se le pagará la parte de su sueldo o salario que, sumada a la compensación otorgada conforme a las leyes estatales de compensación para trabajadores, no exceda su sueldo o salario normal.\n\n- La licencia se reducirá un día por cada día de ausencia autorizada, independientemente de cualquier compensación otorgada conforme a las leyes de compensación para trabajadores.\n\n- Cuando la licencia se extienda al siguiente año fiscal, el empleado tiene derecho únicamente a la cantidad de licencia no utilizada que le corresponda por la misma enfermedad o lesión.\n\nDurante cualquier licencia con goce de sueldo, el empleado deberá endosar a favor del distrito cualquier cheque de compensación para trabajadores que reciba a causa de un accidente o enfermedad laboral. El Superintendente o la persona designada emitirá entonces el pago del sueldo o salario normal del empleado menos las deducciones que correspondan, incluidas, entre otras, las contribuciones del empleado para la jubilación.  (Education Code 44043)\n\nLa ausencia por accidente o enfermedad laboral no se considerará una interrupción en el servicio del empleado. Un empleado que utilice dicha licencia conservará todo el estatus y los beneficios a los que de otro modo tendría derecho.\n\nCuando se haya agotado la licencia disponible por accidente o enfermedad laboral, se le notificará por escrito al empleado y se le ofrecerá la oportunidad de solicitar cualquier licencia adicional, con o sin goce de sueldo, que tenga disponible.  (Education Code 45192)\n\nAl vencer la licencia permitida por un accidente o enfermedad laboral, el empleado puede usar la licencia por enfermedad y lesión personal que se proporciona conforme a Education Code 44977, 44978, 44983 o 45191, según corresponda, siempre que dicha licencia, sumada a cualquier compensación para trabajadores que se siga otorgando, no resulte en un pago al empleado superior a su sueldo o salario completo.  (Education Code 44984, 45192)\n\nSi un empleado certificado no puede reanudar las funciones de su puesto después de agotar toda la licencia por enfermedad acumulada, incluido el período de cinco meses consecutivos que establece Education Code 44977, y si no se le coloca en otro puesto, se le colocará en una lista de recontratación por un período de 24 meses si es un empleado en período de prueba o de 39 meses si es un empleado permanente. Si el empleado llega a estar médicamente capacitado para reanudar sus funciones durante el período en que es elegible para la recontratación, se le reincorporará al empleo en un puesto para el cual tenga la credencial y las calificaciones necesarias.  (Education Code 44978.1)\n\nSi un empleado clasificado ha agotado todas las licencias disponibles, con o sin goce de sueldo, y no está médicamente capacitado para reanudar las funciones de su puesto, y si no se le coloca en otro puesto, se le colocará en una lista de recontratación por un período de 39 meses. Si llega a estar médicamente capacitado para reanudar sus funciones durante el período en que es elegible para la recontratación, se le empleará en un puesto vacante en la clase de su asignación anterior con preferencia sobre todos los demás candidatos, excepto aquellos que estén en una lista de recontratación establecida por falta de trabajo o falta de fondos, en cuyo caso se incluirá al empleado en la lista de acuerdo con las normas de antigüedad.  Si el empleado recibe el alta médica para regresar a sus funciones pero no acepta una asignación apropiada, será despedido.  (Education Code 45192)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:50:20.916Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4161.11-AR.json",
+    "sourceHash": "7b422066978759ecaef621ea123d61803d1ba9d47f20bd90d69b716ad4e4e37c",
+    "cacheFingerprint": "sha256:2b9a066053bdfea5221068025696c58967704675cb14ddad3ff6bcd448c61cb8",
+    "llmInvocationIds": [
+      "policy-body-4161.11-ar-chunk-1-59e93c6a403285e0"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4161.11-ar-chunk-1-59e93c6a403285e0",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:ffdebd979bb1292757d625cf5e39812d27cfc0f2df3867321713bdd7e475a613"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4161.11-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:7b422066978759ecaef621ea123d61803d1ba9d47f20bd90d69b716ad4e4e37c"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4161.11-ar.translation-chunk-1",
+            "hash": "sha256:7b422066978759ecaef621ea123d61803d1ba9d47f20bd90d69b716ad4e4e37c"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:50:12.129Z",
+            "completedAt": "2026-12-24T13:50:20.916Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:ffdebd979bb1292757d625cf5e39812d27cfc0f2df3867321713bdd7e475a613"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:c359dc3755494de5c53aeb5b4a127ade1ef5918a1ff378e9a717b1a8cfb9b3b6",
+            "usage": {
+              "inputTokens": 1784,
+              "outputTokens": 1629
+            },
+            "estimatedCost": {
+              "amount": 0.019858,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:c359dc3755494de5c53aeb5b4a127ade1ef5918a1ff378e9a717b1a8cfb9b3b6",
+        "cacheFingerprint": "sha256:59e93c6a403285e0036c086920df675ce5c5d0a353717e01134325365b7c1f84"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}
