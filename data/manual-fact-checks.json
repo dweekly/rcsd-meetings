@@ -1,0 +1,139 @@
+{
+  "_metadata": {
+    "description": "What a district page said when it was opened in a normal browser, for pages whose bot protection blocks scripts/verify-live-facts.mjs. Record what the page SAYS, even when it disagrees with data/schools.json or data/trustees.json: scripts/check-freshness.mjs compares them. Each entry counts for 14 days from checkedAt, and only while that page is blocked.",
+    "source": "https://www.rcsdk8.net/our-programs-and-services/our-superintendent",
+    "additionalSources": [
+      "https://adelanteselby.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://clifford.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://garfield.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://henryford.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://hoover.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://kennedy.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://mit.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://northstar.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://orion.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://roosevelt.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://roycloud.rcsdk8.net/our-school/meet-our-school-leadership",
+      "https://taft.rcsdk8.net/our-school/meet-our-school-leadership"
+    ],
+    "scrapedAt": "2026-12-24T10:42:00Z",
+    "method": "Each page opened by Claude in the Claude desktop app's browser and read from the page's \"Name | Title\" heading. No challenge appeared. Courtesy titles (Ms.) dropped, as the probe does."
+  },
+  "checks": [
+    {
+      "id": "principal:adelante-selby",
+      "kind": "principal",
+      "slug": "adelante-selby",
+      "observed": "Patricia Alcocer",
+      "interim": false,
+      "source": "https://adelanteselby.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:clifford",
+      "kind": "principal",
+      "slug": "clifford",
+      "observed": "Kristy Jackson",
+      "interim": false,
+      "source": "https://clifford.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:garfield",
+      "kind": "principal",
+      "slug": "garfield",
+      "observed": "Jennifer Knopf",
+      "interim": false,
+      "source": "https://garfield.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:henry-ford",
+      "kind": "principal",
+      "slug": "henry-ford",
+      "observed": "Enrique Pin",
+      "interim": false,
+      "source": "https://henryford.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:hoover",
+      "kind": "principal",
+      "slug": "hoover",
+      "observed": "Lupe Guzmán",
+      "interim": false,
+      "source": "https://hoover.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:kennedy",
+      "kind": "principal",
+      "slug": "kennedy",
+      "observed": "Dr. Rangel Fernández",
+      "interim": false,
+      "source": "https://kennedy.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:mckinley-mit",
+      "kind": "principal",
+      "slug": "mckinley-mit",
+      "observed": "Nick Fanourgiakis",
+      "interim": false,
+      "source": "https://mit.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:north-star",
+      "kind": "principal",
+      "slug": "north-star",
+      "observed": "Erin Kekos",
+      "interim": false,
+      "source": "https://northstar.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:orion",
+      "kind": "principal",
+      "slug": "orion",
+      "observed": "Winnie Chen",
+      "interim": false,
+      "source": "https://orion.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:roosevelt",
+      "kind": "principal",
+      "slug": "roosevelt",
+      "observed": "Dr. Shanna Laney",
+      "interim": false,
+      "source": "https://roosevelt.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:roy-cloud",
+      "kind": "principal",
+      "slug": "roy-cloud",
+      "observed": "Melissa Bowdoin",
+      "interim": false,
+      "source": "https://roycloud.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "principal:taft",
+      "kind": "principal",
+      "slug": "taft",
+      "observed": "Dr. Patricia Pelino",
+      "interim": true,
+      "source": "https://taft.rcsdk8.net/our-school/meet-our-school-leadership",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    },
+    {
+      "id": "superintendent:current",
+      "kind": "superintendent",
+      "observed": "Dr. Christian J. Rubalcaba",
+      "source": "https://www.rcsdk8.net/our-programs-and-services/our-superintendent",
+      "checkedAt": "2026-12-24T10:42:00Z"
+    }
+  ]
+}

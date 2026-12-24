@@ -4,7 +4,10 @@
  *
  * Each transcript is keyed by meeting date (not YouTube ID) for stable URLs.
  * Slim format: audio_duration + utterances (start, end, speaker, text) +
- * speaker map from chapter markers.
+ * speaker map from chapter markers. Names extracted from an earlier transcription
+ * of the same recording are left out, and an existing Spanish translation gets
+ * the same names (see lib/transcript-speakers.mjs). The pipeline runs this again
+ * after chapter markers, so names appear in the run that extracts them.
  *
  * Output: artifacts/transcripts-slim/{date}.json → R2 transcripts/{date}.json
  *
@@ -18,13 +21,14 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { execFileSync } from 'child_process';
+import { speakersFor, withSyncedSpeakers } from './lib/transcript-speakers.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 const AAI_DIR = resolve(ROOT, 'artifacts/transcripts-aai');
 const SLIM_DIR = resolve(ROOT, 'artifacts/transcripts-slim');
 const DATA_PATH = resolve(ROOT, 'data/meetings-data.json');
-const CHAPTER_PATH = resolve(ROOT, 'data/chapter-markers.json');
+const MARKER_CACHE_DIR = resolve(ROOT, 'data/chapter-markers-cache');
 
 mkdirSync(SLIM_DIR, { recursive: true });
 
@@ -32,11 +36,8 @@ const args = process.argv.slice(2);
 const doUpload = args.includes('--upload');
 const filterDate = args.includes('--date') ? args[args.indexOf('--date') + 1] : null;
 
-// Load meetings and chapter markers
+// Load meetings
 const data = JSON.parse(readFileSync(DATA_PATH, 'utf-8'));
-const chapterMarkers = existsSync(CHAPTER_PATH)
-  ? JSON.parse(readFileSync(CHAPTER_PATH, 'utf-8'))
-  : {};
 
 /**
  * Strip trailing ASR hallucinations — repeated short phrases that appear when
@@ -73,6 +74,7 @@ function stripTrailingHallucinations(utterances) {
 
 let generated = 0;
 let uploaded = 0;
+let esSynced = 0;
 let totalSize = 0;
 
 // Build a combined target list. Board meetings publish to transcripts/<date>.json;
@@ -81,8 +83,7 @@ let totalSize = 0;
 const targets = [];
 for (const m of data.meetings) {
   if (!m.youtube || !m.hasTranscript) continue;
-  const cm = chapterMarkers[m.slug] || chapterMarkers[m.date];
-  targets.push({ key: m.date, date: m.date, type: m.type, youtube: m.youtube, speakers: cm?.speakers || {} });
+  targets.push({ key: m.date, date: m.date, slug: m.slug, type: m.type, youtube: m.youtube });
 }
 const committeesDir = resolve(ROOT, 'data/committees');
 if (existsSync(committeesDir)) {
@@ -93,7 +94,7 @@ if (existsSync(committeesDir)) {
       targets.push({
         key: m.transcriptKey || `${c.id}-${m.date}`,
         date: m.date, type: c.shortName || c.type || 'Committee',
-        youtube: m.youtube, speakers: {},
+        youtube: m.youtube, committee: true,
       });
     }
   }
@@ -122,7 +123,8 @@ for (const t of targets) {
 
   if (!existsSync(aaiPath)) continue;
 
-  const aai = JSON.parse(readFileSync(aaiPath, 'utf-8'));
+  const aaiRaw = readFileSync(aaiPath, 'utf-8');
+  const aai = JSON.parse(aaiRaw);
   if (!aai.utterances || aai.utterances.length === 0) continue;
 
   const slim = {
@@ -130,7 +132,7 @@ for (const t of targets) {
     type: t.type,
     videoId: t.youtube,
     audioDuration: Math.round(aai.audio_duration || 0),
-    speakers: t.speakers,
+    speakers: t.committee ? {} : speakersFor(MARKER_CACHE_DIR, t, aaiRaw),
     utterances: stripTrailingHallucinations(aai.utterances.map(u => ({
       start: u.start,
       end: u.end,
@@ -144,6 +146,19 @@ for (const t of targets) {
   writeFileSync(outPath, json);
   totalSize += json.length;
   generated++;
+
+  const esPath = resolve(SLIM_DIR, `${t.key}-es.json`);
+  if (existsSync(esPath)) {
+    try {
+      const es = withSyncedSpeakers(JSON.parse(readFileSync(esPath, 'utf-8')), slim);
+      if (es) {
+        writeFileSync(esPath, JSON.stringify(es));
+        esSynced++;
+      }
+    } catch (err) {
+      console.warn(`    Could not sync speaker names into ${t.key}-es: ${err.message}`);
+    }
+  }
 
   if (doUpload) {
     try {
@@ -162,6 +177,7 @@ for (const t of targets) {
 }
 
 console.log(`Generated ${generated} slim transcripts (${(totalSize / 1024 / 1024).toFixed(1)}MB total)`);
+if (esSynced > 0) console.log(`Updated speaker names in ${esSynced} Spanish transcripts`);
 if (doUpload) {
   console.log(`Uploaded ${uploaded} to R2 at transcripts/{date}.json`);
 }

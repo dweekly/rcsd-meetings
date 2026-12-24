@@ -108,6 +108,9 @@ if (!quick) {
 
   // Phase 3: LLM enrichment (costs API $)
   run('6. Chapter markers', 'extract-chapter-markers.mjs');
+  // Step 4 leaves out names that belong to an earlier transcription, and a new
+  // meeting has none yet. Attach what step 6 just extracted, in EN and ES.
+  run('6a. Attach speaker names to slim transcripts', 'publish-transcripts.mjs');
   run('7. Timestamp mapping', 'map-timestamps-llm.mjs');
 
   // Phase 4: Rebuild with enrichment data

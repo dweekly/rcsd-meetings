@@ -16,6 +16,11 @@ on:
         required: false
         type: boolean
         default: false
+      backfill_ids:
+        description: 'YouTube ids whose July 2026 re-transcription should replace the published one (self-hosted, not quick)'
+        required: false
+        type: string
+        default: ''
       runner:
         description: 'Runner environment to execute on'
         required: true
@@ -149,6 +154,7 @@ jobs:
             --exclude "json/**" \
             --exclude "transcripts/**" \
             --exclude "transcripts-aai/**" \
+            --exclude "transcripts-aai-previous/**" \
             --exclude "transcripts-slim/**" \
             --progress
 
@@ -183,6 +189,19 @@ jobs:
           else
             echo "No staged slim transcripts."
           fi
+
+      # Publishes chosen files from the July 2026 backfill, a batch at a time.
+      # Translations are bought for each one, so the ids are always explicit.
+      - name: Ingest Chosen Backfill Transcripts
+        if: github.event.inputs.backfill_ids != ''
+        env:
+          BACKFILL_IDS: ${{ github.event.inputs.backfill_ids }}
+        run: |
+          if [ "${{ github.event.inputs.quick }}" = "true" ] || [ "${{ runner.environment }}" != "self-hosted" ]; then
+            echo "::error::backfill_ids needs a full run on the self-hosted runner"
+            exit 1
+          fi
+          scripts/ingest-backfill.sh "$BACKFILL_IDS"
 
       - name: Run Data Pipeline (Full or Quick)
         env:
