@@ -1,0 +1,30 @@
+name: Check for Policy Changes
+
+# Compares the district portal's policy catalog with the saved one. It loads
+# one page, downloads no policy text, changes nothing, and spends nothing. The
+# run goes red when something was added, revised or withdrawn, which is what
+# makes GitHub send a notification. To refresh, see "Simbli board policies" in
+# README.md.
+on:
+  workflow_dispatch:
+  # Not switched on. To check every Monday at 15:00 UTC, uncomment:
+  # schedule:
+  #   - cron: '0 15 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    # Same runner as pipeline.yml, whose Simbli scrape is known to work there.
+    runs-on: self-hosted
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: 'npm'
+      - run: npm ci
+      - run: npx playwright install chromium
+      - run: node scripts/scrape-board-policies.mjs --check

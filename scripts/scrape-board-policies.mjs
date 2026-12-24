@@ -23,14 +23,17 @@
  *   node scripts/scrape-board-policies.mjs                 # Fetch new & revised policies
  *   node scripts/scrape-board-policies.mjs --force         # Re-download all policies
  *   node scripts/scrape-board-policies.mjs --limit 5       # Download a maximum of 5 policies (for testing)
+ *   node scripts/scrape-board-policies.mjs --check         # Compare the portal's catalog with the saved one; download and write nothing.
+ *                                                          # Exits 3 if anything was added, revised or withdrawn.
  *   node scripts/scrape-board-policies.mjs --exhibits-only # Only run the embedded-PDF exhibit capture pass
  */
 
 import { chromium } from 'playwright';
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
+import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
 import { execFileSync } from 'child_process';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { CHANGES_FOUND_EXIT, diffPolicyCatalogs, formatCatalogDiff, isSameRevision } from './lib/policy-catalog.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -321,6 +324,7 @@ async function captureExhibitPdfs(context, { force }) {
 async function main() {
   const args = process.argv.slice(2);
   const force = args.includes('--force');
+  const checkOnly = args.includes('--check');
   const exhibitsOnly = args.includes('--exhibits-only');
   const limitIdx = args.indexOf('--limit');
   const limit = limitIdx >= 0 ? parseInt(args[limitIdx + 1], 10) : null;
@@ -441,6 +445,17 @@ async function main() {
     }
   }
 
+  if (checkOnly) {
+    await browser.close();
+    if (!existingIndex) throw new Error(`--check needs a saved ${INDEX_PATH}`);
+    const diff = diffPolicyCatalogs(existingIndex.policies, allPolicies);
+    const report = formatCatalogDiff(diff, existingIndex._metadata?.scrapedAt);
+    console.log(report);
+    if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${report}\n`);
+    process.exitCode = diff.added.length + diff.revised.length + diff.withdrawn.length > 0 ? CHANGES_FOUND_EXIT : 0;
+    return;
+  }
+
   // Determine what needs to be downloaded based on cache
   let queue = allPolicies;
   if (!force) {
@@ -449,7 +464,7 @@ async function main() {
       const filePath = resolve(POLICIES_DIR, filename);
       if (!existsSync(filePath)) return true;
       const cached = JSON.parse(readFileSync(filePath, 'utf-8'));
-      return ['revid', 'title', 'lastRevised'].some(field => cached[field] !== p[field]);
+      return !isSameRevision(cached, p);
     });
     console.log(`Cache check: ${allPolicies.length - queue.length} policies up to date. ${queue.length} new or revised in download queue.`);
   } else {
