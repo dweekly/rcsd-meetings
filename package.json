@@ -19,7 +19,7 @@
     "test:simbli-health": "node --test tests/simbli-health.test.mjs",
     "verify:format-selectors": "node scripts/verify-format-selectors.mjs",
     "test:attachment-index": "node --test tests/attachment-index.test.mjs",
-    "test:meetings-page": "node --test tests/meetings-page.test.mjs",
+    "test:meetings-page": "node --test tests/meetings-page.test.mjs tests/next-meeting.test.mjs",
     "test:skill-docs": "node --test tests/skill-docs.test.mjs",
     "test:governance-calendar": "node --test tests/governance-calendar.test.mjs",
     "extract:governance": ".venv/bin/python scripts/extract-governance-calendar.py",
