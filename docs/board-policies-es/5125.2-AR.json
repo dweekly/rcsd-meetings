@@ -2,13 +2,123 @@
   "code": "5125.2",
   "type": "AR",
   "titleEs": "Retención de calificaciones, diplomas o expedientes académicos",
-  "contentTextEs": "Cuando la propiedad escolar haya sido dañada intencionalmente o no haya sido devuelta cuando se le solicite, el director o su designado deberá informar por escrito al padre/tutor sobre la supuesta mala conducta del estudiante responsable y la reparación que podría ser requerida.\n\nEste aviso deberá incluir una declaración de que el distrito puede retener las calificaciones, el diploma o los expedientes académicos del estudiante y del padre/tutor hasta que se realice la reparación.\n\nSi no se realiza la reparación, el distrito deberá garantizar al estudiante sus derechos al debido proceso conforme a los procedimientos de expulsión del Education Code, y podrá retener las calificaciones, el diploma o los expedientes académicos del estudiante.\n\nSi el estudiante y el padre/tutor no pueden pagar los daños o devolver la propiedad, el director o su designado deberá proporcionarle al estudiante un programa de trabajo voluntario. Una vez completado dicho trabajo voluntario, se deberán liberar las calificaciones, el diploma o los expedientes académicos del estudiante. (Education Code 48904)\n\nCuando un estudiante a quien el distrito le está reteniendo las calificaciones, el diploma o los expedientes académicos se transfiera a otro distrito, esta información deberá enviarse al nuevo distrito junto con los expedientes del estudiante y una solicitud de que dichos documentos continúen siendo retenidos hasta que el nuevo distrito reciba notificación de que la deuda ha sido saldada.\n\nEl Superintendente o su designado deberá notificar por escrito al padre/tutor que la decisión de este distrito de retener las calificaciones, el diploma o los expedientes académicos será aplicada por el nuevo distrito. (Education Code 48904.3)\n\nEl distrito deberá retener las calificaciones, el diploma o los expedientes académicos de cualquier estudiante que se transfiera al distrito cuya mala conducta haya llevado a un distrito anterior a retenerlos. Cuando el distrito anterior informe que su decisión ha sido revocada, el distrito deberá liberar dichos documentos. (Education Code 48904.3)",
+  "contentTextEs": "Cuando un estudiante menor de edad intencionalmente corte, desfigure o dañe de otra manera bienes inmuebles o muebles del distrito, o intencionalmente no devuelva bienes del distrito que se le hayan prestado, se podrá exigir a los padres/tutores del estudiante que paguen los costos de todos los daños dentro de los límites establecidos conforme a Education Code 48904. Hasta que los padres/tutores del estudiante hayan pagado los daños o el estudiante haya completado el trabajo voluntario u otra alternativa no monetaria que el distrito ofrezca en lugar del pago por daños, el Superintendente o su designado podrá retener las calificaciones, el diploma y/o los certificados de estudios (transcripts) del estudiante.  (Education Code 48904, 49014)\n\nEste reglamento administrativo no se aplicará a un estudiante que actualmente sea o haya sido un joven sin hogar o en cuidado de crianza temporal (foster).  (Education Code 49014)\n\nAntes de retener las calificaciones, el diploma y/o los certificados de estudios de un estudiante, el Superintendente o su designado deberá informar por escrito a los padres/tutores del estudiante sobre la presunta mala conducta del estudiante.  (Education Code 48904)\n\nSe le deberá brindar al estudiante el debido proceso de acuerdo con los procedimientos establecidos para la expulsión de estudiantes.  (Education Code 48904)\n\nCuando el distrito anterior haya retenido las calificaciones, el diploma y/o los certificados de estudios de un estudiante que se está transfiriendo al distrito, el Superintendente o su designado deberá continuar reteniendo las calificaciones, el diploma y/o los certificados de estudios del estudiante hasta que el distrito anterior le notifique que la decisión de retenerlos se ha anulado.  (Education Code 48904.3)\n\nAl recibir aviso de que un estudiante cuyas calificaciones, diploma y/o certificados de estudios han sido retenidos por este distrito se ha transferido a otro distrito en California, el Superintendente o su designado deberá proporcionar el expediente del estudiante al nuevo distrito y notificar al nuevo distrito que las calificaciones, el diploma y/o los certificados de estudios del estudiante no se están entregando al estudiante ni a los padres/tutores conforme a Education Code 48904.\n\nEl Superintendente o su designado también deberá notificar por escrito a los padres/tutores del estudiante que el nuevo distrito hará cumplir la decisión de retener las calificaciones, el diploma y/o los certificados de estudios del estudiante.  (Education Code 48904.3)",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:16:19.771Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:54:15.248Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/5125.2-AR.json",
-    "sourceHash": "658885167b24d116dd3e0d4c6164cb7df25f513e2f4bc7bd04ae0c05955b1cd8",
+    "sourceHash": "73b201afb63965fc16bd01ba27e9141e7a77dc0ce7237e11f4b7f6ad7c520dde",
+    "cacheFingerprint": "sha256:26fb210f1f126777ad3569a9899c0090acbc81e292706d72e634abd40a6180cd",
+    "llmInvocationIds": [
+      "policy-body-5125.2-ar-chunk-1-42947adc9b82e45e"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5125.2-ar-chunk-1-42947adc9b82e45e",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:f40a7489595f4e12ee336260c8c25878cf002e0b0894baa097bad1191551f284"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5125.2-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:73b201afb63965fc16bd01ba27e9141e7a77dc0ce7237e11f4b7f6ad7c520dde"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5125.2-ar.translation-chunk-1",
+            "hash": "sha256:73b201afb63965fc16bd01ba27e9141e7a77dc0ce7237e11f4b7f6ad7c520dde"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:54:09.802Z",
+            "completedAt": "2026-12-24T13:54:15.247Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:f40a7489595f4e12ee336260c8c25878cf002e0b0894baa097bad1191551f284"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:57ee330ba82320b1d979e73d49b8cdd378b90ca2b9e5968c9c64d8fba625ee41",
+            "usage": {
+              "inputTokens": 1256,
+              "outputTokens": 931
+            },
+            "estimatedCost": {
+              "amount": 0.011822,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:57ee330ba82320b1d979e73d49b8cdd378b90ca2b9e5968c9c64d8fba625ee41",
+        "cacheFingerprint": "sha256:42947adc9b82e45ee33b6f8cb02a13b16b7d8d8b44c1c03619fb1c431de1c681"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

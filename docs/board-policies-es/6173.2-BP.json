@@ -1,0 +1,124 @@
+{
+  "code": "6173.2",
+  "type": "BP",
+  "titleEs": "Educación de hijos de familias militares",
+  "contentTextEs": "La Mesa Directiva reconoce que los niños de familias militares enfrentan retos para su éxito académico causados por las frecuentes mudanzas o despliegues de sus padres/tutores en cumplimiento del servicio militar. El distrito deberá proporcionar a estos estudiantes los recursos académicos, servicios y oportunidades de actividades extracurriculares y de enriquecimiento que estén disponibles para todos los estudiantes del distrito.\n\nEl Superintendente o la persona designada puede eximir del cumplimiento de políticas o reglas del distrito cuando sea necesario para facilitar la inscripción, la colocación, el avance, la elegibilidad para actividades extracurriculares o la graduación a tiempo de los niños de familias militares, de acuerdo con el Interstate Compact on Educational Opportunity for Military Children (Pacto Interestatal sobre Oportunidades Educativas para Niños de Familias Militares), según fue ratificado en Education Code 49700-49704.\n\nEl Superintendente o la persona designada deberá proporcionar información y/o capacitación a los administradores, a otro personal apropiado del distrito y a las familias militares sobre las disposiciones del Pacto Interestatal y los derechos educativos de los niños de familias militares.\n\nEl Superintendente o la persona designada deberá colaborar con los padres/tutores, los oficiales de enlace escolar de las instalaciones militares y/u otras agencias dentro y fuera del estado para facilitar la transición de los niños de familias militares al ingresar al distrito y al salir de él.\n\nEl Superintendente o la persona designada deberá informar anualmente a la Mesa Directiva y al público sobre los resultados educativos de los niños de familias militares. Dichos informes pueden incluir, entre otros, la asistencia escolar, los resultados de las pruebas de rendimiento estudiantil, las tasas de promoción y retención por nivel de grado y las tasas de graduación.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:57:13.295Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6173.2-BP.json",
+    "sourceHash": "1049163e0dbe3e4b6d3752f5994099c069e770c629862b7d3aa8ee722f814b42",
+    "cacheFingerprint": "sha256:784e9c99634abea70f7ac4212dbf15ced8a27b964c04727d004091e484685065",
+    "llmInvocationIds": [
+      "policy-body-6173.2-bp-chunk-1-f4755c6ba0ec1b0f"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6173.2-bp-chunk-1-f4755c6ba0ec1b0f",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:2e43cbbc6c42c3c9b369ecd961883237c8130b2155ebbe57dab11f1db7114785"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6173.2-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:1049163e0dbe3e4b6d3752f5994099c069e770c629862b7d3aa8ee722f814b42"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6173.2-bp.translation-chunk-1",
+            "hash": "sha256:1049163e0dbe3e4b6d3752f5994099c069e770c629862b7d3aa8ee722f814b42"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:09.275Z",
+            "completedAt": "2026-12-24T13:57:13.294Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:2e43cbbc6c42c3c9b369ecd961883237c8130b2155ebbe57dab11f1db7114785"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:6421d5c7d999b9442600c5c3f0900eae3e2521bd2538d7e7312f033acb2e7418",
+            "usage": {
+              "inputTokens": 1040,
+              "outputTokens": 667
+            },
+            "estimatedCost": {
+              "amount": 0.00875,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:6421d5c7d999b9442600c5c3f0900eae3e2521bd2538d7e7312f033acb2e7418",
+        "cacheFingerprint": "sha256:f4755c6ba0ec1b0f238ba9f1d468dbc136a2dc9f75aace639264ce7b9b552e42"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

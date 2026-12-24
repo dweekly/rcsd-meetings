@@ -1,0 +1,124 @@
+{
+  "code": "6120",
+  "type": "BP",
+  "titleEs": "Respuesta a la instrucción e intervención",
+  "contentTextEs": "La Mesa Directiva desea mejorar los resultados de aprendizaje y de conducta de todos los estudiantes ofreciendo un programa educativo de alta calidad, basado en datos, que satisfaga las necesidades de aprendizaje y de conducta de cada estudiante y reduzca las disparidades en el rendimiento entre los subgrupos de estudiantes.  Los estudiantes que no estén progresando académicamente según las medidas de desempeño del distrito y/o que tengan dificultades de conducta deberán recibir instrucción intensiva y apoyos de intervención diseñados para satisfacer las necesidades individuales de aprendizaje, con seguimiento de su progreso.\n\nEl Superintendente o su designado deberá convocar un equipo que puede incluir, según corresponda, personal con conocimientos sobre currículo e instrucción, servicios estudiantiles, educación especial y apoyo académico y conductual, personal certificado, otro personal del distrito y padres/tutores para ayudar a diseñar el sistema de Respuesta a la Instrucción e Intervención (Response to Instruction and Intervention, RtI2) del distrito, con base en un análisis de los indicadores del rendimiento estudiantil y del bienestar socioemocional a nivel del distrito y de toda la escuela.\n\nEl sistema RtI2 del distrito deberá incluir estrategias de instrucción e intervenciones de eficacia demostrada y estar alineado con el currículo y las evaluaciones del distrito. El Superintendente o su designado puede realizar evaluaciones de detección continuas para determinar las necesidades de los estudiantes, analizar datos, identificar intervenciones para los estudiantes que no estén logrando un progreso académico adecuado, supervisar la eficacia de las intervenciones y ajustarlas según su eficacia.\n\nEl sistema RtI2 del distrito deberá incluir instrucción basada en investigaciones, basada en los estándares y culturalmente pertinente para los estudiantes del programa de educación general; evaluaciones universales de detección y supervisión continua en el salón de clases para determinar las necesidades de los estudiantes e identificar a aquellos que no estén progresando; criterios para determinar los tipos y niveles de intervenciones que se deben proporcionar; y el seguimiento posterior del progreso de los estudiantes para determinar la eficacia de la intervención y hacer los cambios que sean necesarios.\n\nAdemás, el sistema RtI2 del distrito deberá disponer lo necesario para:\n\n- Instrucción de alta calidad en el salón de clases\n\n- Altas expectativas\n\n- Evaluaciones y recopilación de datos\n\n- Un enfoque sistemático de resolución de problemas\n\n- Intervenciones basadas en investigaciones\n\n- Apoyo conductual positivo\n\n- Fidelidad en la implementación del programa\n\n- Capacitación y colaboración del personal, lo que puede incluir capacitación en el uso de evaluaciones, el análisis de datos y las prácticas y estrategias de instrucción basadas en investigaciones, y poner énfasis en un enfoque colaborativo de comunidades de aprendizaje profesional entre maestros del mismo grupo de grados y de distintos grupos de grados\n\n- Participación de los padres/tutores y las familias, incluyendo su colaboración e involucramiento\n\n\tEl Superintendente o su designado deberá asegurarse de que los padres/tutores participen en todas las etapas del proceso de instrucción, intervención y seguimiento del progreso.  Se deberá mantener informados a los padres/tutores sobre los servicios que se han proporcionado y que se proporcionarán, las estrategias que se están usando para aumentar el ritmo de aprendizaje del estudiante, los apoyos brindados para mejorar las dificultades de conducta y los datos de desempeño que se han recopilado y que se recopilarán.\n\n- Consideración de una evaluación adicional utilizando los datos de RtI2\n\n\tEl sistema RtI2 puede utilizarse como un componente al considerar la remisión de un estudiante para una evaluación para educación especial u otros servicios.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:55:58.334Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6120-BP.json",
+    "sourceHash": "3d935c8c4f32a56235de2fbe434acf6946e4556395c6c4dccbe84fa028f838e8",
+    "cacheFingerprint": "sha256:f9c13180c0c16dbda316be6c516a7e83c0de9a2cabd53a9f8b83a759a3d2ae29",
+    "llmInvocationIds": [
+      "policy-body-6120-bp-chunk-1-170d92246b78ec3d"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6120-bp-chunk-1-170d92246b78ec3d",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:e765fdd5a25d0e7e8bd5dfeb089bea0c0607a6c2e275e51b96cf8aadb15c713f"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6120-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:3d935c8c4f32a56235de2fbe434acf6946e4556395c6c4dccbe84fa028f838e8"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6120-bp.translation-chunk-1",
+            "hash": "sha256:3d935c8c4f32a56235de2fbe434acf6946e4556395c6c4dccbe84fa028f838e8"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:55:50.773Z",
+            "completedAt": "2026-12-24T13:55:58.334Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:e765fdd5a25d0e7e8bd5dfeb089bea0c0607a6c2e275e51b96cf8aadb15c713f"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:35386357e2a504355fe6ea4b994ea5b9ad85b8200e53a4c85f99f013c93d2626",
+            "usage": {
+              "inputTokens": 1527,
+              "outputTokens": 1408
+            },
+            "estimatedCost": {
+              "amount": 0.017134,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:35386357e2a504355fe6ea4b994ea5b9ad85b8200e53a4c85f99f013c93d2626",
+        "cacheFingerprint": "sha256:170d92246b78ec3d1f2ecc51aa64045db72f66880a528f46a9207d01417e1380"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

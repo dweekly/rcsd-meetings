@@ -1,0 +1,124 @@
+{
+  "code": "4114",
+  "type": "BP",
+  "titleEs": "Transferencias",
+  "contentTextEs": "La Mesa Directiva desea que el personal certificado sea asignado de manera que se distribuya equitativamente a los maestros altamente calificados y con experiencia, se atiendan las necesidades de los estudiantes del distrito y se cumplan los requisitos de personal en cada escuela. El Superintendente o la persona designada está autorizado a asignar al personal certificado de acuerdo con la política del distrito y/o el contrato colectivo de trabajo, según corresponda.\n\nSujeto a la aprobación de la Mesa Directiva, el Superintendente o la persona designada puede transferir a un maestro de una escuela del distrito a otra cuando determine que la transferencia es en el mejor interés del distrito.  (Education Code 35035)\n\nTransferencias voluntarias\n\nEl Superintendente o la persona designada puede establecer procesos y fechas límite para la presentación de solicitudes de transferencia a fin de facilitar las asignaciones de personal con la menor interrupción posible del programa educativo.\n\nAl recibir una solicitud de transferencia por escrito de un maestro, el Superintendente o la persona designada puede considerar la opinión de los directores de la escuela actual y de la escuela solicitada, la correspondencia entre las calificaciones del maestro y las necesidades de los estudiantes y de la(s) escuela(s), el rendimiento académico de la escuela solicitada y las oportunidades de crecimiento profesional del maestro.\n\nDespués del 15 de abril anterior al año escolar en que una transferencia entraría en vigor, ningún maestro que solicite ser transferido a otra escuela tendrá prioridad sobre otros maestros calificados que hayan solicitado puestos que requieren calificaciones de certificación en esa escuela.  (Education Code 35036). El contrato colectivo de la Redwood City Teacher's Association puede señalar una fecha anterior para la preferencia en las transferencias antes del año escolar en que una transferencia entraría en vigor.\n\nTransferencias involuntarias\n\nLas transferencias involuntarias pueden ser necesarias cuando se reducen o cancelan programas, cuando se cierran escuelas o cuando de otro modo se requiera para atender las necesidades de personal de la escuela.\n\nSi un maestro se opone a una transferencia, puede solicitar una reunión con el Superintendente o la persona designada y el director. Si no está satisfecho con los resultados de esta reunión, el maestro puede apelar ante la Mesa Directiva. La decisión de la Mesa Directiva será definitiva.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:49:18.622Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4114-BP.json",
+    "sourceHash": "34ae89b5338a2595204dd18cc1e938bd29682af3e311dfe3fd6490900d2f8daa",
+    "cacheFingerprint": "sha256:653d7400aa6fc730bdb86df7b8839827c896fafff943c698ba57fba310b25fe4",
+    "llmInvocationIds": [
+      "policy-body-4114-bp-chunk-1-c53fbfa63cdb108b"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4114-bp-chunk-1-c53fbfa63cdb108b",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:adb46997eedb373979282275b5fcaa518e477e064c9a39ecf0699d1754888d84"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4114-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:34ae89b5338a2595204dd18cc1e938bd29682af3e311dfe3fd6490900d2f8daa"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4114-bp.translation-chunk-1",
+            "hash": "sha256:34ae89b5338a2595204dd18cc1e938bd29682af3e311dfe3fd6490900d2f8daa"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:49:13.650Z",
+            "completedAt": "2026-12-24T13:49:18.622Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:adb46997eedb373979282275b5fcaa518e477e064c9a39ecf0699d1754888d84"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:3242a7c5572112e7cd8d6bb61468cdc62fe53570834ba67242f2396bd27234cd",
+            "usage": {
+              "inputTokens": 1239,
+              "outputTokens": 867
+            },
+            "estimatedCost": {
+              "amount": 0.011148,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:3242a7c5572112e7cd8d6bb61468cdc62fe53570834ba67242f2396bd27234cd",
+        "cacheFingerprint": "sha256:c53fbfa63cdb108b43422f451ca1cafa8c7140ece1d2dfafbe65b699deb7b025"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

@@ -2,13 +2,123 @@
   "code": "6141.2",
   "type": "AR",
   "titleEs": "Reconocimiento de creencias y costumbres religiosas",
-  "contentTextEs": "El personal hará todo lo posible para programar eventos de una sola vez, como exámenes, viajes patrocinados por la escuela, laboratorios especiales, días de fotografías y fiestas de clase, de manera que se minimicen los conflictos con los días festivos religiosos más importantes de todas las confesiones.\n\nProgramas y exposiciones\n\nCuando los programas y exposiciones escolares estén relacionados de alguna manera con la instrucción sobre la religión o los días festivos religiosos, se deberán observar las siguientes pautas:\n\n- El director o su designado deberá asegurarse de que los programas patrocinados por la escuela se presenten de manera objetiva, de conformidad con la política de la Mesa Directiva.\n\n- El director o su designado deberá mantenerse informado sobre el desarrollo del programa.\n\n- Los organizadores del programa o la exposición deberán tomar en consideración la diversidad de confesiones religiosas representadas en la comunidad, el estudiantado y el personal.",
+  "contentTextEs": "El Superintendente o su designado deberá garantizar lo siguiente en cuanto al reconocimiento de las creencias y costumbres religiosas en las escuelas del distrito:\n\n\tEl enfoque hacia la religión es académico y no devocional\n\n\tLa meta es que los estudiantes tengan conocimiento de la religión en las sociedades históricas y contemporáneas\n\n\tNo se puede presionar a los estudiantes para que acepten ninguna religión en particular\n\n\tLa escuela puede incluir el estudio de la religión como parte del plan de estudios de historia y ciencias sociales, pero no se puede patrocinar la práctica de religiones\n\n\tSe puede exponer a los estudiantes a una diversidad de puntos de vista y creencias religiosas, y educarlos sobre ellos, pero no se puede imponer un punto de vista o una creencia en particular, ni se puede promover o denigrar ninguna religión\n\nEl personal deberá hacer todo lo posible por programar los eventos que se realizan una sola vez, como exámenes, viajes patrocinados por el distrito, laboratorios especiales, días de toma de fotografías y fiestas de clase, de manera que se reduzcan al mínimo los conflictos con las principales festividades religiosas de todos los credos, de modo que ningún credo se vea afectado de manera desproporcionada.\n\nProgramas y exhibiciones\n\nCuando los programas y exhibiciones del distrito estén relacionados de cualquier manera con la instrucción sobre religión o festividades religiosas, se deberán observar las siguientes pautas:\n\n\tEl director de la escuela o su designado deberá garantizar que los programas patrocinados por el distrito se presenten de manera objetiva, de conformidad con la política de la Mesa Directiva que acompaña a este documento\n\n\tSe deberá mantener informado al director de la escuela o a su designado sobre el desarrollo del programa\n\n\tQuienes planifiquen los programas o las exhibiciones deberán tomar en consideración los diversos credos religiosos representados en la comunidad, el alumnado y el personal\n\nExclusión voluntaria\n\nCuando un padre/madre/tutor presente una solicitud por escrito para excluir a su estudiante de la instrucción por motivos de creencias, costumbres o prácticas religiosas, la solicitud deberá incluir lo siguiente:\n\n\tEl contenido específico de instrucción del cual se debe excluir al estudiante\n\n\tLa(s) creencia(s), costumbre(s) y/o práctica(s) religiosa(s) específica(s) en las que el contenido específico de instrucción interfiere sustancialmente\n\n\tDe qué manera el contenido específico de instrucción interfiere sustancialmente en la(s) creencia(s), costumbre(s) y/o práctica(s) religiosa(s) específica(s), incluyendo cualquier característica del grado escolar o del estudiante en particular que sea pertinente para la solicitud de exclusión\n\nSegún sea necesario, el Superintendente o su designado puede trabajar con los asesores legales del distrito para evaluar cada solicitud de exclusión y determinar si se concederá",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:23:57.914Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:55:58.090Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/6141.2-AR.json",
-    "sourceHash": "751045d94188a80121860d0f4da5d67c741f09cc4666fee67bbc87f937b68edd",
+    "sourceHash": "f15e7081a45e79be1d0780a1b5b418e912f493198943500944b4ab4aa3f89f6e",
+    "cacheFingerprint": "sha256:ca32ce4182228b14408352d110a4eff5cab74a3c7b3cb98e0fcb000023a69cf0",
+    "llmInvocationIds": [
+      "policy-body-6141.2-ar-chunk-1-0d48478bec181e39"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6141.2-ar-chunk-1-0d48478bec181e39",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:3eeac5e074b331e67f0777db188be52847b2441fb027bc0ee698bd833dd1d135"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6141.2-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:f15e7081a45e79be1d0780a1b5b418e912f493198943500944b4ab4aa3f89f6e"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6141.2-ar.translation-chunk-1",
+            "hash": "sha256:f15e7081a45e79be1d0780a1b5b418e912f493198943500944b4ab4aa3f89f6e"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:55:51.754Z",
+            "completedAt": "2026-12-24T13:55:58.090Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:3eeac5e074b331e67f0777db188be52847b2441fb027bc0ee698bd833dd1d135"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:f241a52d89899c5810ce8776e82806461a17c753d00ac876c42a840b30155bf2",
+            "usage": {
+              "inputTokens": 1279,
+              "outputTokens": 1081
+            },
+            "estimatedCost": {
+              "amount": 0.013368,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:f241a52d89899c5810ce8776e82806461a17c753d00ac876c42a840b30155bf2",
+        "cacheFingerprint": "sha256:0d48478bec181e39ca9d26212dc08505575332e09e97c29c477ac900444199a6"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

@@ -2,13 +2,123 @@
   "code": "6175",
   "type": "BP",
   "titleEs": "Programa de educación para estudiantes migrantes",
-  "contentTextEs": "La Mesa Directiva desea proporcionar un programa educativo integral para los estudiantes migrantes que intente mitigar el impacto de las interrupciones en su educación y les brinde la oportunidad de alcanzar los estándares académicos del distrito. El distrito hará uso de los fondos disponibles para proporcionar servicios complementarios a los estudiantes migrantes.\n\nEl Superintendente o su designado planificará las inscripciones tardías de estudiantes migrantes y se asegurará de que todos los estudiantes migrantes sean correctamente identificados y ubicados en el grado escolar correspondiente. Él/ella obtendrá los expedientes de los distritos escolares anteriores de los estudiantes, según corresponda, y consultará dichos expedientes al identificar las necesidades integrales de los estudiantes y al preparar sus planes de aprendizaje individuales.\n\nCuando un estudiante migrante se transfiera a otro distrito, sus expedientes serán proporcionados al distrito receptor a solicitud y sin costo alguno, con el fin de ayudar al distrito a satisfacer las necesidades del estudiante. (20 USC 6398)\n\nEl Superintendente o su designado convocará un consejo asesor de padres/tutores del distrito para involucrar activamente a los padres/tutores en la planificación, operación y evaluación del programa de educación para migrantes. (Education Code 54444.2)\n\nEl Superintendente o su designado coordinará los servicios del programa migrante del distrito con otras agencias públicas que atienden a los trabajadores migrantes y sus familias.",
+  "contentTextEs": "La Mesa Directiva desea proporcionar un programa integral para los estudiantes migrantes que busque mitigar el impacto de la interrupción educativa, las barreras culturales y de idioma, el aislamiento social, los problemas relacionados con la salud y otros factores que puedan limitar su capacidad de tener éxito en la escuela. El distrito utilizará los fondos disponibles para proporcionar servicios suplementarios a los estudiantes migrantes.\n\nEl Superintendente o la persona designada cooperará con el centro regional de servicios para migrantes en las actividades de difusión y en la identificación de los estudiantes migrantes elegibles, así como en la prestación de servicios de educación migrante. Además, el Superintendente o la persona designada coordinará los servicios de educación migrante con otros programas dentro del distrito y con otras agencias públicas que atienden a los trabajadores migrantes y sus familias.\n\nEl distrito dará primera prioridad en los servicios a los estudiantes migrantes que hayan realizado una mudanza que califique dentro del año anterior, y que no estén cumpliendo o estén en mayor riesgo de no cumplir los estándares académicos estatales, o que hayan abandonado la escuela.  (20 USC 6394, 6399)\n\nEl distrito proporcionará servicios a los estudiantes elegibles de escuelas privadas que residan dentro del distrito de manera equitativa con respecto a los estudiantes participantes de escuelas públicas.  (20 USC 7881; 34 CFR 200.87)\n\nEl Superintendente o la persona designada se asegurará de que cada estudiante migrante sea colocado en el nivel de grado apropiado al momento de inscribirse y reciba servicios de acuerdo con una evaluación de necesidades y un plan de aprendizaje individuales.\n\nEl Superintendente o la persona designada informará anualmente a la Mesa Directiva sobre el desempeño de los estudiantes en las evaluaciones estatales de las materias académicas básicas y del desarrollo del idioma inglés, según corresponda, en el caso de los estudiantes inscritos en el programa de educación migrante del distrito. Además, el Superintendente o la persona designada informará periódicamente a la Mesa Directiva sobre la correspondencia entre los servicios del distrito y las necesidades de los estudiantes identificadas en las evaluaciones de necesidades estudiantiles realizadas conforme a Education Code 54443.1. Según sea necesario, la Mesa Directiva solicitará asistencia técnica al centro regional de servicios de educación migrante y/o hará cambios en los servicios que proporciona el distrito con el fin de mejorar el rendimiento de los estudiantes.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:30:16.487Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:57:20.712Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/6175-BP.json",
-    "sourceHash": "d5c2826c3549fd40db5d4a6a4c32cfed1b7e89d34b9b41734dab3849a8229749",
+    "sourceHash": "6db48addd8ef741265d181361b7b024f7de26163b715083ba440be18e89cb578",
+    "cacheFingerprint": "sha256:17b507e0fc248f37414daf0f1d0b65d953487e63171e50bfa5f36939c8decabc",
+    "llmInvocationIds": [
+      "policy-body-6175-bp-chunk-1-fa9b20661e1ce89c"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6175-bp-chunk-1-fa9b20661e1ce89c",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:87bbb2b84ed8ba09e9e8c0b12be0a07b478a1c566ad271e0e6ce4299fab72552"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6175-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:6db48addd8ef741265d181361b7b024f7de26163b715083ba440be18e89cb578"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6175-bp.translation-chunk-1",
+            "hash": "sha256:6db48addd8ef741265d181361b7b024f7de26163b715083ba440be18e89cb578"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:15.466Z",
+            "completedAt": "2026-12-24T13:57:20.712Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:87bbb2b84ed8ba09e9e8c0b12be0a07b478a1c566ad271e0e6ce4299fab72552"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:08671b9d16aaaf7998fdd46b2c4140cbc71189f16fff23bfa203412a477c6a8f",
+            "usage": {
+              "inputTokens": 1223,
+              "outputTokens": 928
+            },
+            "estimatedCost": {
+              "amount": 0.011726,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:08671b9d16aaaf7998fdd46b2c4140cbc71189f16fff23bfa203412a477c6a8f",
+        "cacheFingerprint": "sha256:fa9b20661e1ce89c85b06b2960b2fc08e4dd97c4af9b472ed14937acdf2ade87"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

@@ -2,13 +2,123 @@
   "code": "5111",
   "type": "AR",
   "titleEs": "Admisión",
-  "contentTextEs": "Edad de Admisión a Kínder y Primer Grado\n\nAl comienzo de cada año escolar, el Superintendente o su designado deberá inscribir a todo niño elegible que cumpla cinco o seis años de edad el 1 de septiembre de ese año o antes, en kínder o primer grado, según corresponda.\n\nA todo niño que cumpla cinco años entre el 2 de septiembre y el 2 de diciembre del año escolar se le ofrecerá un programa de kínder de transición (TK, por sus siglas en inglés) de conformidad con la ley y la política de la Mesa Directiva.\n\nCaso por caso, un niño que cumpla cinco años durante un año escolar determinado podrá ser inscrito en kínder o TK en cualquier momento durante ese año escolar con la aprobación del padre/tutor del niño, siempre que: (Education Code 48000)\n\n- La Mesa Directiva de Educación determine que la admisión es en el mejor interés del niño.\n\n- Al padre/tutor se le proporcione información sobre las ventajas y desventajas y cualquier otra información explicativa sobre el efecto de esta admisión anticipada.\n\nEl Superintendente o su designado hará una recomendación a la Mesa Directiva respecto a si se le debe otorgar al niño ingreso anticipado a kínder. Al hacerlo, el Superintendente o su designado considerará diversos factores, incluyendo la disponibilidad de espacio en el salón de clases y cualquier tamaño máximo de clase negociado.\n\nDocumentación de Edad/Grado\n\nAntes de la admisión de un niño a kínder o primer grado, el padre/tutor deberá presentar comprobante de la edad del niño. (Education Code 48002)\n\nLa evidencia de la edad del niño puede incluir:\n\n- Una copia certificada del acta de nacimiento o una declaración del registrador local o del registrador del condado que certifique la fecha de nacimiento\n\n- Un certificado de bautismo debidamente autenticado\n\n- Un pasaporte\n\n- Cuando ninguno de los documentos anteriores sea obtenible, una declaración jurada del padre/tutor AR 5111(c)\n\n- Otros medios establecidos por la Mesa Directiva",
+  "contentTextEs": "Edad de admisión a kínder y primer grado\n\nAl comienzo de cada año escolar, el Superintendente o su designado deberá inscribir en kínder o primer grado, según corresponda, a todo niño elegible que cumpla cinco o seis años el 1 de septiembre de ese año o antes. (Education Code 48000, 48010)\n\nLa admisión a kínder de transición se hará conforme a la ley y según lo especificado en BP 6170.1 - Kínder de transición.  (Education Code 48000)\n\nSegún cada caso en particular, un niño que cumplirá cinco años en un año escolar determinado puede ser inscrito en kínder en cualquier momento durante ese año escolar, siempre que: (Education Code 48000)\n\n- La Mesa Directiva determine que la admisión es en el mejor interés del niño.\n\n- El padre/madre/tutor reciba información sobre las ventajas y desventajas, así como cualquier otra información que explique el efecto de esta admisión anticipada.\n\nEl Superintendente o su designado deberá hacer una recomendación a la Mesa Directiva sobre si se debe conceder a un niño el ingreso anticipado a kínder, según corresponda. Al hacerlo, el Superintendente o su designado deberá considerar diversos factores, incluyendo la disponibilidad de espacio en los salones de clases y cualquier tamaño máximo de clase negociado.\n\nDocumentación de edad/grado\n\nAntes de la admisión de un niño a kínder o primer grado, el padre/madre/tutor deberá presentar un comprobante de la edad del niño. (Education Code 48002)\n\nLa comprobación de la edad del niño puede incluir: (Education Code 48002)\n\n- Una copia certificada del acta de nacimiento o una declaración del registrador local o del registrador del condado que certifique la fecha de nacimiento\n\n- Un certificado de bautismo debidamente autenticado\n\n- Un pasaporte\n\n- Cuando no sea posible obtener ninguno de los documentos anteriores, una declaración jurada del padre/madre/tutor\n\n- Otros medios que establezca la Mesa Directiva",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:14:19.172Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:53:47.575Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/5111-AR.json",
-    "sourceHash": "2be96cee12d6ffc590670c5e6a6c4907ec0792c2a996e219b95949971915fe78",
+    "sourceHash": "da682e56042291aca2fc9ae10fc3f3b8425252f473413c32b1c2d65d5a9c07ef",
+    "cacheFingerprint": "sha256:72b696b118d91b4d20f7a5dac8d0d7331552a5d2fbe5aef926ee2971cf3674da",
+    "llmInvocationIds": [
+      "policy-body-5111-ar-chunk-1-497dac484562a2eb"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5111-ar-chunk-1-497dac484562a2eb",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:eb9901580f8361de8482d616cf447f8660a3d05f7cc4b39548fa10a8945c2ea3"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5111-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:da682e56042291aca2fc9ae10fc3f3b8425252f473413c32b1c2d65d5a9c07ef"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5111-ar.translation-chunk-1",
+            "hash": "sha256:da682e56042291aca2fc9ae10fc3f3b8425252f473413c32b1c2d65d5a9c07ef"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:53:42.563Z",
+            "completedAt": "2026-12-24T13:53:47.575Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:eb9901580f8361de8482d616cf447f8660a3d05f7cc4b39548fa10a8945c2ea3"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:33bb87538f385bb4ed6182ebdf6bb853f798ea98f3f4cffac02a0b1b54cf4719",
+            "usage": {
+              "inputTokens": 1169,
+              "outputTokens": 801
+            },
+            "estimatedCost": {
+              "amount": 0.010348,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:33bb87538f385bb4ed6182ebdf6bb853f798ea98f3f4cffac02a0b1b54cf4719",
+        "cacheFingerprint": "sha256:497dac484562a2eb139d6da2171f5db9ae5f02665f3d995c869d9d0bcb68bb84"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

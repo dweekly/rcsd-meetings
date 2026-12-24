@@ -1,0 +1,124 @@
+{
+  "code": "4112.41",
+  "type": "AR",
+  "titleEs": "Pruebas de detección de drogas para empleados",
+  "contentTextEs": "Detección de drogas/alcohol previa al empleo para puestos sensibles para la seguridad\n\nPersonal certificado\n\nLos solicitantes deberán firmar un formulario en el que den su consentimiento para las pruebas de drogas y alcohol.  El formulario de consentimiento deberá autorizar la entrega de los resultados de las pruebas al distrito.  Para garantizar la privacidad de la persona, el distrito no usará los resultados de las pruebas para ningún propósito distinto de los establecidos en la política de la Mesa Directiva y en el reglamento administrativo, mantendrá la confidencialidad de los registros de las pruebas de detección y no divulgará dichos registros a menos que el solicitante dé su consentimiento o que se presente al Superintendente o a la persona designada una orden judicial que exija la divulgación.\n\nTodas las pruebas de detección iniciales se realizarán a cargo del distrito.  Si la prueba inicial de un solicitante resulta positiva, se le administrará una segunda prueba, a cargo del distrito, lo antes posible para confirmar los resultados.  Al obtener un segundo resultado positivo, el solicitante puede buscar una prueba de detección de drogas y alcohol independiente en un laboratorio médico reconocido, a su propio costo.  Se determinará que cualquier solicitante que no proporcione al distrito un informe negativo de detección de drogas y alcohol dentro de los cinco días hábiles posteriores a un resultado positivo confirmado no aprobó la prueba de detección, y no será contratado.\n\nNo someterse al proceso o no completarlo impedirá que el solicitante sea contratado para el puesto.  No se prohibirá a los solicitantes descalificados solicitar otro trabajo dentro del distrito.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:49:03.851Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4112.41-AR.json",
+    "sourceHash": "05c26b6c3f36056b68aa72c29988cf5ba516d183282678600ab6106fdf3c4306",
+    "cacheFingerprint": "sha256:6b044aac6ea812edf0859394dd174c821edb447aed389e7f75f725993e2dafaa",
+    "llmInvocationIds": [
+      "policy-body-4112.41-ar-chunk-1-72b29229b2c7b2bd"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4112.41-ar-chunk-1-72b29229b2c7b2bd",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:cd7d54f486ace569bee85105ff1e9be94a644ebd11c8819d4be4fd387e3d6629"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4112.41-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:05c26b6c3f36056b68aa72c29988cf5ba516d183282678600ab6106fdf3c4306"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4112.41-ar.translation-chunk-1",
+            "hash": "sha256:05c26b6c3f36056b68aa72c29988cf5ba516d183282678600ab6106fdf3c4306"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:48:59.761Z",
+            "completedAt": "2026-12-24T13:49:03.851Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:cd7d54f486ace569bee85105ff1e9be94a644ebd11c8819d4be4fd387e3d6629"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:74e0a86c05a38c70d8d41faf4ba8cf3c638a5de7838ffba084f9ef8c707a7371",
+            "usage": {
+              "inputTokens": 1039,
+              "outputTokens": 607
+            },
+            "estimatedCost": {
+              "amount": 0.008148,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:74e0a86c05a38c70d8d41faf4ba8cf3c638a5de7838ffba084f9ef8c707a7371",
+        "cacheFingerprint": "sha256:72b29229b2c7b2bd3abd9b0290ab1bbb9f6089e25cee22e9fc251714294e1ae9"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

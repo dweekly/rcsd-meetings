@@ -2,13 +2,123 @@
   "code": "5131.9",
   "type": "BP",
   "titleEs": "Honestidad académica",
-  "contentTextEs": "La Mesa Directiva cree que la honestidad académica y la integridad personal son componentes fundamentales de la educación y el desarrollo del carácter de los estudiantes. La Mesa Directiva espera que los estudiantes no hagan trampa, no mientan, no plagien ni cometan otros actos de deshonestidad académica.\n\nLos estudiantes, los padres/tutores, el personal y los administradores serán responsables de crear y mantener un ambiente escolar positivo que fomente la honestidad. Los estudiantes que hayan cometido un acto de deshonestidad académica estarán sujetos a las reglas de disciplina del distrito y del plantel escolar.",
+  "contentTextEs": "La Mesa Directiva cree que la honestidad académica y la integridad personal son componentes fundamentales de la educación y la formación del carácter de un estudiante. La Mesa Directiva espera que los estudiantes no hagan trampa, no mientan, no plagien ni cometan otros actos de deshonestidad académica.\n\nLos estudiantes, padres/tutores, el personal y los administradores serán responsables de crear y mantener un ambiente escolar positivo que fomente la honestidad. Los estudiantes que se determine que han cometido un acto de deshonestidad académica estarán sujetos a las reglas de disciplina del distrito y de la escuela.\n\nEl Superintendente o la persona designada puede establecer un comité integrado por estudiantes, padres/tutores, personal, administradores y miembros del público para desarrollar normas de honestidad académica, medidas para prevenir la deshonestidad y consecuencias específicas para los actos de deshonestidad. Cualquier recomendación sobre disciplina se incorporará a las reglas de disciplina de cada escuela.\n\nUsos prohibidos y permitidos de la tecnología\n\nDado que las normas de rendimiento académico del distrito están diseñadas para retar a todos los estudiantes a alcanzar su máximo potencial al adquirir los conocimientos y las habilidades necesarios para tener éxito en la educación postsecundaria, el empleo y la ciudadanía responsable, se prohíbe cualquier uso de la tecnología que impida u obstaculice que un estudiante logre estas normas. Los usos prohibidos incluyen, entre otros, usar la tecnología principal o exclusivamente para completar trabajos de clase como si fueran trabajo original del estudiante y para generar respuestas a problemas matemáticos, científicos o analíticos.\n\nLos usos permitidos de la tecnología incluyen, entre otros, hacer investigaciones, corregir la gramática y la ortografía, y aprender mediante aplicaciones educativas, como sistemas de tutoría y aplicaciones para el aprendizaje de idiomas.\n\nAdemás, de acuerdo con las limitaciones expresadas en esta política y con el consentimiento del maestro, los estudiantes también pueden usar la tecnología como ayuda en evaluaciones, tareas y/o trabajos de recuperación, u otros usos aprobados por el maestro.\n\nSin embargo, a un estudiante con una discapacidad se le permitirá usar la tecnología para cualquier propósito identificado en el programa de educación individualizada del estudiante como una herramienta para apoyar su aprendizaje.\n\nSi un empleado sospecha que un estudiante ha usado la tecnología en violación de esta política, se le dará al estudiante la oportunidad de demostrar que el uso de la tecnología fue conforme a esta política.\n\nCualquier información obtenida mediante el uso de tecnología por parte de un empleado para determinar si un estudiante ha cometido un acto de deshonestidad académica se compartirá con el estudiante y, según corresponda, con el padre/madre o tutor del estudiante.\n\nEl Superintendente o la persona designada proporcionará capacitación al personal sobre el uso de la tecnología para mejorar la educación, incluyendo la detección del plagio y la sensibilidad ante la posible discriminación derivada de sesgos algorítmicos.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:17:29.697Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:54:30.052Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/5131.9-BP.json",
-    "sourceHash": "0164f363e064d56e44a286f8518b41b5792228db8610e8b535dcbeb12cb87cdd",
+    "sourceHash": "59b9cd1719b52e1b0c632cb57e44a5fc05e2a2a64523a4f2e1ee68e9982079e1",
+    "cacheFingerprint": "sha256:5ea2c9a818346a2f8cfe3136391f9e3cd3b1c865a24cd8e0cf2e3f259e6829d3",
+    "llmInvocationIds": [
+      "policy-body-5131.9-bp-chunk-1-9bc719ad2b4333b7"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5131.9-bp-chunk-1-9bc719ad2b4333b7",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:a08904878ba26fe1dd87ed532c07c6aa1bc78c149f3263627c477cf7e2d7a0a9"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5131.9-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:59b9cd1719b52e1b0c632cb57e44a5fc05e2a2a64523a4f2e1ee68e9982079e1"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5131.9-bp.translation-chunk-1",
+            "hash": "sha256:59b9cd1719b52e1b0c632cb57e44a5fc05e2a2a64523a4f2e1ee68e9982079e1"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:54:22.792Z",
+            "completedAt": "2026-12-24T13:54:30.052Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:a08904878ba26fe1dd87ed532c07c6aa1bc78c149f3263627c477cf7e2d7a0a9"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:bd62c31b7ef6fbf085d7aa328901c0f355f16ce49b4c1acff2f4d832f1230601",
+            "usage": {
+              "inputTokens": 1402,
+              "outputTokens": 1287
+            },
+            "estimatedCost": {
+              "amount": 0.015674,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:bd62c31b7ef6fbf085d7aa328901c0f355f16ce49b4c1acff2f4d832f1230601",
+        "cacheFingerprint": "sha256:9bc719ad2b4333b7ad11f0063bfe22d6d0e59d0cf5137ac8ee72f22241786662"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

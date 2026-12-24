@@ -1,0 +1,124 @@
+{
+  "code": "4212",
+  "type": "AR",
+  "titleEs": "Nombramiento y condiciones de empleo",
+  "contentTextEs": "Por recomendación del Superintendente, la Mesa Directiva aprobará el nombramiento de todos los empleados clasificados. El puesto y la tasa de pago se informarán a la Mesa Directiva en una reunión ordinaria.\n\nLas personas nombradas para formar parte del personal clasificado deberán, como mínimo:\n\n- Someterse a la toma de huellas digitales y a la verificación de antecedentes penales según lo exige la ley  (Education Code 45125)\n\n- No haber sido condenadas por un delito grave violento o serio  (Education Code 45122.1)\n\n- No haber sido condenadas por ningún delito sexual según se define en Education Code 44010  (Education Code 45123)\n\n- No haber sido declaradas psicópatas sexuales conforme a Welfare and Institutions Code 6300-6332  (Education Code 45124)\n\n- Si la persona va a trabajar directamente y sin acompañamiento con niños menores de edad de manera más que incidental y ocasional, o va a tener poder de supervisión o disciplinario sobre niños menores de edad, no haber estado obligada a registrarse como delincuente sexual conforme a Penal Code 290 debido a una condena por un delito en el que la víctima fuera un menor de menos de 16 años  (Penal Code 290.95)\n\n- No haber sido condenadas por ningún delito relacionado con sustancias controladas según se define en Education Code 44011  (Education Code 45123)\n\n- Someterse a un examen físico y a una prueba/evaluación de riesgo de tuberculosis, o presentar comprobante de estos, según lo exigen la ley y la política de la Mesa Directiva  (Education Code 45122, 49406)\n\n- Presentar el juramento o la afirmación de lealtad que exige Government Code 3100-3109\n\n- Someterse a pruebas de drogas y alcohol según lo exige la política de la Mesa Directiva\n\n- Cumplir con cualquier otro requisito especificado por la ley, el contrato colectivo de trabajo, la política de la Mesa Directiva o el reglamento administrativo, incluido cualquier informe de mala conducta grave de acuerdo con la Política de la Mesa Directiva 4111/4211/4311 - Reclutamiento y selección, o relacionado de otro modo con la acreditación, la asignación y la denuncia de mala conducta\n\nNotificación de clasificación y compensación\n\nAl ser contratados por primera vez y con cada cambio posterior de clasificación, los empleados clasificados que no sean empleados a corto plazo, por plazo limitado o provisionales recibirán dos copias de la especificación de su clase de puesto, los datos salariales, la asignación o el lugar de trabajo, las horas de servicio y la semana laboral establecida. Los datos salariales deberán especificar el periodo de pago (mensual, quincenal u otro) y las tasas de compensación aplicables (tasas diarias, por hora, por horas extras y diferenciales). Los empleados conservarán una copia de esta información, y firmarán y fecharán la otra copia y la devolverán a su supervisor.  (Education Code 45169)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:50:35.251Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4212-AR.json",
+    "sourceHash": "ded74453a42ef74ff32669dd20e499d134c5219001c64dacfd65a58a5b60f6f9",
+    "cacheFingerprint": "sha256:30d77a98d72864ed5c58cfd85b0b8c5eb3e030617455ee098f5e9d01f272ed55",
+    "llmInvocationIds": [
+      "policy-body-4212-ar-chunk-1-7cb764b2f2bed8bc"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4212-ar-chunk-1-7cb764b2f2bed8bc",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:efd3bff3593862e45bfcbe45e4234ecafd34f776b78ea613eaf505548eebd42a"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4212-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:ded74453a42ef74ff32669dd20e499d134c5219001c64dacfd65a58a5b60f6f9"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4212-ar.translation-chunk-1",
+            "hash": "sha256:ded74453a42ef74ff32669dd20e499d134c5219001c64dacfd65a58a5b60f6f9"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:50:28.604Z",
+            "completedAt": "2026-12-24T13:50:35.251Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:efd3bff3593862e45bfcbe45e4234ecafd34f776b78ea613eaf505548eebd42a"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:728fcc30a17916e24838a2d2297684c3da3b6d541f7ffefd29de44b79ebeec26",
+            "usage": {
+              "inputTokens": 1407,
+              "outputTokens": 1191
+            },
+            "estimatedCost": {
+              "amount": 0.014724,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:728fcc30a17916e24838a2d2297684c3da3b6d541f7ffefd29de44b79ebeec26",
+        "cacheFingerprint": "sha256:7cb764b2f2bed8bc11686777c40d73684a505b59c73a1ec1de8e4ffe87338ddb"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

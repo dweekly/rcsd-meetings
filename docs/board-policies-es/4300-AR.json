@@ -1,0 +1,124 @@
+{
+  "code": "4300",
+  "type": "AR",
+  "titleEs": "Personal administrativo y de supervisión",
+  "contentTextEs": "Empleados clasificados de la alta administración\n\nUn empleado de la alta administración es un asesor fiscal del Superintendente o un empleado en el puesto más alto que no requiere certificación en un área principal de programas del distrito, con responsabilidad en todo el distrito de formular políticas o administrar el programa.  (Education Code 45108.5)\n\nLos empleados que ocupan puestos designados como puestos clasificados de la alta administración tienen todos los derechos, beneficios y obligaciones de los demás empleados clasificados, excepto que ningún empleado de la alta administración obtendrá estatus permanente en el puesto de la alta administración.  (Education Code 45100.5, 45256.5)\n\nLos puestos de la alta administración del servicio clasificado se cubrirán a partir de una lista, sin orden de clasificación, de personas elegibles que hayan demostrado capacidad gerencial y que se haya determinado que reúnen los requisitos para los puestos, según lo especificado por el Superintendente y determinado por la comisión de personal.  (Education Code 45256.5)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:51:57.492Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4300-AR.json",
+    "sourceHash": "d804c66be71bce33fa5352eb2775883e14ef640441861e1d0e59129652ed7abb",
+    "cacheFingerprint": "sha256:cf4efc0dcc46cf65035a343c73b53f6c94dffb8a0130b3c2bc9401fcb7ecf714",
+    "llmInvocationIds": [
+      "policy-body-4300-ar-chunk-1-4a5ce6f4f4bb88a1"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4300-ar-chunk-1-4a5ce6f4f4bb88a1",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:7f6a28accd864466773fc9b0687714caeb53b872bb22cb38e9c80ec8e8ec1352"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4300-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:d804c66be71bce33fa5352eb2775883e14ef640441861e1d0e59129652ed7abb"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4300-ar.translation-chunk-1",
+            "hash": "sha256:d804c66be71bce33fa5352eb2775883e14ef640441861e1d0e59129652ed7abb"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:51:54.888Z",
+            "completedAt": "2026-12-24T13:51:57.492Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:7f6a28accd864466773fc9b0687714caeb53b872bb22cb38e9c80ec8e8ec1352"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:19e5aa493f904144f844ec25cb9390c039cb68f9de8798342bc5c0c036a3cc91",
+            "usage": {
+              "inputTokens": 881,
+              "outputTokens": 365
+            },
+            "estimatedCost": {
+              "amount": 0.005412,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:19e5aa493f904144f844ec25cb9390c039cb68f9de8798342bc5c0c036a3cc91",
+        "cacheFingerprint": "sha256:4a5ce6f4f4bb88a14aebc85c0228ac17f4c55cfbbd9ce4e4b1f66e186b19009c"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

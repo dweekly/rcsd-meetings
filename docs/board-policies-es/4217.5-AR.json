@@ -1,0 +1,124 @@
+{
+  "code": "4217.5",
+  "type": "AR",
+  "titleEs": "Acuerdos de terminación de empleo",
+  "contentTextEs": "Si se ha celebrado un acuerdo de conciliación por terminación de empleo con un empleado, el Superintendente o su designado informará a los posibles empleadores, cuando soliciten una referencia laboral, que existe un acuerdo y que solo pueden proporcionar información según lo previsto en el acuerdo.\n\nLos pagos en efectivo por conciliación que se hagan al terminar un contrato nunca excederán una cantidad igual al salario mensual del empleado multiplicado por el número de meses, hasta un máximo de 18, que resten del plazo no vencido del contrato. Esta cantidad es un tope máximo y no debe interpretarse como una cantidad que se busque alcanzar en los acuerdos de conciliación. (Government Code 53260)\n\nLos acuerdos de conciliación no incluirán conceptos que no sean en efectivo, salvo los beneficios de salud, que el distrito puede ofrecer mantener durante el plazo no vencido, hasta un máximo de 18 meses, o hasta que el empleado encuentre otro empleo, lo que ocurra primero. (Government Code 53261)\n\nLas copias de los acuerdos de conciliación con un superintendente, superintendente adjunto, superintendente auxiliar, superintendente asociado u otro funcionario administrativo principal o director ejecutivo similar se pondrán a disposición del público cuando se soliciten. (Government Code 53262)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:51:00.450Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4217.5-AR.json",
+    "sourceHash": "8193c295386d7635eaa3a4d3694537e8f2b4d57c23db63ad113e3e2269d69548",
+    "cacheFingerprint": "sha256:e4770cb6ecf18128cb80f759a2419b6b22f2f9baf2e33f5042fa2ad9a69c1852",
+    "llmInvocationIds": [
+      "policy-body-4217.5-ar-chunk-1-7793b70eac0d94ea"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4217.5-ar-chunk-1-7793b70eac0d94ea",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:f3f0dfd1b553eddf2c8a32582a4287df9a5de73ce1fbde4f5cd527016154972f"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4217.5-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:8193c295386d7635eaa3a4d3694537e8f2b4d57c23db63ad113e3e2269d69548"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4217.5-ar.translation-chunk-1",
+            "hash": "sha256:8193c295386d7635eaa3a4d3694537e8f2b4d57c23db63ad113e3e2269d69548"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:50:57.306Z",
+            "completedAt": "2026-12-24T13:51:00.450Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:f3f0dfd1b553eddf2c8a32582a4287df9a5de73ce1fbde4f5cd527016154972f"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:be137174772a1a9d7b88d4ec81d5d42388d64c56a576246a4e5647fc4ce5ae49",
+            "usage": {
+              "inputTokens": 947,
+              "outputTokens": 484
+            },
+            "estimatedCost": {
+              "amount": 0.006734,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:be137174772a1a9d7b88d4ec81d5d42388d64c56a576246a4e5647fc4ce5ae49",
+        "cacheFingerprint": "sha256:7793b70eac0d94ea72005deef997569a8674c45018676173813f8c57394bc5ce"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

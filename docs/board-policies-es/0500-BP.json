@@ -1,0 +1,124 @@
+{
+  "code": "0500",
+  "type": "BP",
+  "titleEs": "Rendición de cuentas",
+  "contentTextEs": "La Mesa Directiva reconoce su responsabilidad de garantizar la rendición de cuentas ante el público por el desempeño del distrito y de cada escuela del distrito. La Mesa Directiva deberá revisar periódicamente la eficacia de los programas, el personal y las operaciones fiscales del distrito, con un enfoque en la capacidad de mejorar el rendimiento estudiantil. La Mesa Directiva deberá establecer procesos y medidas apropiados para dar seguimiento a los resultados y evaluar el progreso hacia el logro de la visión y las metas del distrito, incluidas las establecidas en el Plan de Control Local y Rendición de Cuentas (LCAP).\n\nEl desempeño del distrito y de las escuelas se evaluará anualmente con base en múltiples medidas especificadas en el Sistema de Rendición de Cuentas y Mejora Continua de California, según se reporten en el California School Dashboard (Panel Escolar de California).\n\nEl distrito y cada escuela del distrito deberán demostrar una mejora comparable en el rendimiento académico de todos los subgrupos de estudiantes numéricamente significativos. Los subgrupos numéricamente significativos incluyen subgrupos étnicos, estudiantes en desventaja socioeconómica, estudiantes aprendices de inglés, estudiantes aprendices de inglés a largo plazo, estudiantes con discapacidades, jóvenes en hogares de crianza (foster) y estudiantes sin hogar, cuando el subgrupo consta de al menos 30 estudiantes con una calificación válida en los exámenes, o de 15 jóvenes en hogares de crianza, estudiantes aprendices de inglés a largo plazo o estudiantes sin hogar.  (Education Code 52052)\n\nEl Superintendente deberá presentar informes periódicos a la Mesa Directiva y al público sobre el desempeño del distrito y de las escuelas. Se deberán ofrecer oportunidades para que los estudiantes, padres/tutores, personal y miembros de la comunidad den sus comentarios como parte de cualquier revisión y evaluación de los programas y las operaciones del distrito, y como parte del desarrollo o la actualización anual del LCAP.\n\nLos resultados de la evaluación podrán utilizarse como base para revisar las metas del distrito o de las escuelas, actualizar el LCAP u otros planes integrales, identificar y desarrollar estrategias para abordar las disparidades en el rendimiento entre los subgrupos de estudiantes, implementar cambios en los programas, determinar la necesidad de apoyo y asistencia adicionales, otorgar incentivos o recompensas, y establecer otras consecuencias basadas en el desempeño.\n\nEl distrito deberá aceptar la asistencia técnica u otra intervención que pueda requerirse conforme a Education Code 52071 o 52072. Si se requiere que el Superintendente de Escuelas del Condado brinde asistencia técnica al distrito, el distrito deberá aceptar dicha asistencia técnica proporcionando documentación de manera oportuna al Superintendente del Condado y manteniendo comunicación periódica con él.  (Education Code 52071)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:46:52.364Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/0500-BP.json",
+    "sourceHash": "413ca52fe8a72ac49a6534053efd0481d6848523a147032537a8132273f2e0fe",
+    "cacheFingerprint": "sha256:784a31e9c8ee2bee726fe61f99eda630df21190894b11b13c2347720704811f2",
+    "llmInvocationIds": [
+      "policy-body-0500-bp-chunk-1-79c7e290fb33077b"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-0500-bp-chunk-1-79c7e290fb33077b",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:8b6f6bb54e9d14471a1fb7ba8f89fbc09a8182eaa95757b9c4ac31653b30e11b"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.0500-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:413ca52fe8a72ac49a6534053efd0481d6848523a147032537a8132273f2e0fe"
+          },
+          {
+            "datasetId": "rcsd.board-policy.0500-bp.translation-chunk-1",
+            "hash": "sha256:413ca52fe8a72ac49a6534053efd0481d6848523a147032537a8132273f2e0fe"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:46:45.066Z",
+            "completedAt": "2026-12-24T13:46:52.364Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:8b6f6bb54e9d14471a1fb7ba8f89fbc09a8182eaa95757b9c4ac31653b30e11b"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:3ed1b97f00879529006b3f6e3bdaeb5c3a7154ddbccc0fb610bd9b345b5594b2",
+            "usage": {
+              "inputTokens": 1318,
+              "outputTokens": 1104
+            },
+            "estimatedCost": {
+              "amount": 0.013676,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:3ed1b97f00879529006b3f6e3bdaeb5c3a7154ddbccc0fb610bd9b345b5594b2",
+        "cacheFingerprint": "sha256:79c7e290fb33077b25406ebf487cc9bd7d8c6f125dd59cb326212d3258b6beef"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

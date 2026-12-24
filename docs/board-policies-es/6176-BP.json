@@ -1,0 +1,124 @@
+{
+  "code": "6176",
+  "type": "BP",
+  "titleEs": "Clases de fin de semana/sábado",
+  "contentTextEs": "La Mesa Directiva desea aumentar las oportunidades educativas fuera de la semana escolar regular para satisfacer las necesidades de los estudiantes y promover el rendimiento académico. Cuando haya personal, instalaciones y otros recursos disponibles, la Mesa Directiva podrá aprobar que se ofrezcan clases los sábados y/o domingos que apoyen otras oportunidades de aprendizaje y estén integradas con ellas.\n\nLas clases de fin de semana pueden incluir, entre otras:\n\n- Clases de continuación (Education Code 37223)\n\n- Clases especiales de día para menores con dotes intelectuales superiores (Education Code 37223)\n\n- Clases de recuperación por ausencias ocurridas durante la semana (Education Code 37223)\n\n- Instrucción suplementaria para estudiantes que necesitan ayuda adicional para cumplir con las normas o los requisitos académicos\n\n- Clases de enriquecimiento en materias académicas básicas\n\nLa asistencia a las clases de fin de semana que se ofrezcan conforme a Education Code 37223 será voluntaria, excepto que a los estudiantes que faltan a la escuela sin justificación (\"truants\"), según se definen en Education Code 48260, se les puede exigir que asistan a clases un día del fin de semana para recuperar el tiempo de instrucción perdido.  (Education Code 37223)\n\nSe eximirá a un estudiante de una clase de fin de semana si su padre/madre/tutor notifica a la escuela por escrito que dicha asistencia estaría en conflicto con sus creencias religiosas. A dichos estudiantes se les dará prioridad para inscribirse en cualquier otra instrucción suplementaria disponible que se ofrezca en un horario que no sea durante el fin de semana.\n\nNo se asignará a un maestro a trabajar en sábado o domingo si este se opone por escrito porque la asignación estaría en conflicto con sus creencias o prácticas religiosas. Además, a un maestro de tiempo completo contratado por el distrito antes de la implementación de las clases de fin de semana no se le exigirá, sin su consentimiento, que enseñe más de 180 días completos durante un año escolar ni más que el número de días completos en que las escuelas del distrito funcionaron durante el año anterior a la implementación de las clases de fin de semana, lo que sea mayor.  (Education Code 44824)\n\nA menos que el Departamento de Educación de California exima del requisito, el distrito proporcionará al menos una comida nutricionalmente adecuada durante la sesión de fin de semana de acuerdo con Education Code 49550.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:57:21.348Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/6176-BP.json",
+    "sourceHash": "fda03cdfcb5c15b08e07318c6d55adffdf4850585d4943873f8191ba33422aaf",
+    "cacheFingerprint": "sha256:b147123cad8a822131ba1c84a83a3ea957bd5aa2b4d13809b11d4f009e660e23",
+    "llmInvocationIds": [
+      "policy-body-6176-bp-chunk-1-5834e6a0523262cc"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-6176-bp-chunk-1-5834e6a0523262cc",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:95f24fe01499ccf59a81b478cb3916c28c27625fcef0bfd9565e0f30b5de8b14"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.6176-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:fda03cdfcb5c15b08e07318c6d55adffdf4850585d4943873f8191ba33422aaf"
+          },
+          {
+            "datasetId": "rcsd.board-policy.6176-bp.translation-chunk-1",
+            "hash": "sha256:fda03cdfcb5c15b08e07318c6d55adffdf4850585d4943873f8191ba33422aaf"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:16.268Z",
+            "completedAt": "2026-12-24T13:57:21.348Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:95f24fe01499ccf59a81b478cb3916c28c27625fcef0bfd9565e0f30b5de8b14"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:40a668f9a179d299a55b3f81e8ebd2bb5887ab3234399eea4932573736db8fb9",
+            "usage": {
+              "inputTokens": 1240,
+              "outputTokens": 899
+            },
+            "estimatedCost": {
+              "amount": 0.01147,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:40a668f9a179d299a55b3f81e8ebd2bb5887ab3234399eea4932573736db8fb9",
+        "cacheFingerprint": "sha256:5834e6a0523262cc7fff2e8fd349a91c3a473bec3ef912b2f2b9908cb7b35290"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

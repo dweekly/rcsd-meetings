@@ -1,0 +1,124 @@
+{
+  "code": "5113.2",
+  "type": "BP",
+  "titleEs": "Permisos de trabajo",
+  "contentTextEs": "La Mesa Directiva reconoce que el empleo de medio tiempo puede proporcionar a los estudiantes ingresos, experiencia laboral y habilidades valiosas para la vida, y que debe permitirse en la medida en que dicho empleo no interfiera con la educación del estudiante. Antes de aceptar cualquier oferta de empleo, los estudiantes del distrito que sean menores de edad deberán obtener un permiso de trabajo del Superintendente o su designado, independientemente de si el empleo se llevará a cabo durante el período de clases, a menos que la ley los exima de otra manera.\n\nLos estudiantes con permiso de trabajo estarán exentos de asistir a una escuela diurna de tiempo completo, siempre y cuando asistan a clases de medio tiempo.  (Education Code 48230)\n\nAl determinar si se otorga o se mantiene un permiso de trabajo, el Superintendente o su designado deberá considerar si es probable que el empleo interfiera de manera significativa con el trabajo escolar del estudiante. A los estudiantes a quienes se les otorgue un permiso de trabajo se les exigirá que demuestren y mantengan un promedio de calificaciones de 2.0 y una asistencia escolar satisfactoria, excepto durante períodos de cierre escolar prolongado a causa de una emergencia, según se describe en Education Code 49200 y en el reglamento administrativo correspondiente. Evaluando cada caso individualmente, el Superintendente o su designado puede aprobar un límite máximo de horas de trabajo inferior al límite especificado en la ley y en el reglamento administrativo.\n\nLos permisos de trabajo se limitarán al empleo de medio tiempo según lo define la ley, excepto cuando el Superintendente o su designado determine que las circunstancias justifican otorgar un permiso para empleo de tiempo completo.\n\nTodo estudiante autorizado para trabajar tiempo completo durante el período de clases deberá estar inscrito en clases de continuación de medio tiempo. Además, un estudiante de 14 o 15 años de edad que reciba un permiso para trabajar tiempo completo también deberá estar inscrito en un programa educativo de experiencia laboral.  (Education Code 49130, 49131, 49135)",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:53:58.880Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/5113.2-BP.json",
+    "sourceHash": "487127b406cc6ff56b0fd8afae0559f8f3b91ba824fb90be70313c1a5ff31dd4",
+    "cacheFingerprint": "sha256:e684bdf19b87f158dab86b600ad6a9f25b89d54057b802063274817cd10d9ea7",
+    "llmInvocationIds": [
+      "policy-body-5113.2-bp-chunk-1-719b09e1a0ab5c06"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5113.2-bp-chunk-1-719b09e1a0ab5c06",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:fd4f5f6dee4aaa41ce09c7a84939af91c5b2b591733fa57e76e07d92e800eba4"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5113.2-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:487127b406cc6ff56b0fd8afae0559f8f3b91ba824fb90be70313c1a5ff31dd4"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5113.2-bp.translation-chunk-1",
+            "hash": "sha256:487127b406cc6ff56b0fd8afae0559f8f3b91ba824fb90be70313c1a5ff31dd4"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:53:53.971Z",
+            "completedAt": "2026-12-24T13:53:58.880Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:fd4f5f6dee4aaa41ce09c7a84939af91c5b2b591733fa57e76e07d92e800eba4"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:93471aabb5c90da9554b8017da8431065855c0a554a221886c63103d204d995a",
+            "usage": {
+              "inputTokens": 1124,
+              "outputTokens": 835
+            },
+            "estimatedCost": {
+              "amount": 0.010598,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:93471aabb5c90da9554b8017da8431065855c0a554a221886c63103d204d995a",
+        "cacheFingerprint": "sha256:719b09e1a0ab5c06287b1e3f7ea788cc333365866ef961663b5e67e59f0b29ff"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

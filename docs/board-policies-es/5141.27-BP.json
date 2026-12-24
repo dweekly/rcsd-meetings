@@ -2,13 +2,123 @@
   "code": "5141.27",
   "type": "BP",
   "titleEs": "Alergias alimentarias/Necesidades dietéticas especiales",
-  "contentTextEs": "La Mesa Directiva desea prevenir que los estudiantes se expongan a alimentos a los que son alérgicos y garantizar un tratamiento oportuno y adecuado en caso de que ocurra una reacción alérgica grave en la escuela.\n\nEl Superintendente o su designado deberá desarrollar lineamientos para el cuidado de los estudiantes con alergia a los alimentos. Dichos lineamientos incluirán, entre otras cosas, estrategias para identificar a los estudiantes en riesgo de sufrir reacciones alérgicas, medidas de prevención y otros medios para manejar las alergias, capacitación del personal sobre los síntomas típicos, y las acciones que se deben tomar en caso de una reacción alérgica grave.\n\nLos padres/tutores serán responsables de notificar al Superintendente o su designado, por escrito, sobre cualquier alergia a los alimentos u otras necesidades dietéticas especiales de su hijo(a), de conformidad con el reglamento administrativo.\n\nLos estudiantes con necesidades dietéticas graves que califiquen como una discapacidad bajo la Sección 504 de la Ley federal de Rehabilitación o la Ley de Educación para Individuos con Discapacidades (Individuals with Disabilities Education Act) recibirán adaptaciones razonables o servicios, según corresponda, de conformidad con su plan de adaptación o programa de educación individualizado.",
+  "contentTextEs": "La Mesa Directiva desea prevenir la exposición de los estudiantes a alimentos a los que sean alérgicos o intolerantes y asegurar un tratamiento rápido y apropiado en caso de que ocurra una reacción alérgica grave en la escuela.\n\nEl Superintendente o la persona designada deberá elaborar pautas para el cuidado de los estudiantes con alergias alimentarias. Dichas pautas deberán incluir, entre otras cosas, estrategias para identificar a los estudiantes en riesgo de reacciones alérgicas, medidas para evitar la exposición, capacitación del personal sobre los síntomas típicos y las acciones que se deben tomar en caso de una reacción alérgica grave.\n\nLos padres/tutores serán responsables de notificar por escrito al Superintendente o a la persona designada sobre cualquier alergia alimentaria u otra necesidad dietética especial de su hijo/a, de acuerdo con el reglamento administrativo.\n\nCuando la alergia alimentaria o la intolerancia alimentaria de un estudiante limite sustancialmente una o más actividades principales de la vida, se deberá informar a sus padres/tutores sobre la obligación del distrito de evaluar al estudiante para determinar si requiere adaptaciones conforme a la Sección 504 de la Ley federal de Rehabilitación (Rehabilitation Act). El estudiante será evaluado de acuerdo con la ley y los procedimientos especificados en AR 6164.6 - Identification and Education Under Section 504.  Si ese proceso resulta en la elaboración de un plan de la Sección 504, el distrito deberá proporcionar las adaptaciones y/o las ayudas y servicios identificados en el plan.\n\nSi las restricciones dietéticas de un estudiante y los servicios que necesita se abordan en un programa de educación individualizada (IEP), el Superintendente o la persona designada deberá asegurar el cumplimiento del IEP, incluidas las sustituciones de alimentos que sean necesarias.\n\nLos estudiantes no deberán ser excluidos de las actividades escolares ni ser objeto de discriminación, acoso, intimidación o bullying de ninguna otra forma debido a su alergia alimentaria.\n\nCualquier queja sobre un presunto incumplimiento de esta política se deberá atender mediante los procedimientos de quejas correspondientes del distrito.\n\nEl programa de servicios de alimentos del distrito puede, pero no está obligado a, atender preferencias o dietas individuales de los estudiantes que no estén respaldadas por una declaración del proveedor de atención médica del estudiante.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:18:28.135Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:54:36.065Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/5141.27-BP.json",
-    "sourceHash": "6cb7da0ba4ac336433e764b4c81c10601741375d04d665bf67280b02b4f06d81",
+    "sourceHash": "60a8c8f8cb6f1a769cbee75e77e6dd6dc5b88e33fce93c64b2ba36c51203ccc9",
+    "cacheFingerprint": "sha256:7bb487a57cceb3f03d0ccf423f2fa1a2c8edb9edb64bc08e1635cbb963c66e0f",
+    "llmInvocationIds": [
+      "policy-body-5141.27-bp-chunk-1-c4499b4f617a5fc2"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5141.27-bp-chunk-1-c4499b4f617a5fc2",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:ae962aa5ac78dd100a9109d0d2a24b311f95ff2fb2c4a43e12690e335ec70fb1"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5141.27-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:60a8c8f8cb6f1a769cbee75e77e6dd6dc5b88e33fce93c64b2ba36c51203ccc9"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5141.27-bp.translation-chunk-1",
+            "hash": "sha256:60a8c8f8cb6f1a769cbee75e77e6dd6dc5b88e33fce93c64b2ba36c51203ccc9"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:54:30.997Z",
+            "completedAt": "2026-12-24T13:54:36.065Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:ae962aa5ac78dd100a9109d0d2a24b311f95ff2fb2c4a43e12690e335ec70fb1"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:383beb021bdd34ed072a4442531471f1247d13db529e6487089087ef2285f171",
+            "usage": {
+              "inputTokens": 1223,
+              "outputTokens": 905
+            },
+            "estimatedCost": {
+              "amount": 0.011496,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:383beb021bdd34ed072a4442531471f1247d13db529e6487089087ef2285f171",
+        "cacheFingerprint": "sha256:c4499b4f617a5fc2906deefeb18b058b595e844b5728fea33c7d3612a760b1f2"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

@@ -1,0 +1,124 @@
+{
+  "code": "2210",
+  "type": "BP",
+  "titleEs": "Discreción administrativa respecto a las políticas de la Mesa Directiva",
+  "contentTextEs": "La Mesa Directiva desea ser proactiva al comunicar su filosofía, prioridades y expectativas para el distrito; aclarar las funciones y responsabilidades de la Mesa Directiva, el Superintendente y otros administradores de alto nivel; y marcar el rumbo del distrito mediante políticas escritas. Sin embargo, la Mesa Directiva reconoce que, en el curso de la operación de las escuelas del distrito o de la implementación de los programas del distrito, pueden surgir situaciones que tal vez no estén contempladas en las políticas escritas. En tales situaciones, o cuando sea necesario actuar de inmediato para evitar cualquier riesgo para la seguridad o protección de los estudiantes, el personal o la propiedad del distrito, o para prevenir la interrupción de las operaciones escolares, el Superintendente o la persona designada tendrá la autoridad para actuar en nombre del distrito de una manera que sea consistente con la ley y las políticas de la Mesa Directiva.\n\nSegún sea necesario, el Superintendente o la persona designada consultará con otro personal del distrito, incluidos el asesor legal y/o el funcionario principal de negocios, sobre el ejercicio de esta autoridad.\n\nTodo ejercicio de la autoridad administrativa deberá ser no discriminatorio y demostrar el compromiso del distrito con la equidad en los programas y actividades del distrito.\n\nEl Superintendente deberá rendir cuentas a la Mesa Directiva sobre todas las áreas de operación bajo su autoridad. Según corresponda, el Superintendente o la persona designada notificará a la Mesa Directiva tan pronto como sea factible después de ejercer la autoridad otorgada conforme a esta política. El presidente de la Mesa Directiva y el Superintendente programarán una revisión de la medida tomada en la siguiente reunión ordinaria de la Mesa Directiva. Si la medida tomada indica la necesidad de agregar o modificar políticas de la Mesa Directiva, el Superintendente o la persona designada presentará las recomendaciones necesarias a la Mesa Directiva.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:47:33.563Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/2210-BP.json",
+    "sourceHash": "43676da77f97f3a29c3b30963651e5f39d56c157e0487ea31cd5091f9639149a",
+    "cacheFingerprint": "sha256:5fd2fcb65bb87ca56974170c0a06b6f00f5bdf63f59c3976d76f5a7d94964dc9",
+    "llmInvocationIds": [
+      "policy-body-2210-bp-chunk-1-bc2bc63bca505ab3"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-2210-bp-chunk-1-bc2bc63bca505ab3",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:16346324e155826dd273ca9a1fcc27c7664f732c9dab69265eb6756027d7094e"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.2210-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:43676da77f97f3a29c3b30963651e5f39d56c157e0487ea31cd5091f9639149a"
+          },
+          {
+            "datasetId": "rcsd.board-policy.2210-bp.translation-chunk-1",
+            "hash": "sha256:43676da77f97f3a29c3b30963651e5f39d56c157e0487ea31cd5091f9639149a"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:47:29.334Z",
+            "completedAt": "2026-12-24T13:47:33.563Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:16346324e155826dd273ca9a1fcc27c7664f732c9dab69265eb6756027d7094e"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:efd0d2a7672ed21c20da7a0dcfd4630a3a2920d1e67333d9ca9d88d0ff84a8eb",
+            "usage": {
+              "inputTokens": 1092,
+              "outputTokens": 737
+            },
+            "estimatedCost": {
+              "amount": 0.009554,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:efd0d2a7672ed21c20da7a0dcfd4630a3a2920d1e67333d9ca9d88d0ff84a8eb",
+        "cacheFingerprint": "sha256:bc2bc63bca505ab3ca956b4e9b14e112f0c2c9317f8263c2dbf0fb3e9260d51e"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

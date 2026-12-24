@@ -1,0 +1,124 @@
+{
+  "code": "4257.2",
+  "type": "AR",
+  "titleEs": "Ergonomía",
+  "contentTextEs": "El Superintendente o su designado deberá implementar un programa de ergonomía para identificar los factores de riesgo en el ambiente de trabajo que puedan causar lesiones o enfermedades a los empleados y deberá diseñar medidas para mitigar dichos factores de riesgo. El programa deberá incluir un estudio de los movimientos y posiciones del cuerpo utilizados durante el trabajo, las herramientas y el equipo utilizados, el ambiente físico (como la temperatura, el ruido y la iluminación) y el ambiente organizacional (como las fechas límite, el trabajo en equipo y la supervisión) a fin de identificar posibles causas de estrés en el cuerpo con el paso del tiempo, como esfuerzo o tensión, posturas incómodas o sostenidas, o movimientos repetidos.\n\nUn empleado que experimente dolor, entumecimiento, rigidez, hinchazón, hormigueo, debilidad u otro(s) síntoma(s) de una lesión por movimientos repetitivos (repetitive motion injury, RMI) u otro trastorno musculoesquelético que pueda ser causado o agravado por las condiciones del lugar de trabajo deberá reportar el problema a su supervisor.\n\nCuando una RMI que un médico con licencia haya identificado objetivamente y diagnosticado como una lesión musculoesquelética haya sido reportada por dos o más empleados del distrito dentro de un período de 12 meses, y se determine que es causada predominantemente por un trabajo, proceso u operación repetitivos de una actividad laboral idéntica, el Superintendente o su designado deberá:  (8 CCR 5110)\n\n- Evaluar cada trabajo, proceso u operación de actividad laboral idéntica en el lugar de trabajo, o un número representativo de dichos trabajos, procesos u operaciones de actividades laborales idénticas, para detectar las exposiciones que hayan causado RMI\n\n- Corregir de manera oportuna, o minimizar en la medida de lo posible si la corrección no es posible, cualquier exposición que haya causado RMI, tomando en consideración controles de ingeniería, como el rediseño de estaciones de trabajo, los accesorios ajustables o el rediseño de herramientas, y controles administrativos, como la rotación de puestos, el ritmo de trabajo o los descansos\n\n- Proporcionar capacitación al personal que incluya una explicación de:\n\n- El programa de ergonomía del distrito\n\n- Las exposiciones que se han asociado con las RMI\n\n- Los síntomas y las consecuencias de las lesiones causadas por movimientos repetitivos\n\n- La importancia de reportar los síntomas y las lesiones al distrito\n\n- Los métodos utilizados por el distrito para minimizar las RMI\n\nLas estrategias adoptadas para identificar y corregir las condiciones o prácticas del lugar de trabajo que puedan aumentar el riesgo de RMI para los empleados podrán incorporarse al programa de prevención de lesiones y enfermedades del distrito desarrollado conforme a Labor Code 6401.7 y 8 CCR 3203.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:51:48.448Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4257.2-AR.json",
+    "sourceHash": "9f895fda46db8b665d30c2f5c5ea0c908c7bec103cee0fe8cd20f2bc114fda13",
+    "cacheFingerprint": "sha256:002f21608f2f392f4d7311c5603fbd86f621f9515148f24012781fd5e9cbfaa4",
+    "llmInvocationIds": [
+      "policy-body-4257.2-ar-chunk-1-507f1b50075df87d"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4257.2-ar-chunk-1-507f1b50075df87d",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:73856dda28fc634cea506910d91b93ba21d23ae9e28109d079f494caec4f1f1a"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4257.2-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:9f895fda46db8b665d30c2f5c5ea0c908c7bec103cee0fe8cd20f2bc114fda13"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4257.2-ar.translation-chunk-1",
+            "hash": "sha256:9f895fda46db8b665d30c2f5c5ea0c908c7bec103cee0fe8cd20f2bc114fda13"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:51:42.660Z",
+            "completedAt": "2026-12-24T13:51:48.448Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:73856dda28fc634cea506910d91b93ba21d23ae9e28109d079f494caec4f1f1a"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:67bdc08403898c3964c5fafb2c84a0551f1ea2f96c00b08aff8c7c9c3917a4f9",
+            "usage": {
+              "inputTokens": 1363,
+              "outputTokens": 1076
+            },
+            "estimatedCost": {
+              "amount": 0.013486,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:67bdc08403898c3964c5fafb2c84a0551f1ea2f96c00b08aff8c7c9c3917a4f9",
+        "cacheFingerprint": "sha256:507f1b50075df87db15e691cebb89a707aad8436815d8bc37454542f2fe1747a"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

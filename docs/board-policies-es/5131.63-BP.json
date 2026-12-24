@@ -1,0 +1,124 @@
+{
+  "code": "5131.63",
+  "type": "BP",
+  "titleEs": "Esteroides",
+  "contentTextEs": "La Mesa Directiva reconoce que el uso de esteroides y otros suplementos para mejorar el rendimiento representa un grave peligro para la salud y la seguridad. Como parte de las iniciativas del distrito para la prevención e intervención en materia de drogas, el Superintendente o la persona designada y el personal deberán hacer todo esfuerzo razonable para evitar que los estudiantes usen esteroides u otros suplementos para mejorar el rendimiento.\n\nLos estudiantes de los grados 7-8 deberán recibir una lección sobre los efectos de los esteroides como parte de su programa de salud, educación física o educación sobre drogas.\n\nSe prohíbe a los estudiantes que participan en deportes interescolares usar esteroides y suplementos dietéticos prohibidos por la U.S. Anti-Doping Agency, así como la sustancia sinefrina. (Education Code 49030)\n\nAntes de participar en deportes interescolares, el estudiante atleta y su padre/madre/tutor deberán firmar una declaración en la que el estudiante atleta se compromete a no usar esteroides androgénicos/anabólicos ni suplementos dietéticos prohibidos por la U.S. Anti-Doping Agency, ni la sustancia sinefrina, a menos que el estudiante tenga una receta por escrito de un profesional de atención médica con licencia para tratar una condición médica.\n\nAl estudiante que se determine que ha violado el acuerdo o esta política se le restringirá la participación en deportes y estará sujeto a procedimientos disciplinarios que incluyen, entre otros, la suspensión o expulsión de acuerdo con la ley, la política de la Mesa Directiva y el reglamento administrativo.\n\nLos entrenadores deberán educar a los estudiantes sobre la prohibición del distrito y los peligros de usar esteroides y otros suplementos para mejorar el rendimiento.\n\nEl Superintendente o la persona designada deberá asegurarse de que las escuelas del distrito no acepten patrocinios ni donaciones de fabricantes de suplementos que ofrezcan a los estudiantes suplementos para desarrollar los músculos.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:54:25.544Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/5131.63-BP.json",
+    "sourceHash": "4a6c24d69d153628d2d0d14cc5109cdfb447960ed67ec14fa74ed0b2b1c9a09a",
+    "cacheFingerprint": "sha256:622e8f9fd65b8af16a7bcf7e96ba19cec886e79c7231a503577dded4453cc11c",
+    "llmInvocationIds": [
+      "policy-body-5131.63-bp-chunk-1-b8f96304ec00b07e"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5131.63-bp-chunk-1-b8f96304ec00b07e",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:3672f9d9c50bc8e17f0f0a12d2d3cc2f98d475ca351b2d7704d841474f269736"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5131.63-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:4a6c24d69d153628d2d0d14cc5109cdfb447960ed67ec14fa74ed0b2b1c9a09a"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5131.63-bp.translation-chunk-1",
+            "hash": "sha256:4a6c24d69d153628d2d0d14cc5109cdfb447960ed67ec14fa74ed0b2b1c9a09a"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:54:21.178Z",
+            "completedAt": "2026-12-24T13:54:25.543Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:3672f9d9c50bc8e17f0f0a12d2d3cc2f98d475ca351b2d7704d841474f269736"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:bcdd56a57743573537f7b2a7e94fbb78cc21f0dc769704b07119057626ea4622",
+            "usage": {
+              "inputTokens": 1138,
+              "outputTokens": 756
+            },
+            "estimatedCost": {
+              "amount": 0.009836,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:bcdd56a57743573537f7b2a7e94fbb78cc21f0dc769704b07119057626ea4622",
+        "cacheFingerprint": "sha256:b8f96304ec00b07e92df575eb40bce4645a1d0a9dfbe7a0747d3237c9d995fa6"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

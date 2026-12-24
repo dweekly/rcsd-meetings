@@ -114,7 +114,7 @@ await page.fill('#search-input', '');
 await page.click('.filter-btn[data-filter="AR"]');
 await page.waitForTimeout(150);
 const arVisible = await page.locator('.policy-row:visible').count();
-check('EN index: AR filter shows 260', arVisible === 260, `got ${arVisible}`);
+check('EN index: AR filter shows 345', arVisible === 345, `got ${arVisible}`);
 await page.click('.filter-btn[data-filter="all"]');
 await page.screenshot({ path: join(TMP, 'verify-index-en.png'), fullPage: false });
 

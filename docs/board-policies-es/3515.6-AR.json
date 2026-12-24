@@ -1,0 +1,124 @@
+{
+  "code": "3515.6",
+  "type": "AR",
+  "titleEs": "Verificación de antecedentes penales de contratistas",
+  "contentTextEs": "Excepto en una situación de emergencia o excepcional, como cuando la salud o la seguridad de los estudiantes esté en peligro o cuando se necesiten reparaciones para que las instalaciones escolares sean seguras y habitables, cualquier entidad que contrate con el distrito la prestación de servicios que puedan requerir que los empleados de la entidad interactúen con estudiantes, fuera de la supervisión y el control inmediatos de los padres/tutores o del personal escolar, deberá certificar ante el distrito que cada uno de sus empleados que pueda interactuar con estudiantes tiene un resumen de antecedentes penales válido, según se describe en Education Code 44237, y que ni la entidad ni ninguno de esos empleados ha sido condenado por un delito grave violento o serio, según se define en Education Code 45122.1. También se requerirá que dicha entidad contratista proporcione de inmediato al distrito cualquier información sobre arrestos y condenas posteriores que reciba conforme al servicio de notificación de arrestos posteriores.  (Education Code 44237, 45125.1)\n\nSegún cada caso, el Superintendente o la persona designada puede requerir que cualquier entidad con la que el distrito tenga un contrato cumpla con estos mismos requisitos.  (Education Code 45125.1)\n\nEn el caso de una persona que opere como propietario único de una entidad, el Superintendente o la persona designada deberá tratar a dicha persona como empleado de la entidad y deberá preparar y presentar las huellas digitales de la persona ante el Departamento de Justicia (Department of Justice, DOJ).  (Education Code 45125.1)\n\nA ningún empleado de una entidad contratista que haya sido condenado por un delito grave violento o serio, según se define en Education Code 45122.1, se le permitirá interactuar con estudiantes, a menos que se haya presentado al Superintendente o a la persona designada un certificado de rehabilitación y perdón conforme a Penal Code 4852.01-4852.22.  (Education Code 45125.1)\n\nEl Superintendente o la persona designada puede determinar que no se requerirán verificaciones de antecedentes penales si el contrato es para la construcción, reconstrucción, rehabilitación o reparación de una instalación escolar y la entidad contratista está prestando servicios en una situación de emergencia o excepcional, o si el distrito utiliza uno o más de los siguientes métodos para garantizar la seguridad de los estudiantes:  (Education Code 45125.2)\n\n- La instalación de una barrera física en el lugar de trabajo para limitar el contacto con los estudiantes\n\n- La supervisión y el monitoreo continuos de todos los empleados de la entidad por parte de un empleado de la entidad de quien el DOJ haya comprobado que no ha sido condenado por un delito grave violento o serio\n\n- La vigilancia de los empleados de la entidad por parte del personal escolar\n\nEl Superintendente o la persona designada puede tomar las medidas apropiadas para proteger la seguridad de cualquier estudiante que pueda entrar en contacto con empleados de entidades contratistas, incluyendo, entre otras, asegurarse de que los empleados de dichas entidades realicen el trabajo fuera del horario escolar, no trabajen solos cuando haya estudiantes presentes, tengan acceso limitado a los terrenos escolares, cuenten con un medio de identificación visible, y/o que haya patrullajes o supervisión regulares del sitio por parte del personal o de la seguridad del distrito.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:48:18.017Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/3515.6-AR.json",
+    "sourceHash": "40e969d8093afc7c3342d22eb5f7c149a65a77084fbfb99bc9dd45b81c596171",
+    "cacheFingerprint": "sha256:031fca9d4fa0ed915ba9a137fe1bc3923d1c097eb15da82abda2ef50ec1ff191",
+    "llmInvocationIds": [
+      "policy-body-3515.6-ar-chunk-1-31e56e014ecf8e95"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-3515.6-ar-chunk-1-31e56e014ecf8e95",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:704cac1b6aa3df0019211b30b5e907130442a586a751f6ba074c1c52deb8ff50"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.3515.6-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:40e969d8093afc7c3342d22eb5f7c149a65a77084fbfb99bc9dd45b81c596171"
+          },
+          {
+            "datasetId": "rcsd.board-policy.3515.6-ar.translation-chunk-1",
+            "hash": "sha256:40e969d8093afc7c3342d22eb5f7c149a65a77084fbfb99bc9dd45b81c596171"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:48:10.551Z",
+            "completedAt": "2026-12-24T13:48:18.017Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:704cac1b6aa3df0019211b30b5e907130442a586a751f6ba074c1c52deb8ff50"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:e271256318a9a3acf7086cb79e881a11354e6d2d2ea89ffcc8a225c7a0dfb755",
+            "usage": {
+              "inputTokens": 1467,
+              "outputTokens": 1304
+            },
+            "estimatedCost": {
+              "amount": 0.015974,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:e271256318a9a3acf7086cb79e881a11354e6d2d2ea89ffcc8a225c7a0dfb755",
+        "cacheFingerprint": "sha256:31e56e014ecf8e9519bf38105c3574a16bce816b287847cb1db4f05cde361348"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

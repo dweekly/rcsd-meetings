@@ -1,0 +1,124 @@
+{
+  "code": "7000",
+  "type": "BP",
+  "titleEs": "Conceptos y funciones",
+  "contentTextEs": "La Mesa Directiva reconoce que una de sus principales responsabilidades es proporcionar instalaciones saludables, seguras y adecuadas que mejoren el programa de instrucción y que correspondan a las necesidades del distrito. La Mesa Directiva procurará proporcionar y mantener instalaciones escolares de alta calidad que apoyen el programa educativo del distrito. Debido a que las escuelas sirven como un punto central para la comunidad, la Mesa Directiva se esforzará por proporcionar instalaciones del distrito que sean compatibles con los vecindarios que las rodean y que tengan un diseño flexible para satisfacer las necesidades educativas y comunitarias futuras. Como parte de su intención de aprovechar cada instalación, la Mesa Directiva reconoce que, en algunos casos, el mejor uso puede ser su reutilización por un tercero y, en otros casos, puede ser su arrendamiento o venta.\n\nCon el fin de planificar para las necesidades de instalaciones a largo plazo, el Superintendente o la persona designada puede elaborar, para la aprobación de la Mesa Directiva, un plan maestro de instalaciones escolares de acuerdo con la Política de la Mesa Directiva 7110 - Plan maestro de instalaciones, y revisar periódicamente dicho plan a la luz de las metas educativas del distrito. De acuerdo con este plan, la Mesa Directiva deberá:\n\n- Aprobar ampliaciones o modificaciones importantes a los edificios existentes\n\n- Determinar qué edificios nuevos se construirán, cuándo y dónde, y qué equipo se comprará para ellos\n\n- Determinar el método de financiamiento que se utilizará\n\n- Seleccionar y comprar terrenos escolares para futuras ampliaciones, según sea necesario, e instalaciones para nuevos terrenos escolares u otro uso del distrito\n\n- Vender o arrendar instalaciones, incluso mediante ocupación conjunta o uso conjunto, cuando no se identifique otro mejor uso\n\n- Aprobar la selección de arquitectos e ingenieros estructurales\n\n- Adjudicar contratos de diseño y construcción\n\n- Autorizar el uso de las instalaciones escolares por residentes del distrito y grupos comunitarios de acuerdo con la Política de la Mesa Directiva/Reglamento Administrativo 1330 - Uso de las instalaciones escolares\n\n- Considerar el uso de propiedad del distrito para vivienda para el personal\n\n- Abogar ante la comunidad por las necesidades de instalaciones escolares\n\nEl Superintendente o la persona designada deberá:\n\n- Evaluar las necesidades de instalaciones del distrito a corto y largo plazo\n\n- Dirigir la preparación y actualización del plan maestro de instalaciones\n\n- Supervisar la preparación de las licitaciones y la adjudicación de contratos\n\n- Supervisar la implementación del programa de construcción del distrito de acuerdo con el plan maestro, la política de la Mesa Directiva y los requisitos estatales y locales, incluida la colaboración con el arquitecto y el contratista en la construcción de nuevas instalaciones y la modernización de las instalaciones existentes\n\n- Representar al distrito en las interacciones gubernamentales oficiales relacionadas con el programa de construcción",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:57:35.046Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/7000-BP.json",
+    "sourceHash": "83a474dafae92202e6e7f7ccfb382aff4d86596299a54094d32d8fa536d89b86",
+    "cacheFingerprint": "sha256:911771dd0b3ef9ca17386e990989958b6eb4e66b28242df47dd03ee07c58499f",
+    "llmInvocationIds": [
+      "policy-body-7000-bp-chunk-1-38cdb078af0d051f"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-7000-bp-chunk-1-38cdb078af0d051f",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:809d99f2f8e1d82fa4e61faa5209b76ca963ce2e27725b692ba4eeecac4ce9b9"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.7000-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:83a474dafae92202e6e7f7ccfb382aff4d86596299a54094d32d8fa536d89b86"
+          },
+          {
+            "datasetId": "rcsd.board-policy.7000-bp.translation-chunk-1",
+            "hash": "sha256:83a474dafae92202e6e7f7ccfb382aff4d86596299a54094d32d8fa536d89b86"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:57:28.681Z",
+            "completedAt": "2026-12-24T13:57:35.045Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:809d99f2f8e1d82fa4e61faa5209b76ca963ce2e27725b692ba4eeecac4ce9b9"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:eace8065b11d1ed550984fe6f05221b7d11236ae4dec0d8426d6a2f1cadc02bd",
+            "usage": {
+              "inputTokens": 1349,
+              "outputTokens": 1148
+            },
+            "estimatedCost": {
+              "amount": 0.014178,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:eace8065b11d1ed550984fe6f05221b7d11236ae4dec0d8426d6a2f1cadc02bd",
+        "cacheFingerprint": "sha256:38cdb078af0d051f37fda5f96346ed3f619993c72160c6a88dca354a9eb2f3fd"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

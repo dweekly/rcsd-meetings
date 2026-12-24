@@ -2,13 +2,123 @@
   "code": "5141.3",
   "type": "BP",
   "titleEs": "Exámenes médicos",
-  "contentTextEs": "La Mesa Directiva reconoce que los exámenes periódicos de salud física y oral de los estudiantes pueden llevar a la detección y tratamiento de afecciones. Los exámenes de salud también pueden ayudar a determinar si son necesarias adaptaciones especiales al programa escolar.\n\nAdemás de verificar que los estudiantes hayan cumplido con los requisitos legales de exámenes de salud e inmunizaciones antes de inscribirse en la escuela, el distrito administrará pruebas de visión, audición y escoliosis según lo exige la ley.\n\nEl Superintendente o su designado se asegurará de que el personal empleado para examinar a los estudiantes ejerza el debido cuidado con cada estudiante y de que los resultados de los exámenes se mantengan de manera confidencial. Los registros relacionados con estos exámenes estarán disponibles únicamente de conformidad con la ley.\n\nLos informes a la Mesa Directiva sobre el número de estudiantes en quienes se detectaron problemas físicos y los esfuerzos realizados para corregirlos no deberán revelar de ninguna manera la identidad de los estudiantes.",
+  "contentTextEs": "Personal certificado\n\nLa Mesa Directiva reconoce que los exámenes de salud periódicos de los estudiantes pueden llevar a la detección y el tratamiento tempranos de afecciones que repercuten en el aprendizaje. Los exámenes de salud también pueden ayudar a determinar si son necesarias adaptaciones especiales del programa escolar.\n\nEl Superintendente o la persona designada deberá verificar que los estudiantes hayan cumplido con los requisitos legales de un examen de salud integral, una evaluación de salud bucal y las vacunas al ingresar a la escuela. Además, el distrito deberá realizar pruebas de la vista, la audición y la escoliosis según lo exige la ley.\n\nDespués de sufrir una lesión o una enfermedad grave, se le puede exigir a un estudiante que se someta a un examen médico antes de continuar participando como porrista, líder de canto o atleta en deportes competitivos organizados. Este requisito no se aplica a quienes participan en actividades ocasionales de días de juegos o días de actividades al aire libre.\n\nEl Superintendente o la persona designada deberá asegurarse de que el personal contratado para examinar a los estudiantes tenga el debido cuidado con cada estudiante y de que los resultados de los exámenes se mantengan confidenciales. Los expedientes relacionados con estos exámenes se deberán conservar y divulgar únicamente de acuerdo con la ley.",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:18:33.044Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:54:37.592Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/5141.3-BP.json",
-    "sourceHash": "4f07609f934c961634fa45b7026baed6569d65fc60009cf8aa98c49b9e7aaba3",
+    "sourceHash": "9665d6ec18d54f2d35d9dcb19c03ff26aa5c96f33680e15b105f344e1d6fe098",
+    "cacheFingerprint": "sha256:a3b35ad82d41573aebe9e2b15c906068c20c4de48665dd94c1328060a99d3fca",
+    "llmInvocationIds": [
+      "policy-body-5141.3-bp-chunk-1-d1b63133d6678a9f"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-5141.3-bp-chunk-1-d1b63133d6678a9f",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:6493ebadf85aa2875eafcf520805c5dd6a7d83c4a8806be8a8df5df610f48f41"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.5141.3-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:9665d6ec18d54f2d35d9dcb19c03ff26aa5c96f33680e15b105f344e1d6fe098"
+          },
+          {
+            "datasetId": "rcsd.board-policy.5141.3-bp.translation-chunk-1",
+            "hash": "sha256:9665d6ec18d54f2d35d9dcb19c03ff26aa5c96f33680e15b105f344e1d6fe098"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:54:32.976Z",
+            "completedAt": "2026-12-24T13:54:37.591Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:6493ebadf85aa2875eafcf520805c5dd6a7d83c4a8806be8a8df5df610f48f41"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:8bed4ed74a57ab027e7fddaa67ae4c486d3145e6c0538b979062943c1f5c61c0",
+            "usage": {
+              "inputTokens": 931,
+              "outputTokens": 640
+            },
+            "estimatedCost": {
+              "amount": 0.008262,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:8bed4ed74a57ab027e7fddaa67ae4c486d3145e6c0538b979062943c1f5c61c0",
+        "cacheFingerprint": "sha256:d1b63133d6678a9f4d75285ce2fabacc3c0dc341fab83660e688d3ad81de4bae"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

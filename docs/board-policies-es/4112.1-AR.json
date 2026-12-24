@@ -1,14 +1,124 @@
 {
   "code": "4112.1",
   "type": "AR",
-  "titleEs": "Contratos",
-  "contentTextEs": "Al ser contratados por primera vez, los empleados certificados recibirán una declaración escrita de su estado de empleo y salario. En el caso de los empleados temporales, esta declaración deberá indicar claramente la naturaleza temporal del empleo y el período de tiempo por el cual la persona está siendo contratada. (Education Code 44916)",
+  "titleEs": "Contratos de empleo",
+  "contentTextEs": "Personal certificado\n\nAl ser contratados inicialmente, los empleados certificados recibirán una declaración por escrito de su situación laboral y su salario. En el caso de los empleados temporales, esta declaración indicará claramente el carácter temporal del empleo y el período por el cual se contrata a la persona. (Education Code 44916)",
   "_metadata": {
-    "model": "claude-sonnet-4-6",
-    "generatedAt": "2026-06-10T17:04:38.753Z",
-    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 30KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:48:46.326Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
     "sourceFile": "data/board-policies/4112.1-AR.json",
-    "sourceHash": "e232a2c77f4269b0c5ed6b02cb9bdbad9baada19daf78a0e784d10053fddf9da",
+    "sourceHash": "38b41615cae34331e14277075df97f8a6e15f182a15f622d69c696ac24bc61c4",
+    "cacheFingerprint": "sha256:ed93f2385211b01bf058692591f9cc40f1514e3de90f80413bebc77c6ec50263",
+    "llmInvocationIds": [
+      "policy-body-4112.1-ar-chunk-1-e2e5660ccbb042f8"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4112.1-ar-chunk-1-e2e5660ccbb042f8",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:165a74a77b32cdf95f64db4a80876e73b1c51de0677b25f23dac58916b4678bb"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4112.1-ar",
+            "pointer": "/contentText",
+            "hash": "sha256:38b41615cae34331e14277075df97f8a6e15f182a15f622d69c696ac24bc61c4"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4112.1-ar.translation-chunk-1",
+            "hash": "sha256:38b41615cae34331e14277075df97f8a6e15f182a15f622d69c696ac24bc61c4"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:48:45.013Z",
+            "completedAt": "2026-12-24T13:48:46.326Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:165a74a77b32cdf95f64db4a80876e73b1c51de0677b25f23dac58916b4678bb"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:3967835b9accdf5061fbb29e7f9a371b5d53072612f2d00ce4f9694f00557789",
+            "usage": {
+              "inputTokens": 702,
+              "outputTokens": 113
+            },
+            "estimatedCost": {
+              "amount": 0.002534,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:3967835b9accdf5061fbb29e7f9a371b5d53072612f2d00ce4f9694f00557789",
+        "cacheFingerprint": "sha256:e2e5660ccbb042f8516e32920ef7e2684c0115637e1af29ac894dd09bddb4c94"
+      }
+    ],
     "note": "Machine translation. The English Simbli version is authoritative."
   }
 }

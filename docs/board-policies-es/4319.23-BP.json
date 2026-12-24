@@ -1,0 +1,124 @@
+{
+  "code": "4319.23",
+  "type": "BP",
+  "titleEs": "Divulgación no autorizada de información confidencial/privilegiada",
+  "contentTextEs": "Empleados administrativos y de supervisión\n\nLa Mesa Directiva reconoce la importancia de mantener la confidencialidad de la información confidencial. El personal deberá mantener la confidencialidad de la información que obtenga en el desempeño de su empleo. La información confidencial/privilegiada se divulgará únicamente en la medida en que lo autorice la ley.\n\nDivulgación de información de sesiones cerradas\n\nUn empleado no deberá divulgar información confidencial obtenida por haber estado presente durante una sesión cerrada a una persona que no tenga derecho a recibir dicha información, a menos que la Mesa Directiva autorice la divulgación de esa información. (Government Code 54963)\n\nInformación confidencial significa una comunicación hecha en una sesión cerrada que está específicamente relacionada con el fundamento por el cual la Mesa Directiva puede reunirse legalmente en sesión cerrada. (Government Code 54963)\n\nUn empleado que deliberadamente divulgue información confidencial obtenida durante una sesión cerrada puede estar sujeto a medidas disciplinarias si ha recibido capacitación o aviso sobre los requisitos de esta política. (Government Code 54963)\n\nEl Superintendente o la persona designada deberá proporcionar una copia de esta política a todos los empleados que asistan a sesiones cerradas. Los empleados nuevos que puedan asistir a sesiones cerradas también deberán recibir una copia de esta política.\n\nEl distrito no tomará medidas disciplinarias contra ningún empleado por divulgar información confidencial obtenida en una sesión cerrada, ni se considerará la divulgación una violación de la ley o de la política de la Mesa Directiva, cuando el empleado esté: (Government Code 54963)\n\n- Haciendo una consulta o presentando una queja de manera confidencial ante un fiscal de distrito o un gran jurado sobre lo que percibe como una violación de la ley, incluyendo la divulgación de los hechos necesarios para establecer la ilegalidad o posible ilegalidad de una acción de la Mesa Directiva que haya sido objeto de deliberación durante una sesión cerrada\n\n- Expresando una opinión sobre lo apropiado o la legalidad de una acción de la Mesa Directiva en sesión cerrada, incluyendo la divulgación de la naturaleza y el alcance de la acción ilegal o potencialmente ilegal\n\n- Divulgando información que no es confidencial\n\nOtras divulgaciones\n\nUn empleado que deliberadamente divulgue información confidencial/privilegiada sobre el distrito, los estudiantes o el personal estará sujeto a medidas disciplinarias.\n\nNingún empleado deberá divulgar información confidencial obtenida en el desempeño de sus funciones oficiales. La información confidencial incluye información que no es un registro público sujeto a divulgación conforme a la Public Records Act, información que por ley no puede divulgarse o información que puede tener un efecto financiero sustancial en el empleado.\n\nCualquier acción de un empleado que, por inadvertencia o descuido, resulte en la divulgación de información confidencial/privilegiada deberá quedar registrada, y el registro se incluirá en el expediente personal del empleado. Dependiendo de las circunstancias, el Superintendente o la persona designada puede negarle al empleado el acceso en lo sucesivo a cualquier información privilegiada y deberá tomar todas las medidas necesarias para evitar cualquier otra divulgación no autorizada de dicha información.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:53:03.292Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4319.23-BP.json",
+    "sourceHash": "9eb7d51b5e8ac176b048863b0e4384ea090eeb8eabff475a06495b7c71b93bba",
+    "cacheFingerprint": "sha256:dce284734ea4ad9194f547f13bba930d2f562abc26c94551941ee3ddf4c83219",
+    "llmInvocationIds": [
+      "policy-body-4319.23-bp-chunk-1-77bc1b579124ef21"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4319.23-bp-chunk-1-77bc1b579124ef21",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:5b260ae196cf01d497e5495a145a591416b9ae77efd073c1b90e80b0d5f32f7a"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4319.23-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:9eb7d51b5e8ac176b048863b0e4384ea090eeb8eabff475a06495b7c71b93bba"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4319.23-bp.translation-chunk-1",
+            "hash": "sha256:9eb7d51b5e8ac176b048863b0e4384ea090eeb8eabff475a06495b7c71b93bba"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:52:56.613Z",
+            "completedAt": "2026-12-24T13:53:03.292Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:5b260ae196cf01d497e5495a145a591416b9ae77efd073c1b90e80b0d5f32f7a"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:cffcb390df8ea655c82f50eedc01898086e0985cb13ce466c53621d6a0bdf08d",
+            "usage": {
+              "inputTokens": 1444,
+              "outputTokens": 1235
+            },
+            "estimatedCost": {
+              "amount": 0.015238,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:cffcb390df8ea655c82f50eedc01898086e0985cb13ce466c53621d6a0bdf08d",
+        "cacheFingerprint": "sha256:77bc1b579124ef21ba0782fb95d4dee158b19b0f84a4173078a13e2d9caf165f"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}

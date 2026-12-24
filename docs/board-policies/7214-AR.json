@@ -1,7 +1,7 @@
 {
   "_metadata": {
     "source": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36030397&revid=qErBslshs6JXplusqVva6tvU2plusVQ==",
-    "scrapedAt": "2026-05-24T20:11:49.868Z",
+    "scrapedAt": "2026-12-24T10:49:31.087Z",
     "method": "Playwright + Simbli ViewPolicy API scraper"
   },
   "code": "7214",
@@ -59,24 +59,24 @@
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=7054."
         },
         {
-          "code": "Elec. Code 1090-1099",
-          "description": "Prohibitions applicable to specified officers",
-          "url": ""
-        },
-        {
-          "code": "Elec. Code 1125-1129",
-          "description": "Incompatible activities",
-          "url": ""
-        },
-        {
           "code": "Elec. Code 13119",
           "description": "Forms of Ballots; ballot order",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=13119."
         },
         {
+          "code": "Elec. Code 15307",
+          "description": "Timeline to count ballots and release ballot count",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=15307&lawCode=ELEC"
+        },
+        {
           "code": "Elec. Code 15372",
           "description": "Elections official certificate",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=15372."
+        },
+        {
+          "code": "Elec. Code 15400",
+          "description": "Announcement of election results",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=15400.&lawCode=ELEC"
         },
         {
           "code": "Elec. Code 324",
@@ -109,29 +109,39 @@
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=357."
         },
         {
-          "code": "Elec. Code 53506-53509.5",
-          "description": "General obligation bonds",
-          "url": ""
-        },
-        {
-          "code": "Elec. Code 53580-53595.5",
-          "description": "Bonds",
-          "url": ""
-        },
-        {
-          "code": "Elec. Code 54952",
-          "description": "Definition of legislative body; Brown Act",
-          "url": ""
-        },
-        {
           "code": "Elec. Code 9160-9170",
           "description": "Ballot label; support and opposition listings",
-          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=9170."
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?division=9.&chapter=2.&lawCode=ELEC&article=3."
         },
         {
           "code": "Elec. Code 9400-9405",
           "description": "Bond issues",
           "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=ELEC&division=9.&title=&part=&chapter=5.&article="
+        },
+        {
+          "code": "Gov. Code 1090-1099",
+          "description": "Prohibitions applicable to specified officers",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=GOV&division=4.&title=1.&part=&chapter=1.&article=4."
+        },
+        {
+          "code": "Gov. Code 1125-1129",
+          "description": "Incompatible activities",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=GOV&division=4.&title=1.&part=&chapter=1.&article=4.7."
+        },
+        {
+          "code": "Gov. Code 53506-53509.5",
+          "description": "General obligation bonds",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=GOV&division=2.&title=5.&part=1.&chapter=3.&article=4.5."
+        },
+        {
+          "code": "Gov. Code 53580-53595.55",
+          "description": "Bonds",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=GOV&division=&title=5.&part=&chapter=&article=&nodetreepath=6"
+        },
+        {
+          "code": "Gov. Code 54952",
+          "description": "Definition of legislative body; Brown Act",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=54952.&lawCode=GOV"
         },
         {
           "code": "Gov. Code 6500-6539.9",
@@ -177,6 +187,11 @@
           "code": "Attorney General Opinion",
           "description": "99 Ops.Cal.Atty.Gen. 18 (2016)",
           "url": "https://oag.ca.gov/opinions"
+        },
+        {
+          "code": "Court Decision",
+          "description": "Foothill-De Anza Community College Dist. v. Emerich (2007) 158 Cal.App.4th 11",
+          "url": "https://advance.lexis.com/container?config=014DJAAzMGJkMTZjMi03MDVlLTQ5MWQtOTUyYi01Y2YyYjBjN2IzZmUKAFBvZENhdGFsb2dd3XfL66WtUcULK93oXtRU&crid=6e3419d5-53e9-4ab0-899b-c7ba86208de6&prid=155f58ed-87f6-41ad-9df1-4ec56eab5725"
         },
         {
           "code": "Court Decision",
@@ -380,6 +395,11 @@
     {
       "code": "3470",
       "title": "Debt Issuance And Management",
+      "type": "AR"
+    },
+    {
+      "code": "3471",
+      "title": "Parcel Taxes",
       "type": "AR"
     },
     {

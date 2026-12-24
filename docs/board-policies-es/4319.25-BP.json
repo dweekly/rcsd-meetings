@@ -1,0 +1,124 @@
+{
+  "code": "4319.25",
+  "type": "BP",
+  "titleEs": "Actividades políticas de los empleados",
+  "contentTextEs": "Empleados administrativos y de supervisión\n\nLa Mesa Directiva reconoce la importancia de la actividad política, el voto y la participación cívica, y respeta el derecho de los empleados del distrito a participar en conversaciones y actividades políticas a título personal, en su propio tiempo y por su propia cuenta. Al participar en dichas actividades, los empleados deberán dejar claro que actúan en nombre propio y no como representantes del distrito.\n\nLos empleados del distrito, como miembros de la comunidad, pueden usar las instalaciones escolares para reuniones, incluidas actividades políticas, según lo permitan la Civic Center Act y la política del distrito.\n\nLos empleados deberán abstenerse de realizar las actividades políticas prohibidas que se identifican en la ley, las políticas de la Mesa Directiva y los reglamentos administrativos. Los empleados que participen en estas actividades estarán sujetos a medidas disciplinarias y/o sanciones penales.",
+  "_metadata": {
+    "model": "claude-sonnet-5-6",
+    "generatedAt": "2026-12-24T13:53:04.858Z",
+    "method": "AI translation of contentText via the Claude API (scripts/translate-policy-bodies.mjs); one policy per request, bodies over 20KB split at paragraph boundaries into chunks and reassembled; validated for length, paragraph structure, and meta-commentary",
+    "sourceFile": "data/board-policies/4319.25-BP.json",
+    "sourceHash": "aef3cdbd47e2fc23182ab93e5bc49ba8d7905f1f7dbfda8a63a6e2f82e4ba2e2",
+    "cacheFingerprint": "sha256:c7595c3c642528cd0744acb2684df0aa17c72529c15b937505b1a8dee7c72178",
+    "llmInvocationIds": [
+      "policy-body-4319.25-bp-chunk-1-74d4ddca36cafcf6"
+    ],
+    "llmInvocations": [
+      {
+        "schemaVersion": "1.0.0",
+        "invocationId": "policy-body-4319.25-bp-chunk-1-74d4ddca36cafcf6",
+        "purpose": "translation",
+        "provider": "anthropic",
+        "model": {
+          "requested": "claude-sonnet-5-6",
+          "resolved": null
+        },
+        "endpoint": {
+          "api": "messages",
+          "revision": "2023-06-01"
+        },
+        "client": {
+          "name": "@anthropic-ai/sdk",
+          "version": "0.104.1"
+        },
+        "parameters": {
+          "sent": {
+            "max_tokens": 32000,
+            "stream": true,
+            "output_config": {
+              "effort": "low"
+            }
+          },
+          "providerDefaults": "unknown",
+          "unsupported": [
+            "seed"
+          ]
+        },
+        "prompts": {
+          "systemTemplateId": "policy-body-translation-system-v1",
+          "systemTemplateHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "renderedSystemHash": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+          "userTemplateId": "policy-body-translation-user-v1",
+          "userTemplateHash": "sha256:a5a1f9f22b0f12af72806f687eebe529175d2a5df5c5fbafb4b2c2850047fa53",
+          "renderedUserHash": "sha256:d6655992fc2ad46d855907d629b857dd12197104315e50a2c8a0062b80fe4fe4"
+        },
+        "outputContract": {
+          "schemaId": "policy-body-translation-text-v1",
+          "schemaHash": "sha256:8343f4396b7fa798bf16d27fbe8762262e7c5f964111d3fee277cc82aab7d71b",
+          "toolSchemas": []
+        },
+        "inputs": [
+          {
+            "datasetId": "rcsd.board-policy.4319.25-bp",
+            "pointer": "/contentText",
+            "hash": "sha256:aef3cdbd47e2fc23182ab93e5bc49ba8d7905f1f7dbfda8a63a6e2f82e4ba2e2"
+          },
+          {
+            "datasetId": "rcsd.board-policy.4319.25-bp.translation-chunk-1",
+            "hash": "sha256:aef3cdbd47e2fc23182ab93e5bc49ba8d7905f1f7dbfda8a63a6e2f82e4ba2e2"
+          }
+        ],
+        "localization": {
+          "sourceLocale": "en-US",
+          "targetLocale": "es-MX",
+          "glossaryHash": null
+        },
+        "safety": {
+          "settings": {},
+          "providerDefaults": "unknown"
+        },
+        "processing": {
+          "maximumChunkCharacters": 20000,
+          "chunkBoundary": "blank-line-v1",
+          "reassembly": "restore-held-paragraph-separators-v1",
+          "retryLimit": 2,
+          "retryStrategy": "whole-policy"
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "startedAt": "2026-12-24T13:53:02.404Z",
+            "completedAt": "2026-12-24T13:53:04.858Z",
+            "model": {
+              "requested": "claude-sonnet-5-6",
+              "resolved": null
+            },
+            "promptHashes": {
+              "system": "sha256:39c77cd4591822187f91355b36af7a1179c625814ac90f0c058cd3adb7569b94",
+              "user": "sha256:d6655992fc2ad46d855907d629b857dd12197104315e50a2c8a0062b80fe4fe4"
+            },
+            "outcome": "succeeded",
+            "validation": {
+              "status": "passed",
+              "errors": []
+            },
+            "finishReason": "end_turn",
+            "responseHash": "sha256:28f49b76f1a6cecdc42667025be258944b449517e713964a097217b8399e0442",
+            "usage": {
+              "inputTokens": 842,
+              "outputTokens": 335
+            },
+            "estimatedCost": {
+              "amount": 0.005034,
+              "currency": "USD"
+            }
+          }
+        ],
+        "effectiveAttempt": 1,
+        "outputHash": "sha256:28f49b76f1a6cecdc42667025be258944b449517e713964a097217b8399e0442",
+        "cacheFingerprint": "sha256:74d4ddca36cafcf69575a09cc30a476f23d11512334fb9b958e08081911bc890"
+      }
+    ],
+    "note": "Machine translation. The English Simbli version is authoritative."
+  }
+}
