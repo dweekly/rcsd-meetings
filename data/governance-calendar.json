@@ -1,13 +1,13 @@
 {
-  "_source": "2026–27 Schedule of Agenda Items (last updated 11/05/2026), board-packet attachment for the 2026-11-18 meeting",
-  "_sourceUrl": "https://data.rcsd.info/board-packets/2026-11-18/26-27-Schedule-of-Board-Agenda-Items.pdf",
-  "_sourceFile": "artifacts/board-packets/2026-11-18/26-27-Schedule-of-Board-Agenda-Items.pdf",
-  "_sourceSha256": "4d90bd371e5fa35f0873b707f1f42859952f557197c1183f779247e0a90238ba",
-  "_sourceLastUpdate": "11/05/2026",
-  "_retrieved": "2026-11-15",
-  "_generated": "2026-11-15",
-  "_method": "scripts/extract-governance-calendar.py — PyMuPDF span colours and horizontal rules; rows struck through in the Schedule are deletions and are excluded, rows in red are additions and are kept. The `en`/`es` summaries are built from the topic column only. Within `items`, `administrator` and `duration` are approximate: PyMuPDF sometimes emits one span across both cells, and such a span is assigned whole to the column it overlaps most, so a duration can appear appended to the administrator (9 of the rows in this extraction). `department` is a cell the Schedule merges across consecutive rows, so it is attached to whichever row its label is vertically centred on and is absent from the others in the group.",
-  "_droppedStruckRows": 0,
+  "_source": "2026–27 Schedule of Agenda Items (last updated 12/10/2026), board-packet attachment for the 2026-12-16 meeting",
+  "_sourceUrl": "https://data.rcsd.info/board-packets/2026-12-16/26-27-Schedule-of-Board-Agenda-Items.pdf",
+  "_sourceFile": "artifacts/board-packets/2026-12-16/26-27-Schedule-of-Board-Agenda-Items.pdf",
+  "_sourceSha256": "d09be60bf3c34319fe108b67120a4cd80143d492f9288a9eed27bf6c95ddec32",
+  "_sourceLastUpdate": "12/10/2026",
+  "_retrieved": "2026-12-12",
+  "_generated": "2026-12-24",
+  "_method": "scripts/extract-governance-calendar.py — PyMuPDF span colours and horizontal rules; rows struck through in the Schedule are deletions and are excluded, rows in red are additions and are kept. The `en`/`es` summaries are built from the topic column only. PyMuPDF sometimes emits one span across the administrator and duration cells; a duration at the end of such a span is moved to `duration`. `department` is a cell the Schedule merges across consecutive rows, so it is attached to whichever row its label is vertically centred on and is absent from the others in the group.",
+  "_droppedStruckRows": 1,
   "provisionalTopics": {
     "2026-07-16": {
       "en": "Board Retreat",
@@ -33,7 +33,8 @@
         {
           "department": "Superintendent",
           "topic": "Quarterly Williams Report (Q4, 2025/26 SY)",
-          "administrator": "Christian Rubalcaba N/A"
+          "administrator": "Christian Rubalcaba",
+          "duration": "N/A"
         },
         {
           "department": "Business/ Finance",
@@ -224,19 +225,13 @@
       "es": "CAASPP o CA Dashboard; Actualización de Comunicaciones"
     },
     "2026-11-18": {
-      "en": "Community School Report (Community School, Expanded Learning Program, & Mental Health Program); School and Committee Assignments for Trustees (Discussion); Connect – 25/26 Unaudited Actuals & Review Letter; Rocketship – 25/26 Unaudited Actuals & Review Letter; KIPP – 25/26 Unaudited Actuals & Review Letter; Review of Superintendent's Listening and Learning Sessions; Review and Approval of Technology in the Classroom Committee; Review and Approval of Enrollment & Capacity Community Engagement Process; Discussion and Approval of the CSBA Delegate Assembly Nominations for Region 5B",
+      "en": "Community School Report (Community School, Expanded Learning Program, & Mental Health Program); Connect – 25/26 Unaudited Actuals & Review Letter; Rocketship – 25/26 Unaudited Actuals & Review Letter; KIPP – 25/26 Unaudited Actuals & Review Letter; Review of Superintendent's Listening and Learning Sessions; Review and Approval of Technology in the Classroom Committee; Review and Approval of Enrollment & Capacity Community Engagement Process; Discussion and Approval of the CSBA Delegate Assembly Nominations for Region 5B; Resolution Authorizing Submission of the California State Preschool Program (CSPP) Continued Funding Application for Fiscal Year 2027-28",
       "items": [
         {
           "department": "Education Services",
           "topic": "Community School Report (Community School, Expanded Learning Program, & Mental Health Program)",
           "administrator": "Liz Calderon-Garcia, Enrique Calderon, & Ana Paula Garay",
           "duration": "20 min"
-        },
-        {
-          "department": "Governance",
-          "topic": "School and Committee Assignments for Trustees (Discussion)",
-          "administrator": "Board President",
-          "duration": "15 min"
         },
         {
           "topic": "Connect – 25/26 Unaudited Actuals & Review Letter",
@@ -259,31 +254,49 @@
         },
         {
           "topic": "Review of Superintendent's Listening and Learning Sessions",
-          "administrator": "Christian Rubalcaba 20 min",
+          "administrator": "Christian Rubalcaba",
+          "duration": "20 min",
           "note": "Discussion"
         },
         {
           "topic": "Review and Approval of Technology in the Classroom Committee",
-          "administrator": "Christian Rubalcaba 20 min",
-          "note": "Discussion"
+          "administrator": "Christian Rubalcaba",
+          "duration": "20 min",
+          "note": "Action"
         },
         {
           "department": "Superintendent",
           "topic": "Review and Approval of Enrollment & Capacity Community Engagement Process",
-          "administrator": "Christian Rubalcaba 20 min",
+          "administrator": "Christian Rubalcaba",
+          "duration": "20 min",
           "note": "Discussion"
         },
         {
           "topic": "Discussion and Approval of the CSBA Delegate Assembly Nominations for Region 5B",
-          "administrator": "Christian Rubalcaba 15 min",
+          "administrator": "Christian Rubalcaba",
+          "duration": "15 min",
           "note": "Action"
+        },
+        {
+          "department": "Child Development Center",
+          "topic": "Resolution Authorizing Submission of the California State Preschool Program (CSPP) Continued Funding Application for Fiscal Year 2027-28",
+          "administrator": "Jennifer Pare",
+          "duration": "5 min",
+          "note": "Action (annual routine item)"
         }
       ],
-      "es": "Reporte de la Community School (Community School, Expanded Learning Program, y Mental Health Program); Asignaciones de Escuelas y Comités para los Trustees (Discusión); Connect – Actuals sin Auditar del 25/26 y Carta de Revisión; Rocketship – Actuals sin Auditar del 25/26 y Carta de Revisión; KIPP – Actuals sin Auditar del 25/26 y Carta de Revisión; Revisión de las Sesiones de Escuchar y Aprender del Superintendente; Revisión y Aprobación del Comité de Tecnología en el Salón; Revisión y Aprobación del Proceso de Participación Comunitaria sobre Inscripción y Capacidad; Discusión y Aprobación de las Nominaciones a la Asamblea de Delegados de CSBA para la Región 5B"
+      "es": "Reporte de la Community School (Community School, Expanded Learning Program, y Mental Health Program); Connect – Actuals sin Auditar del 25/26 y Carta de Revisión; Rocketship – Actuals sin Auditar del 25/26 y Carta de Revisión; KIPP – Actuals sin Auditar del 25/26 y Carta de Revisión; Revisión de las Sesiones de Escuchar y Aprender del Superintendente; Revisión y Aprobación del Comité de Tecnología en el Salón; Revisión y Aprobación del Proceso de Participación Comunitaria sobre Inscripción y Capacidad; Discusión y Aprobación de las Nominaciones a la Asamblea de Delegados de CSBA para la Región 5B; Resolución que Autoriza Enviar la Solicitud de Financiamiento Continuo del Programa Preescolar Estatal de California (CSPP) para el Año Fiscal 2027-28"
     },
     "2026-12-09": {
       "en": "2025-26 Bond Committee Report; Library Board Presentation",
       "items": [
+        {
+          "department": "Special Education",
+          "topic": "Closed Session",
+          "administrator": "Tina Mercer",
+          "duration": "N/A",
+          "note": "Time: 6:00 - 6:40 PM"
+        },
         {
           "department": "Business/ Finance",
           "topic": "2025-26 Bond Committee Report",
@@ -293,17 +306,17 @@
         {
           "department": "Superintendent",
           "topic": "Library Board Presentation",
-          "administrator": "Christian Rubalcaba 10 min",
+          "administrator": "Christian Rubalcaba",
+          "duration": "10 min",
           "note": "Information"
         }
       ],
       "es": "Reporte del Comité del Bono 2025-26; Presentación al Board sobre las Bibliotecas"
     },
     "2026-12-16": {
-      "en": "Annual Developer Fee Report - FY ending 6/30/2026; 2026/27 First Interim Budget Report (Action); Annual Board Reorganization; Personnel Report",
+      "en": "Annual Developer Fee Report - FY ending 6/30/2026; 2026/27 First Interim Budget Report (Action); KIPP Charter School Renewal Petition; Annual Board Reorganization; School and Committee Assignments for Trustees; Personnel Report",
       "items": [
         {
-          "department": "Business/ Finance",
           "topic": "Annual Developer Fee Report - FY ending 6/30/2026",
           "administrator": "Rick Edson",
           "duration": "N/A",
@@ -317,10 +330,22 @@
           "note": "Action"
         },
         {
+          "topic": "KIPP Charter School Renewal Petition",
+          "administrator": "Rick Edson",
+          "duration": "15 min"
+        },
+        {
           "department": "Governance",
           "topic": "Annual Board Reorganization",
-          "administrator": "Christian Rubalcaba",
+          "administrator": "Board President",
           "duration": "15 min"
+        },
+        {
+          "department": "Superintendent",
+          "topic": "School and Committee Assignments for Trustees",
+          "administrator": "Christian Rubalcaba",
+          "duration": "N/A",
+          "note": "Information Only"
         },
         {
           "department": "Human Resource",
@@ -329,24 +354,19 @@
           "duration": "N/A"
         }
       ],
-      "es": "Reporte Anual de Developer Fees - Año Fiscal terminando 6/30/2026; Reporte del Primer Interim Budget 2026/27 (Acción); Reorganización Anual del Board; Reporte de Personnel"
+      "es": "Reporte Anual de Developer Fees - Año Fiscal terminando 6/30/2026; Reporte del Primer Interim Budget 2026/27 (Acción); Petición de Renovación de la Escuela Charter KIPP; Reorganización Anual del Board; Asignaciones de Escuelas y Comités para los Miembros de la Mesa Directiva; Reporte de Personal"
     },
     "2027-01-13": {
-      "en": "Quarterly Williams Report (Q2, 2026/27); School and Committee Assignments for Trustees (Action)",
+      "en": "Quarterly Williams Report (Q2, 2026/27)",
       "items": [
         {
           "department": "Superintendent",
           "topic": "Quarterly Williams Report (Q2, 2026/27)",
-          "administrator": "Christian Rubalcaba  N/A"
-        },
-        {
-          "department": "Governance",
-          "topic": "School and Committee Assignments for Trustees (Action)",
-          "administrator": "Board President",
+          "administrator": "Christian Rubalcaba",
           "duration": "N/A"
         }
       ],
-      "es": "Reporte Trimestral Williams (Q2, 2026/27); Asignaciones Escolares y de Comités para los Miembros de la Mesa (Acción)"
+      "es": "Reporte Trimestral Williams (Q2, 2026/27)"
     },
     "2027-01-20": {
       "en": "Declaration of Need",
@@ -371,21 +391,18 @@
           "duration": "35 min"
         },
         {
-          "department": "Business/ Finance",
           "topic": "Connect – 26/27 First Interim & Review Letter",
           "administrator": "Rick Edson",
           "duration": "N/A",
           "note": "Information Only"
         },
         {
-          "department": "Business/ Finance",
           "topic": "Rocketship – 26/27 First Interim & Review Letter",
           "administrator": "Rick Edson",
           "duration": "N/A",
           "note": "Information Only"
         },
         {
-          "department": "Business/ Finance",
           "topic": "KIPP – 26/27 First Interim & Review Letter",
           "administrator": "Rick Edson",
           "duration": "N/A",
@@ -399,21 +416,18 @@
           "note": "Information Only"
         },
         {
-          "department": "Business/ Finance",
           "topic": "Rocketship – 25/26 Audit Report & Review Letter",
           "administrator": "Rick Edson",
           "duration": "N/A",
           "note": "Information Only"
         },
         {
-          "department": "Business/ Finance",
           "topic": "KIPP – 25/26 Audit Report & Review Letter",
           "administrator": "Rick Edson",
           "duration": "N/A",
           "note": "Information Only"
         },
         {
-          "department": "Business/ Finance",
           "topic": "2025/26 RCSD Financial Audit Report",
           "administrator": "Rick Edson/​ Eide Bailly",
           "duration": "15 min",
@@ -461,7 +475,7 @@
       "es": "Reporte de Medio Año del LCAP; Boleta de la Asamblea de Delegados de CSBA; Reporte de Personal; No Reelección, Liberación Temporal, Liberación PKS y Reasignación de Empleados Clasificados/Certificados"
     },
     "2027-03-10": {
-      "en": "3 School Site Presentation(s) & 3 SPSA approval; Multitudes; Non-Reelect, Temp Release, PKS Release & Reassignment of; Classified/Certificated Employees (Tentative); 2026/27 Second Interim Budget Report (Action)",
+      "en": "3 School Site Presentation(s) & 3 SPSA approval; Multitudes; Non-Reelect, Temp Release, PKS Release & Reassignment of Classified/Certificated Employees (Tentative); 2026/27 Second Interim Budget Report (Action)",
       "items": [
         {
           "department": "Education Services",
@@ -479,13 +493,10 @@
         },
         {
           "department": "Human Resource",
-          "topic": "Non-Reelect, Temp Release, PKS Release & Reassignment of",
+          "topic": "Non-Reelect, Temp Release, PKS Release & Reassignment of Classified/Certificated Employees (Tentative)",
           "administrator": "Wendy Kelly/ Patricia Perez",
           "duration": "5 min",
           "note": "Must be approved as an action item"
-        },
-        {
-          "topic": "Classified/Certificated Employees (Tentative)"
         },
         {
           "department": "Business/ Finance",
@@ -495,7 +506,7 @@
           "note": "Action"
         }
       ],
-      "es": "3 Presentaciones de Planteles Escolares y 3 aprobaciones de SPSA; Multitudes; No Re-Elección, Liberación Temporal, Liberación de PKS y Reasignación de; Empleados Clasificados/Certificados (Tentativo); Reporte del Segundo Interim Budget 2026/27 (Acción)"
+      "es": "3 Presentaciones de Escuelas y Aprobación de 3 SPSA; Multitudes; No Reelección, Liberación Temporal, Liberación PKS y Reasignación de Empleados Clasificados/Certificados (Tentativo); Reporte del Segundo Interim Budget 2026/27 (Acción)"
     },
     "2027-03-24": {
       "en": "3 School Site Presentation(s) & 3 SPSA approval",
@@ -509,6 +520,19 @@
         }
       ],
       "es": "3 Presentaciones de Sitio Escolar y aprobación de 3 SPSA"
+    },
+    "2027-03-31": {
+      "en": "Intentional Technology for Empowered Learning Committee (ITELC) Update and Discussion of Draft Framework",
+      "items": [
+        {
+          "department": "Superintendent",
+          "topic": "Intentional Technology for Empowered Learning Committee (ITELC) Update and Discussion of Draft Framework",
+          "administrator": "Superintendent",
+          "duration": "1 hr 30 min",
+          "note": "Discussion"
+        }
+      ],
+      "es": "Actualización del Comité de Tecnología Intencional para un Aprendizaje Empoderado (ITELC) y Discusión del Borrador del Marco de Trabajo"
     },
     "2027-04-07": {
       "en": "3 School Site Presentation(s) & 3 SPSA approval",
@@ -543,13 +567,15 @@
         {
           "department": "Governance",
           "topic": "2027–28 Board Meeting Calendar",
-          "administrator": "Christian Rubalcaba 15 min",
+          "administrator": "Christian Rubalcaba",
+          "duration": "15 min",
           "note": "Discussion"
         },
         {
           "department": "Superintendent",
           "topic": "Quarterly Williams Report (Q3, 2026/27)",
-          "administrator": "Christian Rubalcaba N/A",
+          "administrator": "Christian Rubalcaba",
+          "duration": "N/A",
           "note": "Information Only"
         },
         {
@@ -728,6 +754,19 @@
       "resolved": "claude-sonnet-5"
     },
     "translated": "2026-11-16",
-    "note": "Machine translation of provisional agenda topics. The English Schedule of Agenda Items is the authoritative source."
+    "note": "Machine translation of provisional agenda topics. The English Schedule of Agenda Items is the authoritative source.",
+    "laterEntries": {
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "translated": "2026-12-24",
+      "dates": [
+        "2026-11-18",
+        "2026-12-16",
+        "2027-01-13",
+        "2027-03-10",
+        "2027-03-31"
+      ],
+      "note": "Translated in a Claude Code session, reusing the existing Spanish for topics already on file."
+    }
   }
 }

@@ -72,18 +72,25 @@ COLUMN_ORDER = ["department", "topic", "administrator", "duration", "note"]
 
 # A heading may carry a qualifier after the date — "September 30, 2026 - Study
 # Session" is one of them, and requiring the line to end at the year dropped that
-# meeting entirely, filing its topics under the meeting before it.
+# meeting entirely, filing its topics under the meeting before it. The 12/10/2026
+# revision writes the same thing with a colon: "March 31, 2027: Board Study Session
+# – 6:00 - 7:30 PM".
 DATE_RE = re.compile(
     r"^(?:(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,\s*)?"
     r"(January|February|March|April|May|June|July|August|September|October|November|December)"
     r"\s+(\d{1,2}),\s*(\d{4})"
-    r"(?:\s*[-–—]\s*(?P<label>.+?))?\s*$"
+    r"(?:\s*[-–—:]\s*(?P<label>.+?))?\s*$"
 )
 
 # The Schedule ends with an undated "Future Agenda Items/Suggestions:" table —
 # ideas trustees have raised that are not scheduled for any meeting. Everything
 # from that heading on belongs to no date.
 END_OF_MEETINGS_RE = re.compile(r"Future Agenda Items\s*/\s*Suggestions", re.I)
+
+# A footnote under the last table: "*All Board Meetings are held in the District
+# Office Board Room unless otherwise noted." It is not a row of that table.
+FOOTNOTE_RE = re.compile(r"\*\s*All Board Meetings\b", re.I)
+
 MONTHS = {m: i for i, m in enumerate(
     "January February March April May June July August September October November December".split(), 1)}
 
@@ -205,6 +212,23 @@ def row_bands(page: pymupdf.Page) -> list[float]:
     return merged
 
 
+# A span PyMuPDF emits across both the Administrator and Presentation Duration
+# cells lands whole in Administrator, leaving the duration empty. Such a row is
+# recognisable by an administrator ending in what the Duration column holds:
+# "N/A", or a figure in minutes or hours ("15 min", "1 hr 30 min").
+MERGED_DURATION_RE = re.compile(
+    r"^(?P<administrator>.*?\S)\s+(?P<duration>N/A|(?:\d+\s*hrs?\s+)?\d+\s*(?:min|hr)s?)\s*$", re.I)
+
+
+def split_merged_duration(row: Row) -> None:
+    """Move a duration that arrived inside the administrator cell to its own field."""
+    if row.duration:
+        return
+    m = MERGED_DURATION_RE.match(row.administrator)
+    if m:
+        row.administrator, row.duration = m.group("administrator"), m.group("duration")
+
+
 def parse(pdf_path: Path) -> tuple[list[Meeting], str | None]:
     doc = pymupdf.open(pdf_path)
     meetings: list[Meeting] = []
@@ -272,7 +296,7 @@ def parse(pdf_path: Path) -> tuple[list[Meeting], str | None]:
                 continue
             if all(s["color"] == 0xFFFFFF for s in spans):   # green column header
                 continue
-            if re.fullmatch(r"p\.\s*\d+", flat):
+            if re.fullmatch(r"p\.\s*\d+", flat) or FOOTNOTE_RE.match(flat):
                 continue
 
             row_top = min(s["bbox"][1] for s in spans)
@@ -300,6 +324,7 @@ def parse(pdf_path: Path) -> tuple[list[Meeting], str | None]:
             if struck_topic:
                 current.dropped.append(flat)
                 continue
+            split_merged_duration(row)
             if not row.is_empty():
                 current.rows.append(row)
 
@@ -323,13 +348,6 @@ def summarise(rows: list[Row]) -> str:
 
 
 PACKET_DATE_RE = re.compile(r"/board-packets/(\d{4}-\d{2}-\d{2})/")
-
-# A span PyMuPDF emits across both the Administrator and Presentation Duration
-# cells lands whole in Administrator, leaving the duration empty. Such a row is
-# recognisable by an administrator ending in what the Duration column holds:
-# "N/A", or a figure in minutes or hours ("15 min", "1 hr").
-MERGED_DURATION_RE = re.compile(r"(?:N/A|\d+\s*(?:min|hr)s?)\s*$", re.I)
-
 
 def iso_date(value: str) -> str:
     try:
@@ -401,10 +419,6 @@ def main() -> int:
             entry["es"] = prior["es"]
         provisional[meeting.iso] = entry
 
-    merged = sum(
-        1 for meeting in meetings for r in meeting.rows
-        if not r.duration and MERGED_DURATION_RE.search(r.administrator)
-    )
     payload = {
         "_source": f"2026–27 Schedule of Agenda Items (last updated {last_update or 'unknown'}), "
                    f"board-packet attachment for the {packet_date} meeting",
@@ -417,11 +431,10 @@ def main() -> int:
         "_method": "scripts/extract-governance-calendar.py — PyMuPDF span colours and "
                    "horizontal rules; rows struck through in the Schedule are deletions and "
                    "are excluded, rows in red are additions and are kept. The `en`/`es` "
-                   "summaries are built from the topic column only. Within `items`, "
-                   "`administrator` and `duration` are approximate: PyMuPDF sometimes emits "
-                   "one span across both cells, and such a span is assigned whole to the "
-                   "column it overlaps most, so a duration can appear appended to the "
-                   f"administrator ({merged} of the rows in this extraction). `department` "
+                   "summaries are built from the topic column only. "
+                   "PyMuPDF sometimes emits one span "
+                   "across the administrator and duration cells; a duration at the end of "
+                   "such a span is moved to `duration`. `department` "
                    "is a cell the Schedule merges across consecutive rows, so it is "
                    "attached to whichever row its label is vertically centred on and is "
                    "absent from the others in the group.",
