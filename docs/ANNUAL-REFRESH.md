@@ -111,7 +111,7 @@ went on naming a retired superintendent for seven weeks.
 | Fact | Copy 1 (rendered) | Copy 2 |
 |---|---|---|
 | Superintendent | `data/trustees.json` → `/district` | `scripts/extract-chapter-markers.mjs` `DISTRICT_STAFF` (LLM speaker attribution) |
-| Board officer rotation | `scripts/extract-chapter-markers.mjs` `OFFICER_ROTATIONS` | `scripts/build-meetings-html.mjs` (~line 714, carries a TODO) |
+| Board officer rotation | `scripts/extract-chapter-markers.mjs` `OFFICER_ROTATIONS` | `scripts/build-meetings-html.mjs` `OFFICER_ROTATIONS` (the roster in the page header comes from `data/trustees.json`) |
 
 The board-officer rotation needs a new entry after **each December board reorganization**,
 in both places. It is not yet probed. The authoritative source for who held which office

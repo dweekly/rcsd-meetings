@@ -68,6 +68,9 @@ if (existsSync(govCalPath)) {
   console.log(`Loaded ${Object.keys(govCalTopics).length} provisional topic entries`);
 }
 
+// Trustees and their current officer roles, for the page header
+const { trustees } = JSON.parse(readFileSync(resolve(ROOT, 'data/trustees.json'), 'utf-8'));
+
 // What recurring topics are, condensed from the district's memos on earlier ones
 const topicBackground = JSON.parse(
   readFileSync(resolve(ROOT, 'data/planned-topic-background.json'), 'utf-8')).topics;
@@ -210,9 +213,6 @@ const LOCALES = {
     statWithTranscript: 'With transcript',
     statWithMinutes: 'With minutes',
     boardOfEd: 'Board of Education',
-    president: 'President',
-    vicePresident: 'Vice President',
-    clerk: 'Clerk',
     disclaimer: 'Not an official District document; independently assembled by',
     disclaimerSuffix: 'May contain errors. Questions?',
     disclaimerContact: 'Contact us',
@@ -314,9 +314,6 @@ Comments in Spanish are welcome — an interpreter is available at every meeting
     statWithTranscript: 'Con transcripci\u00f3n',
     statWithMinutes: 'Con actas',
     boardOfEd: 'Mesa Directiva',
-    president: 'Presidente',
-    vicePresident: 'Vicepresidenta',
-    clerk: 'Secretaria',
     disclaimer: 'No es un documento oficial del Distrito; compilado independientemente por',
     disclaimerSuffix: 'Puede contener errores.',
     disclaimerContact: 'Cont\u00e1ctenos',
@@ -769,6 +766,12 @@ function renderMeeting(m) {
 // by a proper entity/role registry (see ROADMAP: Key Parties Roster).
 const OFFICER_ROTATIONS = [
   {
+    afterDate: '2026-12-16',
+    previous: { president: 'Cecilia I. Márquez', vp: 'Jennifer Ng Kwing King', clerk: 'David Li' },
+    // Verified from the meeting recording (8:19) and the district's Meet the Trustees page.
+    // Minutes were not posted as of 2026-12-24.
+  },
+  {
     afterDate: '2025-12-17',
     previous: { president: 'David Weekly', vp: 'Cecilia I. Márquez', clerk: 'Ng Kwing King' },
     // Verified from meeting summary and transcript
@@ -802,6 +805,23 @@ const OFFICER_ROTATIONS = [
     // Needs verification.
   },
 ];
+
+// Header roster, from data/trustees.json: the three officers in rank order with
+// their titles, then the other trustees by name only (their liaison roles are
+// too long for the header and are shown on /district/).
+function renderBoardRoster() {
+  const rank = ['President', 'Vice President', 'Clerk'];
+  const officers = rank.map((role) => {
+    const t = trustees.find((x) => x.roleEn === role);
+    if (!t) throw new Error(`data/trustees.json names no ${role}`);
+    return t;
+  });
+  const others = trustees.filter((t) => !officers.includes(t));
+  return [
+    ...officers.map((t) => `        <li>${t.name} <span class="roster-role">${L.lang === 'es' ? t.roleEs : t.roleEn}</span></li>`),
+    ...others.map((t) => `        <li>${t.name}</li>`),
+  ].join('\n');
+}
 
 function renderRotationDivider(rotation) {
   const p = rotation.previous;
@@ -2309,11 +2329,7 @@ ${siteNav({ activePage: 'meetings', lang: L.lang, altLangHref: L.altLangHref })}
     <div class="board-roster">
       <div class="board-roster-label"><a href="https://www.rcsdk8.net/our-district/our-board-of-trustees/meet-the-trustees" style="color:rgba(255,255,255,0.62);text-decoration:none" target="_blank" rel="noopener">${L.boardOfEd}</a></div>
       <ul class="board-roster-list">
-        <li>David Weekly <span class="roster-role">${L.president}</span></li>
-        <li>Cecilia I. M&aacute;rquez <span class="roster-role">${L.vicePresident}</span></li>
-        <li>Jennifer Ng Kwing King <span class="roster-role">${L.clerk}</span></li>
-        <li>David Li</li>
-        <li>Mike Wells</li>
+${renderBoardRoster()}
       </ul>
     </div>
   </div>
