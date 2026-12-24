@@ -2063,7 +2063,7 @@ const pageCSS = `
     .meeting-row { gap: 0.8rem; }
     .meeting-date { width: 2.6rem; }
     .meeting-date-day { font-size: 1.2rem; }
-    .meeting-links { margin-left: 0; }
+    .meeting-links { margin-left: 0; flex-wrap: wrap; }
     .meeting-header { flex-direction: column; gap: 0.3rem; }
     .resource-grid { grid-template-columns: 1fr; }
     .thread-filters { gap: 0.4rem; }
