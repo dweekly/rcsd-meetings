@@ -2,80 +2,56 @@
   "date": "2026-05-27",
   "slug": "2026-05-27-regular",
   "itemCount": 85,
-  "transcriptHash": "47852ef915969a2e",
+  "transcriptHash": "28fc7aa70e8d7222",
   "llmResponse": {
     "speakers": {
       "A": {
         "name": "David Weekly",
-        "role": "Board President"
+        "role": "President"
       },
       "B": {
         "name": "John Baker",
         "role": "Superintendent"
       },
       "C": {
-        "name": "Evelyn Sanchez",
-        "role": "Executive Assistant to Superintendent / Board Secretary"
-      },
-      "D": {
         "name": "David Li",
         "role": "Trustee"
       },
+      "D": {
+        "name": "Jennifer Ng Kwing King / Kendall Klein",
+        "role": "Clerk / Math TOSA (varies by context)"
+      },
       "E": {
-        "name": "Anna Herrera",
-        "role": "Assistant Superintendent, Educational Services"
+        "name": "Jennifer Ng Kwing King / Anastasia Samadis / Evelyn Sanchez",
+        "role": "Clerk / Math TOSA / Executive Assistant (varies by context)"
       },
       "F": {
-        "name": "Jennifer Ng Kwing King",
-        "role": "Board Clerk"
+        "name": "Cecilia I. Márquez",
+        "role": "Vice President"
       },
       "G": {
-        "name": "Cecilia I. Márquez",
-        "role": "Board Vice President"
+        "name": "Cecilia I. Márquez / Mike Wells",
+        "role": "Trustee comments (varies by context)"
       },
       "H": {
+        "name": "Interpreter / Anna Herrera",
+        "role": "Spanish interpreter / Assistant Superintendent Ed. Services (varies by context)"
+      },
+      "I": {
         "name": "Mike Wells",
         "role": "Trustee"
       },
-      "I": {
-        "name": "Patricia Perez / Mike Wells",
-        "role": "Trustee (Wells confirmed by context for most utterances; Perez for HR items)"
-      },
       "J": {
-        "name": "Cecilia I. Márquez",
-        "role": "Board Vice President (some utterances reassigned; see note)"
+        "name": "Evelyn Sanchez",
+        "role": "Executive Assistant to Superintendent / Board Secretary"
+      },
+      "K": {
+        "name": "Mike Wells",
+        "role": "Trustee"
       }
     },
-    "agendaChanges": "Sections 1-4 (pre-closed-session items) occurred before the recording begins. The recording opens at Section 5 (Reconvene to Open Session). Section 11 (Bond Program Action Items) had no items and was skipped. Section 13 (Discussion Items) had no items and was skipped. Section 17 (Information), Section 18 (Correspondence), were addressed briefly with no substantive content. Speaker label collisions: label 'I' is used for Mike Wells in most action/discussion contexts and for a board member moving items; label 'J' appears to be Cecilia Márquez in the union comment segment and Jennifer Ng Kwing King in the CBO contract segment — assigned based on context. The math presentation was delivered by Kendall Klein (label F for portions) and Anastasia Samadis (label G for portions), but F and G are also used for board members; the presentation speakers are district TOSAs, not board members, so context disambiguates. For clarity, during the math presentation segment (~478s-2346s), speaker F = Kendall Klein (TOSA) and G = Anastasia Samadis (TOSA), reverting to Jennifer Ng Kwing King and Cecilia Márquez respectively after the presentation ends.",
+    "agendaChanges": "Board reconvened directly to open session (Sections 1-4 closed session occurred off-transcript before 5s mark); transcript begins at reconvening (Section 5). Bond Program Action Items (Section 11) had no items and was skipped. Order otherwise follows posted agenda.",
     "items": [
-      {
-        "itemLabel": "1",
-        "title": "Call to Order",
-        "phases": {
-          "opened": 5,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "Roll Call (pre-closed)",
-        "title": "Roll Call (Open Session)",
-        "phases": {
-          "opened": 5,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
       {
         "itemLabel": "5",
         "title": "Reconvene to Open Session / Roll Call / Report Out on Closed Session",
@@ -94,8 +70,8 @@
         "itemLabel": "6",
         "title": "Welcome / Pledge of Allegiance",
         "phases": {
-          "opened": 53,
-          "presentation": null,
+          "opened": 76,
+          "presentation": 174,
           "publicComment": null,
           "discussion": null,
           "vote": null
@@ -108,7 +84,7 @@
         "itemLabel": "7",
         "title": "Changes to the Agenda",
         "phases": {
-          "opened": 201,
+          "opened": 200,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -122,14 +98,14 @@
         "itemLabel": "8",
         "title": "Approval of the Agenda",
         "phases": {
-          "opened": 201,
+          "opened": 205,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 222,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 221,
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -138,34 +114,20 @@
       },
       {
         "itemLabel": "9",
-        "title": "Public Comment (Items Not on Agenda)",
+        "title": "Public Comment / Labor Association Comments",
         "phases": {
-          "opened": 224,
+          "opened": 223,
           "presentation": null,
-          "publicComment": 224,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9-Labor",
-        "title": "Labor Association Comments",
-        "phases": {
-          "opened": 234,
-          "presentation": null,
-          "publicComment": 234,
+          "publicComment": 223,
           "discussion": null,
           "vote": null
         },
         "publicComments": [
           {
             "name": "Maria Stockton",
-            "startSeconds": 257,
-            "endSeconds": 428,
-            "summary": "CSEA Chapter 5 President apologized for missing the retirement party, announced $100 scholarships for 8th graders at each school, thanked classified employees during Classified School Employee Week, praised the dinner at Harry's Hofbrau, thanked board members Jennifer and Mike for attending, welcomed the new superintendent Rubalcaba, and congratulated outgoing Superintendent Baker on his retirement."
+            "startSeconds": 252,
+            "endSeconds": 427,
+            "summary": "CSEA Chapter 5 president apologized for missing a retirement party, discussed 8th grade scholarships, thanked staff for Classified School Employee Week appreciation dinner, and congratulated Dr. Baker on retirement."
           }
         ],
         "consent": false,
@@ -181,8 +143,8 @@
           "discussion": null,
           "vote": {
             "seconds": 458,
-            "type": "voice",
-            "result": "unanimous aye"
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -205,12 +167,26 @@
       },
       {
         "itemLabel": "12",
-        "title": "Update on the Redwood City School District K-8 Math Program: Imagine Mathematics (IM) Three-Year Implementation and Sustainability Plan",
+        "title": "School/Community Reports - Update on RCSD K-8 Math Program: Imagine Mathematics (IM) Three-Year Implementation and Sustainability Plan",
         "phases": {
           "opened": 460,
           "presentation": 478,
           "publicComment": null,
-          "discussion": 893,
+          "discussion": 890,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": false,
+        "pulled": false
+      },
+      {
+        "itemLabel": "13",
+        "title": "Discussion Items",
+        "phases": {
+          "opened": null,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -221,14 +197,14 @@
         "itemLabel": "14",
         "title": "Approval of Consent Items",
         "phases": {
-          "opened": 2459,
+          "opened": 2457,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 2530,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 2529,
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -239,14 +215,14 @@
         "itemLabel": "15.1",
         "title": "Acceptance of the California School Employees Association Chapter V Initial Proposal - Successor Negotiations for 2026-2029",
         "phases": {
-          "opened": 2530,
+          "opened": 2531,
           "presentation": 2549,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 2607,
           "vote": {
-            "seconds": 2630,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 2628,
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -257,14 +233,14 @@
         "itemLabel": "15.2",
         "title": "Receipt of Governing Board's Initial Proposal for Negotiations with California School Employees Association Chapter V for the 2026-2027 School Year",
         "phases": {
-          "opened": 2630,
+          "opened": 2632,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 2636,
           "vote": {
-            "seconds": 2656,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 2654,
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -275,14 +251,14 @@
         "itemLabel": "15.3",
         "title": "Approval of the Employment Agreement between the Redwood City School District and Richard W. Edson II, Chief Business Official",
         "phases": {
-          "opened": 2660,
-          "presentation": 2664,
+          "opened": 2663,
+          "presentation": 2663,
           "publicComment": null,
-          "discussion": 2831,
+          "discussion": 2832,
           "vote": {
-            "seconds": 2919,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 2918,
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -293,10 +269,10 @@
         "itemLabel": "16",
         "title": "Board and Superintendent Reports",
         "phases": {
-          "opened": 2930,
-          "presentation": 2940,
+          "opened": 2938,
+          "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 2938,
           "vote": null
         },
         "publicComments": [],
@@ -307,7 +283,7 @@
         "itemLabel": "17",
         "title": "Information",
         "phases": {
-          "opened": 3531,
+          "opened": null,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -321,7 +297,7 @@
         "itemLabel": "18",
         "title": "Correspondence",
         "phases": {
-          "opened": 3531,
+          "opened": 3198,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -333,9 +309,9 @@
       },
       {
         "itemLabel": "19",
-        "title": "Other Business / Suggested Items for Future Agenda",
+        "title": "Other Business/Suggested Items for Future Agenda",
         "phases": {
-          "opened": 3543,
+          "opened": 3545,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -349,10 +325,10 @@
         "itemLabel": "20",
         "title": "Board of Trustees Meeting Reflection",
         "phases": {
-          "opened": 3553,
+          "opened": 3557,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3559,
+          "discussion": 3557,
           "vote": null
         },
         "publicComments": [],
@@ -363,10 +339,10 @@
         "itemLabel": "21",
         "title": "Board of Trustees Meeting Calendar",
         "phases": {
-          "opened": 3811,
+          "opened": 3826,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 3826,
           "vote": null
         },
         "publicComments": [],
@@ -377,14 +353,14 @@
         "itemLabel": "22",
         "title": "Adjournment",
         "phases": {
-          "opened": 3841,
+          "opened": 3838,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 3844,
-            "type": "voice",
-            "result": "unanimous aye"
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -398,75 +374,51 @@
     "speakers": {
       "A": {
         "name": "David Weekly",
-        "role": "Board President"
+        "role": "President"
       },
       "B": {
         "name": "John Baker",
         "role": "Superintendent"
       },
       "C": {
-        "name": "Evelyn Sanchez",
-        "role": "Executive Assistant to Superintendent / Board Secretary"
-      },
-      "D": {
         "name": "David Li",
         "role": "Trustee"
       },
+      "D": {
+        "name": "Jennifer Ng Kwing King / Kendall Klein",
+        "role": "Clerk / Math TOSA (varies by context)"
+      },
       "E": {
-        "name": "Anna Herrera",
-        "role": "Assistant Superintendent, Educational Services"
+        "name": "Jennifer Ng Kwing King / Anastasia Samadis / Evelyn Sanchez",
+        "role": "Clerk / Math TOSA / Executive Assistant (varies by context)"
       },
       "F": {
-        "name": "Jennifer Ng Kwing King",
-        "role": "Board Clerk"
+        "name": "Cecilia I. Márquez",
+        "role": "Vice President"
       },
       "G": {
-        "name": "Cecilia I. Márquez",
-        "role": "Board Vice President"
+        "name": "Cecilia I. Márquez / Mike Wells",
+        "role": "Trustee comments (varies by context)"
       },
       "H": {
+        "name": "Interpreter / Anna Herrera",
+        "role": "Spanish interpreter / Assistant Superintendent Ed. Services (varies by context)"
+      },
+      "I": {
         "name": "Mike Wells",
         "role": "Trustee"
       },
-      "I": {
-        "name": "Patricia Perez / Mike Wells",
-        "role": "Trustee (Wells confirmed by context for most utterances; Perez for HR items)"
-      },
       "J": {
-        "name": "Cecilia I. Márquez",
-        "role": "Board Vice President (some utterances reassigned; see note)"
+        "name": "Evelyn Sanchez",
+        "role": "Executive Assistant to Superintendent / Board Secretary"
+      },
+      "K": {
+        "name": "Mike Wells",
+        "role": "Trustee"
       }
     },
-    "agendaChanges": "Sections 1-4 (pre-closed-session items) occurred before the recording begins. The recording opens at Section 5 (Reconvene to Open Session). Section 11 (Bond Program Action Items) had no items and was skipped. Section 13 (Discussion Items) had no items and was skipped. Section 17 (Information), Section 18 (Correspondence), were addressed briefly with no substantive content. Speaker label collisions: label 'I' is used for Mike Wells in most action/discussion contexts and for a board member moving items; label 'J' appears to be Cecilia Márquez in the union comment segment and Jennifer Ng Kwing King in the CBO contract segment — assigned based on context. The math presentation was delivered by Kendall Klein (label F for portions) and Anastasia Samadis (label G for portions), but F and G are also used for board members; the presentation speakers are district TOSAs, not board members, so context disambiguates. For clarity, during the math presentation segment (~478s-2346s), speaker F = Kendall Klein (TOSA) and G = Anastasia Samadis (TOSA), reverting to Jennifer Ng Kwing King and Cecilia Márquez respectively after the presentation ends.",
+    "agendaChanges": "Board reconvened directly to open session (Sections 1-4 closed session occurred off-transcript before 5s mark); transcript begins at reconvening (Section 5). Bond Program Action Items (Section 11) had no items and was skipped. Order otherwise follows posted agenda.",
     "items": [
-      {
-        "itemLabel": "1",
-        "title": "Call to Order",
-        "phases": {
-          "opened": 5,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "Roll Call (pre-closed)",
-        "title": "Roll Call (Open Session)",
-        "phases": {
-          "opened": 5,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
       {
         "itemLabel": "5",
         "title": "Reconvene to Open Session / Roll Call / Report Out on Closed Session",
@@ -485,8 +437,8 @@
         "itemLabel": "6",
         "title": "Welcome / Pledge of Allegiance",
         "phases": {
-          "opened": 53,
-          "presentation": null,
+          "opened": 76,
+          "presentation": 174,
           "publicComment": null,
           "discussion": null,
           "vote": null
@@ -499,7 +451,7 @@
         "itemLabel": "7",
         "title": "Changes to the Agenda",
         "phases": {
-          "opened": 201,
+          "opened": 200,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -513,14 +465,14 @@
         "itemLabel": "8",
         "title": "Approval of the Agenda",
         "phases": {
-          "opened": 201,
+          "opened": 205,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 222,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 221,
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -529,34 +481,20 @@
       },
       {
         "itemLabel": "9",
-        "title": "Public Comment (Items Not on Agenda)",
+        "title": "Public Comment / Labor Association Comments",
         "phases": {
-          "opened": 224,
+          "opened": 223,
           "presentation": null,
-          "publicComment": 224,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "9-Labor",
-        "title": "Labor Association Comments",
-        "phases": {
-          "opened": 234,
-          "presentation": null,
-          "publicComment": 234,
+          "publicComment": 223,
           "discussion": null,
           "vote": null
         },
         "publicComments": [
           {
             "name": "Maria Stockton",
-            "startSeconds": 257,
-            "endSeconds": 428,
-            "summary": "CSEA Chapter 5 President apologized for missing the retirement party, announced $100 scholarships for 8th graders at each school, thanked classified employees during Classified School Employee Week, praised the dinner at Harry's Hofbrau, thanked board members Jennifer and Mike for attending, welcomed the new superintendent Rubalcaba, and congratulated outgoing Superintendent Baker on his retirement."
+            "startSeconds": 252,
+            "endSeconds": 427,
+            "summary": "CSEA Chapter 5 president apologized for missing a retirement party, discussed 8th grade scholarships, thanked staff for Classified School Employee Week appreciation dinner, and congratulated Dr. Baker on retirement."
           }
         ],
         "consent": false,
@@ -572,8 +510,8 @@
           "discussion": null,
           "vote": {
             "seconds": 458,
-            "type": "voice",
-            "result": "unanimous aye"
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -596,12 +534,26 @@
       },
       {
         "itemLabel": "12",
-        "title": "Update on the Redwood City School District K-8 Math Program: Imagine Mathematics (IM) Three-Year Implementation and Sustainability Plan",
+        "title": "School/Community Reports - Update on RCSD K-8 Math Program: Imagine Mathematics (IM) Three-Year Implementation and Sustainability Plan",
         "phases": {
           "opened": 460,
           "presentation": 478,
           "publicComment": null,
-          "discussion": 893,
+          "discussion": 890,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": false,
+        "pulled": false
+      },
+      {
+        "itemLabel": "13",
+        "title": "Discussion Items",
+        "phases": {
+          "opened": null,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -612,14 +564,14 @@
         "itemLabel": "14",
         "title": "Approval of Consent Items",
         "phases": {
-          "opened": 2459,
+          "opened": 2457,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 2530,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 2529,
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -630,14 +582,14 @@
         "itemLabel": "15.1",
         "title": "Acceptance of the California School Employees Association Chapter V Initial Proposal - Successor Negotiations for 2026-2029",
         "phases": {
-          "opened": 2530,
+          "opened": 2531,
           "presentation": 2549,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 2607,
           "vote": {
-            "seconds": 2630,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 2628,
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -648,14 +600,14 @@
         "itemLabel": "15.2",
         "title": "Receipt of Governing Board's Initial Proposal for Negotiations with California School Employees Association Chapter V for the 2026-2027 School Year",
         "phases": {
-          "opened": 2630,
+          "opened": 2632,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 2636,
           "vote": {
-            "seconds": 2656,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 2654,
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -666,14 +618,14 @@
         "itemLabel": "15.3",
         "title": "Approval of the Employment Agreement between the Redwood City School District and Richard W. Edson II, Chief Business Official",
         "phases": {
-          "opened": 2660,
-          "presentation": 2664,
+          "opened": 2663,
+          "presentation": 2663,
           "publicComment": null,
-          "discussion": 2831,
+          "discussion": 2832,
           "vote": {
-            "seconds": 2919,
-            "type": "voice",
-            "result": "unanimous aye"
+            "seconds": 2918,
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -684,10 +636,10 @@
         "itemLabel": "16",
         "title": "Board and Superintendent Reports",
         "phases": {
-          "opened": 2930,
-          "presentation": 2940,
+          "opened": 2938,
+          "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 2938,
           "vote": null
         },
         "publicComments": [],
@@ -698,7 +650,7 @@
         "itemLabel": "17",
         "title": "Information",
         "phases": {
-          "opened": 3531,
+          "opened": null,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -712,7 +664,7 @@
         "itemLabel": "18",
         "title": "Correspondence",
         "phases": {
-          "opened": 3531,
+          "opened": 3198,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -724,9 +676,9 @@
       },
       {
         "itemLabel": "19",
-        "title": "Other Business / Suggested Items for Future Agenda",
+        "title": "Other Business/Suggested Items for Future Agenda",
         "phases": {
-          "opened": 3543,
+          "opened": 3545,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -740,10 +692,10 @@
         "itemLabel": "20",
         "title": "Board of Trustees Meeting Reflection",
         "phases": {
-          "opened": 3553,
+          "opened": 3557,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3559,
+          "discussion": 3557,
           "vote": null
         },
         "publicComments": [],
@@ -754,10 +706,10 @@
         "itemLabel": "21",
         "title": "Board of Trustees Meeting Calendar",
         "phases": {
-          "opened": 3811,
+          "opened": 3826,
           "presentation": null,
           "publicComment": null,
-          "discussion": null,
+          "discussion": 3826,
           "vote": null
         },
         "publicComments": [],
@@ -768,14 +720,14 @@
         "itemLabel": "22",
         "title": "Adjournment",
         "phases": {
-          "opened": 3841,
+          "opened": 3838,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
             "seconds": 3844,
-            "type": "voice",
-            "result": "unanimous aye"
+            "type": "voice vote",
+            "result": "approved unanimously"
           }
         },
         "publicComments": [],
@@ -784,7 +736,7 @@
       }
     ]
   },
-  "cachedAt": "2026-07-21T20:33:01.667Z",
-  "inputTokens": 23404,
-  "outputTokens": 3087
+  "cachedAt": "2026-12-24T15:07:08.635Z",
+  "inputTokens": 31722,
+  "outputTokens": 3411
 }

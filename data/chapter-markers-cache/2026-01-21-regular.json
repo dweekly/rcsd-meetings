@@ -2,47 +2,67 @@
   "date": "2026-01-21",
   "slug": "2026-01-21-regular",
   "itemCount": 44,
-  "transcriptHash": "51098da4e6cf118c",
+  "transcriptHash": "d81734b0dbcb6226",
   "llmResponse": {
     "speakers": {
       "A": {
         "name": "David Weekly",
-        "role": "Board President"
+        "role": "President"
       },
       "B": {
-        "name": "John Baker",
-        "role": "Superintendent"
-      },
-      "C": {
-        "name": "Jennifer Ng Kwing King",
-        "role": "Clerk/Trustee"
-      },
-      "D": {
-        "name": "Evelyn Sanchez",
-        "role": "Executive Assistant to Superintendent / Board Secretary"
-      },
-      "E": {
-        "name": "Unidentified student",
-        "role": "Student (led Pledge of Allegiance)"
-      },
-      "F": {
         "name": "Mike Wells",
         "role": "Trustee"
       },
-      "G": {
-        "name": "David Li",
-        "role": "Trustee"
-      },
-      "H": {
+      "C": {
         "name": "Cecilia I. Márquez",
         "role": "Vice President"
       },
+      "D": {
+        "name": "David Li",
+        "role": "Trustee"
+      },
+      "E": {
+        "name": "Evelyn Sanchez",
+        "role": "Executive Assistant to Superintendent / Board Secretary"
+      },
+      "F": {
+        "name": "Jennifer Ng Kwing King",
+        "role": "Clerk"
+      },
+      "G": {
+        "name": "Interpreter / Student",
+        "role": "Interpreter and student speakers (multiple)"
+      },
+      "H": {
+        "name": "David Li",
+        "role": "Trustee (also used for other short affirmations)"
+      },
       "I": {
+        "name": "Mike Wells",
+        "role": "Trustee"
+      },
+      "J": {
+        "name": "Unidentified speaker",
+        "role": "Various short interjections"
+      },
+      "K": {
+        "name": "John Baker",
+        "role": "Superintendent"
+      },
+      "L": {
         "name": "Christian Rubalcaba",
-        "role": "Incoming Superintendent (Dr. Rubalcaba)"
+        "role": "Incoming Superintendent"
+      },
+      "M": {
+        "name": "Christian Rubalcaba",
+        "role": "Incoming Superintendent (Spanish remarks)"
+      },
+      "N": {
+        "name": "John Baker",
+        "role": "Superintendent"
       }
     },
-    "agendaChanges": "Items 12.1 and 12.2 were pulled from the agenda at staff request. Item 12.3 (Ratification of Employment Agreement with Dr. Christian Rubalcaba) was moved earlier in the agenda to immediately after Public Comment (Section 9), before Discussion Items (Section 10). The SARC item previously planned for this meeting was deferred to the February 4th meeting.",
+    "agendaChanges": "Items 12.1 and 12.2 (EV charger resolution and Atlas Pellizzari agreement) were pulled from the action items section at staff's request. Item 12.3 (Ratification of Superintendent Employment Agreement) was moved earlier in the agenda to immediately follow Public Comment and before Section 10 (Discussion Items).",
     "items": [
       {
         "itemLabel": "1",
@@ -59,7 +79,7 @@
         "pulled": false
       },
       {
-        "itemLabel": "Roll Call (Open Session)",
+        "itemLabel": "2",
         "title": "Roll Call",
         "phases": {
           "opened": 6,
@@ -88,7 +108,7 @@
       },
       {
         "itemLabel": "4",
-        "title": "Closed Session - 5:45 PM (Conference with Real Property Negotiators, 750 Bradford Street)",
+        "title": "Closed Session",
         "phases": {
           "opened": null,
           "presentation": null,
@@ -105,7 +125,7 @@
         "title": "Reconvene to Open Session / Roll Call / Report Out on Closed Session",
         "phases": {
           "opened": 6,
-          "presentation": 58,
+          "presentation": 103,
           "publicComment": null,
           "discussion": null,
           "vote": null
@@ -118,8 +138,8 @@
         "itemLabel": "6",
         "title": "Welcome / Pledge of Allegiance",
         "phases": {
-          "opened": 18,
-          "presentation": null,
+          "opened": 17,
+          "presentation": 202,
           "publicComment": null,
           "discussion": null,
           "vote": null
@@ -132,10 +152,10 @@
         "itemLabel": "7",
         "title": "Changes to the Agenda",
         "phases": {
-          "opened": 212,
+          "opened": 217,
           "presentation": null,
           "publicComment": null,
-          "discussion": 212,
+          "discussion": 234,
           "vote": null
         },
         "publicComments": [],
@@ -144,7 +164,7 @@
       },
       {
         "itemLabel": "8",
-        "title": "Approval of the Agenda (Action Required)",
+        "title": "Approval of the Agenda",
         "phases": {
           "opened": 248,
           "presentation": null,
@@ -152,7 +172,7 @@
           "discussion": null,
           "vote": {
             "seconds": 259,
-            "type": "voice",
+            "type": "voice vote",
             "result": "unanimous"
           }
         },
@@ -164,9 +184,9 @@
         "itemLabel": "9",
         "title": "Public Comment",
         "phases": {
-          "opened": 259,
+          "opened": 264,
           "presentation": null,
-          "publicComment": 259,
+          "publicComment": 264,
           "discussion": null,
           "vote": null
         },
@@ -174,8 +194,8 @@
           {
             "name": "Maria Stockton",
             "startSeconds": 308,
-            "endSeconds": 405,
-            "summary": "As president of Redwood City CSEA Chapter 5, she presented board members with the classified seniority list by name and challenged each trustee to visit a school site and personally meet at least one classified employee."
+            "endSeconds": 402,
+            "summary": "President of CSEA Chapter 5 raised concerns about an incomplete classified seniority list and challenged board members to meet classified staff at each site."
           }
         ],
         "consent": false,
@@ -185,44 +205,30 @@
         "itemLabel": "12.3",
         "title": "Ratification of Employment Agreement with Dr. Christian Rubalcaba for the position of Superintendent",
         "phases": {
-          "opened": 405,
+          "opened": 415,
           "presentation": 564,
           "publicComment": 887,
-          "discussion": 688,
+          "discussion": 695,
           "vote": {
-            "seconds": 1407,
-            "type": "voice",
+            "seconds": 1408,
+            "type": "voice vote",
             "result": "unanimous"
           }
         },
         "publicComments": [
           {
             "name": "Jennifer Blanco",
-            "startSeconds": 913,
-            "endSeconds": 1188,
-            "summary": "As a former trustee and county juvenile justice commissioner, she praised Dr. Baker's legacy and enthusiastically endorsed Dr. Rubalcaba based on their collaborative work together on a countywide delinquency prevention conference."
+            "startSeconds": 909,
+            "endSeconds": 1187,
+            "summary": "Former San Bruno Park trustee and county Juvenile Justice Commission member honored Dr. Baker's legacy and praised Dr. Rubalcaba's leadership and community partnership."
           },
           {
             "name": "Unidentified speaker",
             "startSeconds": 1189,
-            "endSeconds": 1224,
-            "summary": "A 35-year Redwood City resident with three children in the district thanked Dr. Baker for always listening and expressed excitement about Dr. Rubalcaba joining the district."
+            "endSeconds": 1223,
+            "summary": "A longtime district parent thanked Dr. Baker for his responsiveness and expressed excitement about Dr. Rubalcaba joining the district."
           }
         ],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "10",
-        "title": "Discussion Items — First Readings (General Introduction)",
-        "phases": {
-          "opened": 1877,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
         "consent": false,
         "pulled": false
       },
@@ -230,7 +236,7 @@
         "itemLabel": "10.1",
         "title": "First Reading and Discussion of Board Bylaw 9324: Minutes and Recordings",
         "phases": {
-          "opened": 2063,
+          "opened": 2052,
           "presentation": null,
           "publicComment": null,
           "discussion": 2073,
@@ -258,10 +264,10 @@
         "itemLabel": "10.3",
         "title": "First Reading and Discussion of Board Policy 3510: Green School Operations",
         "phases": {
-          "opened": 2143,
+          "opened": 2165,
           "presentation": null,
           "publicComment": null,
-          "discussion": 2143,
+          "discussion": 2165,
           "vote": null
         },
         "publicComments": [],
@@ -272,7 +278,7 @@
         "itemLabel": "10.4",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3511: Energy and Water Management",
         "phases": {
-          "opened": 2167,
+          "opened": 2201,
           "presentation": null,
           "publicComment": null,
           "discussion": 2215,
@@ -286,10 +292,10 @@
         "itemLabel": "10.5",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3511.1: Integrated Waste Management",
         "phases": {
-          "opened": 2472,
+          "opened": 2474,
           "presentation": null,
           "publicComment": null,
-          "discussion": 2506,
+          "discussion": 2505,
           "vote": null
         },
         "publicComments": [],
@@ -300,7 +306,7 @@
         "itemLabel": "10.6",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3514: Environmental Safety",
         "phases": {
-          "opened": 2514,
+          "opened": 2519,
           "presentation": null,
           "publicComment": null,
           "discussion": 2526,
@@ -314,10 +320,10 @@
         "itemLabel": "10.7",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3515: Campus Security",
         "phases": {
-          "opened": 2557,
+          "opened": 2568,
           "presentation": null,
           "publicComment": null,
-          "discussion": 2557,
+          "discussion": 2577,
           "vote": null
         },
         "publicComments": [],
@@ -328,10 +334,10 @@
         "itemLabel": "10.8",
         "title": "First Reading and Discussion of Board Policy 3515.21: Unmanned Aircraft Systems (Drones)",
         "phases": {
-          "opened": 2737,
+          "opened": 2757,
           "presentation": null,
           "publicComment": null,
-          "discussion": 2767,
+          "discussion": 2764,
           "vote": null
         },
         "publicComments": [],
@@ -341,20 +347,6 @@
       {
         "itemLabel": "10.9",
         "title": "First Reading and Discussion of Board Policy 3515.7: Firearms On School Grounds",
-        "phases": {
-          "opened": 3353,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": 3353,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "10.10",
-        "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3523: Electronic Signatures",
         "phases": {
           "opened": 3358,
           "presentation": null,
@@ -367,10 +359,24 @@
         "pulled": false
       },
       {
+        "itemLabel": "10.10",
+        "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3523: Electronic Signatures",
+        "phases": {
+          "opened": 3372,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": 3378,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": false,
+        "pulled": false
+      },
+      {
         "itemLabel": "10.11",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3580: District Records",
         "phases": {
-          "opened": 3363,
+          "opened": 3384,
           "presentation": null,
           "publicComment": null,
           "discussion": 3390,
@@ -384,10 +390,10 @@
         "itemLabel": "10.12",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 7150: Site Selection and Development",
         "phases": {
-          "opened": 3916,
+          "opened": 3917,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3916,
+          "discussion": 3932,
           "vote": null
         },
         "publicComments": [],
@@ -398,10 +404,10 @@
         "itemLabel": "10.13",
         "title": "First Reading and Discussion of Board Policy 7210: Facilities Financing",
         "phases": {
-          "opened": 3921,
+          "opened": 3933,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3921,
+          "discussion": 3933,
           "vote": null
         },
         "publicComments": [],
@@ -410,15 +416,15 @@
       },
       {
         "itemLabel": "11",
-        "title": "Approval of Consent Items (Action Required)",
+        "title": "Approval of Consent Items",
         "phases": {
-          "opened": 3930,
+          "opened": 3946,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 3967,
-            "type": "voice",
+            "seconds": 3983,
+            "type": "voice vote",
             "result": "unanimous"
           }
         },
@@ -430,11 +436,15 @@
         "itemLabel": "11.1",
         "title": "Approval of the December 10, 2025, Board Meeting Minutes",
         "phases": {
-          "opened": 3930,
+          "opened": 3946,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
-          "vote": null
+          "vote": {
+            "seconds": 3983,
+            "type": "voice vote",
+            "result": "unanimous"
+          }
         },
         "publicComments": [],
         "consent": true,
@@ -444,11 +454,15 @@
         "itemLabel": "11.2",
         "title": "Approval of the December 17, 2025, Board Meeting Minutes",
         "phases": {
-          "opened": 3930,
+          "opened": 3946,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
-          "vote": null
+          "vote": {
+            "seconds": 3983,
+            "type": "voice vote",
+            "result": "unanimous"
+          }
         },
         "publicComments": [],
         "consent": true,
@@ -456,13 +470,17 @@
       },
       {
         "itemLabel": "11.3",
-        "title": "Approval of Amendment No. 1 between Redwood City School District and Nicole Linette Campbell for a SPED Speech and Language Pathologist",
+        "title": "Approval of Amendment No. 1 between Redwood City School District and Nicole Linette Campbell for a SPED Speech and Language Pathologist for the 2025-2026 School year",
         "phases": {
-          "opened": 3930,
+          "opened": 3946,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
-          "vote": null
+          "vote": {
+            "seconds": 3983,
+            "type": "voice vote",
+            "result": "unanimous"
+          }
         },
         "publicComments": [],
         "consent": true,
@@ -470,9 +488,9 @@
       },
       {
         "itemLabel": "12.1",
-        "title": "Adoption of Resolution No. 16 and Resolution No. 17 Approving an EV Charger Technology Purchase Agreement with PowerFlex",
+        "title": "Adoption of Resolution No. 16 Making Public Contract Code §20118.2 Findings and Resolution No. 17 Approving an EV Charger Technology Purchase Agreement with PowerFlex",
         "phases": {
-          "opened": null,
+          "opened": 217,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -484,9 +502,9 @@
       },
       {
         "itemLabel": "12.2",
-        "title": "Approval of the Agreement for Atlas Pellizzari Electric for EV Charger Installation",
+        "title": "Approval of the Agreement for Atlas Pellizzari Electric for the amount of $70,520 to Install the PowerFlex Electric Vehicle Chargers at Adelante Selby, Clifford, and Kennedy Schools",
         "phases": {
-          "opened": null,
+          "opened": 217,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -500,10 +518,10 @@
         "itemLabel": "13",
         "title": "Board and Superintendent Reports",
         "phases": {
-          "opened": 3975,
-          "presentation": null,
+          "opened": 3986,
+          "presentation": 4003,
           "publicComment": null,
-          "discussion": 4004,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -512,12 +530,12 @@
       },
       {
         "itemLabel": "14",
-        "title": "Information on San Mateo County Investment Fund - December 2025",
+        "title": "Information / San Mateo County Investment Fund - December 2025",
         "phases": {
-          "opened": 4670,
-          "presentation": 4670,
+          "opened": 4671,
+          "presentation": 4671,
           "publicComment": null,
-          "discussion": 4670,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -528,10 +546,10 @@
         "itemLabel": "15",
         "title": "Correspondence",
         "phases": {
-          "opened": 4742,
-          "presentation": null,
+          "opened": 4735,
+          "presentation": 4736,
           "publicComment": null,
-          "discussion": 4742,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -540,12 +558,12 @@
       },
       {
         "itemLabel": "16",
-        "title": "Other Business / Suggested Items for Future Agenda",
+        "title": "Other Business/Suggested Items for Future Agenda",
         "phases": {
-          "opened": 4807,
+          "opened": 4845,
           "presentation": null,
           "publicComment": null,
-          "discussion": 4807,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -556,10 +574,10 @@
         "itemLabel": "17",
         "title": "Board of Trustees Meeting Reflection",
         "phases": {
-          "opened": 4819,
+          "opened": 4856,
           "presentation": null,
           "publicComment": null,
-          "discussion": 4866,
+          "discussion": 4863,
           "vote": null
         },
         "publicComments": [],
@@ -570,10 +588,10 @@
         "itemLabel": "18",
         "title": "Board of Trustees Meeting Calendar",
         "phases": {
-          "opened": 4972,
+          "opened": 4963,
           "presentation": null,
           "publicComment": null,
-          "discussion": 4972,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -584,13 +602,13 @@
         "itemLabel": "19",
         "title": "Adjournment",
         "phases": {
-          "opened": 4978,
+          "opened": 4979,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 4989,
-            "type": "voice",
+            "seconds": 4988,
+            "type": "voice vote",
             "result": "unanimous"
           }
         },
@@ -605,42 +623,62 @@
     "speakers": {
       "A": {
         "name": "David Weekly",
-        "role": "Board President"
+        "role": "President"
       },
       "B": {
-        "name": "John Baker",
-        "role": "Superintendent"
-      },
-      "C": {
-        "name": "Jennifer Ng Kwing King",
-        "role": "Clerk/Trustee"
-      },
-      "D": {
-        "name": "Evelyn Sanchez",
-        "role": "Executive Assistant to Superintendent / Board Secretary"
-      },
-      "E": {
-        "name": "Unidentified student",
-        "role": "Student (led Pledge of Allegiance)"
-      },
-      "F": {
         "name": "Mike Wells",
         "role": "Trustee"
       },
-      "G": {
-        "name": "David Li",
-        "role": "Trustee"
-      },
-      "H": {
+      "C": {
         "name": "Cecilia I. Márquez",
         "role": "Vice President"
       },
+      "D": {
+        "name": "David Li",
+        "role": "Trustee"
+      },
+      "E": {
+        "name": "Evelyn Sanchez",
+        "role": "Executive Assistant to Superintendent / Board Secretary"
+      },
+      "F": {
+        "name": "Jennifer Ng Kwing King",
+        "role": "Clerk"
+      },
+      "G": {
+        "name": "Interpreter / Student",
+        "role": "Interpreter and student speakers (multiple)"
+      },
+      "H": {
+        "name": "David Li",
+        "role": "Trustee (also used for other short affirmations)"
+      },
       "I": {
+        "name": "Mike Wells",
+        "role": "Trustee"
+      },
+      "J": {
+        "name": "Unidentified speaker",
+        "role": "Various short interjections"
+      },
+      "K": {
+        "name": "John Baker",
+        "role": "Superintendent"
+      },
+      "L": {
         "name": "Christian Rubalcaba",
-        "role": "Incoming Superintendent (Dr. Rubalcaba)"
+        "role": "Incoming Superintendent"
+      },
+      "M": {
+        "name": "Christian Rubalcaba",
+        "role": "Incoming Superintendent (Spanish remarks)"
+      },
+      "N": {
+        "name": "John Baker",
+        "role": "Superintendent"
       }
     },
-    "agendaChanges": "Items 12.1 and 12.2 were pulled from the agenda at staff request. Item 12.3 (Ratification of Employment Agreement with Dr. Christian Rubalcaba) was moved earlier in the agenda to immediately after Public Comment (Section 9), before Discussion Items (Section 10). The SARC item previously planned for this meeting was deferred to the February 4th meeting.",
+    "agendaChanges": "Items 12.1 and 12.2 (EV charger resolution and Atlas Pellizzari agreement) were pulled from the action items section at staff's request. Item 12.3 (Ratification of Superintendent Employment Agreement) was moved earlier in the agenda to immediately follow Public Comment and before Section 10 (Discussion Items).",
     "items": [
       {
         "itemLabel": "1",
@@ -657,7 +695,7 @@
         "pulled": false
       },
       {
-        "itemLabel": "Roll Call (Open Session)",
+        "itemLabel": "2",
         "title": "Roll Call",
         "phases": {
           "opened": 6,
@@ -686,7 +724,7 @@
       },
       {
         "itemLabel": "4",
-        "title": "Closed Session - 5:45 PM (Conference with Real Property Negotiators, 750 Bradford Street)",
+        "title": "Closed Session",
         "phases": {
           "opened": null,
           "presentation": null,
@@ -703,7 +741,7 @@
         "title": "Reconvene to Open Session / Roll Call / Report Out on Closed Session",
         "phases": {
           "opened": 6,
-          "presentation": 58,
+          "presentation": 103,
           "publicComment": null,
           "discussion": null,
           "vote": null
@@ -716,8 +754,8 @@
         "itemLabel": "6",
         "title": "Welcome / Pledge of Allegiance",
         "phases": {
-          "opened": 18,
-          "presentation": null,
+          "opened": 17,
+          "presentation": 202,
           "publicComment": null,
           "discussion": null,
           "vote": null
@@ -730,10 +768,10 @@
         "itemLabel": "7",
         "title": "Changes to the Agenda",
         "phases": {
-          "opened": 212,
+          "opened": 217,
           "presentation": null,
           "publicComment": null,
-          "discussion": 212,
+          "discussion": 234,
           "vote": null
         },
         "publicComments": [],
@@ -742,7 +780,7 @@
       },
       {
         "itemLabel": "8",
-        "title": "Approval of the Agenda (Action Required)",
+        "title": "Approval of the Agenda",
         "phases": {
           "opened": 248,
           "presentation": null,
@@ -750,7 +788,7 @@
           "discussion": null,
           "vote": {
             "seconds": 259,
-            "type": "voice",
+            "type": "voice vote",
             "result": "unanimous"
           }
         },
@@ -762,9 +800,9 @@
         "itemLabel": "9",
         "title": "Public Comment",
         "phases": {
-          "opened": 259,
+          "opened": 264,
           "presentation": null,
-          "publicComment": 259,
+          "publicComment": 264,
           "discussion": null,
           "vote": null
         },
@@ -772,8 +810,8 @@
           {
             "name": "Maria Stockton",
             "startSeconds": 308,
-            "endSeconds": 405,
-            "summary": "As president of Redwood City CSEA Chapter 5, she presented board members with the classified seniority list by name and challenged each trustee to visit a school site and personally meet at least one classified employee."
+            "endSeconds": 402,
+            "summary": "President of CSEA Chapter 5 raised concerns about an incomplete classified seniority list and challenged board members to meet classified staff at each site."
           }
         ],
         "consent": false,
@@ -783,44 +821,30 @@
         "itemLabel": "12.3",
         "title": "Ratification of Employment Agreement with Dr. Christian Rubalcaba for the position of Superintendent",
         "phases": {
-          "opened": 405,
+          "opened": 415,
           "presentation": 564,
           "publicComment": 887,
-          "discussion": 688,
+          "discussion": 695,
           "vote": {
-            "seconds": 1407,
-            "type": "voice",
+            "seconds": 1408,
+            "type": "voice vote",
             "result": "unanimous"
           }
         },
         "publicComments": [
           {
             "name": "Jennifer Blanco",
-            "startSeconds": 913,
-            "endSeconds": 1188,
-            "summary": "As a former trustee and county juvenile justice commissioner, she praised Dr. Baker's legacy and enthusiastically endorsed Dr. Rubalcaba based on their collaborative work together on a countywide delinquency prevention conference."
+            "startSeconds": 909,
+            "endSeconds": 1187,
+            "summary": "Former San Bruno Park trustee and county Juvenile Justice Commission member honored Dr. Baker's legacy and praised Dr. Rubalcaba's leadership and community partnership."
           },
           {
             "name": "Unidentified speaker",
             "startSeconds": 1189,
-            "endSeconds": 1224,
-            "summary": "A 35-year Redwood City resident with three children in the district thanked Dr. Baker for always listening and expressed excitement about Dr. Rubalcaba joining the district."
+            "endSeconds": 1223,
+            "summary": "A longtime district parent thanked Dr. Baker for his responsiveness and expressed excitement about Dr. Rubalcaba joining the district."
           }
         ],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "10",
-        "title": "Discussion Items — First Readings (General Introduction)",
-        "phases": {
-          "opened": 1877,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": null,
-          "vote": null
-        },
-        "publicComments": [],
         "consent": false,
         "pulled": false
       },
@@ -828,7 +852,7 @@
         "itemLabel": "10.1",
         "title": "First Reading and Discussion of Board Bylaw 9324: Minutes and Recordings",
         "phases": {
-          "opened": 2063,
+          "opened": 2052,
           "presentation": null,
           "publicComment": null,
           "discussion": 2073,
@@ -856,10 +880,10 @@
         "itemLabel": "10.3",
         "title": "First Reading and Discussion of Board Policy 3510: Green School Operations",
         "phases": {
-          "opened": 2143,
+          "opened": 2165,
           "presentation": null,
           "publicComment": null,
-          "discussion": 2143,
+          "discussion": 2165,
           "vote": null
         },
         "publicComments": [],
@@ -870,7 +894,7 @@
         "itemLabel": "10.4",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3511: Energy and Water Management",
         "phases": {
-          "opened": 2167,
+          "opened": 2201,
           "presentation": null,
           "publicComment": null,
           "discussion": 2215,
@@ -884,10 +908,10 @@
         "itemLabel": "10.5",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3511.1: Integrated Waste Management",
         "phases": {
-          "opened": 2472,
+          "opened": 2474,
           "presentation": null,
           "publicComment": null,
-          "discussion": 2506,
+          "discussion": 2505,
           "vote": null
         },
         "publicComments": [],
@@ -898,7 +922,7 @@
         "itemLabel": "10.6",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3514: Environmental Safety",
         "phases": {
-          "opened": 2514,
+          "opened": 2519,
           "presentation": null,
           "publicComment": null,
           "discussion": 2526,
@@ -912,10 +936,10 @@
         "itemLabel": "10.7",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3515: Campus Security",
         "phases": {
-          "opened": 2557,
+          "opened": 2568,
           "presentation": null,
           "publicComment": null,
-          "discussion": 2557,
+          "discussion": 2577,
           "vote": null
         },
         "publicComments": [],
@@ -926,10 +950,10 @@
         "itemLabel": "10.8",
         "title": "First Reading and Discussion of Board Policy 3515.21: Unmanned Aircraft Systems (Drones)",
         "phases": {
-          "opened": 2737,
+          "opened": 2757,
           "presentation": null,
           "publicComment": null,
-          "discussion": 2767,
+          "discussion": 2764,
           "vote": null
         },
         "publicComments": [],
@@ -939,20 +963,6 @@
       {
         "itemLabel": "10.9",
         "title": "First Reading and Discussion of Board Policy 3515.7: Firearms On School Grounds",
-        "phases": {
-          "opened": 3353,
-          "presentation": null,
-          "publicComment": null,
-          "discussion": 3353,
-          "vote": null
-        },
-        "publicComments": [],
-        "consent": false,
-        "pulled": false
-      },
-      {
-        "itemLabel": "10.10",
-        "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3523: Electronic Signatures",
         "phases": {
           "opened": 3358,
           "presentation": null,
@@ -965,10 +975,24 @@
         "pulled": false
       },
       {
+        "itemLabel": "10.10",
+        "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3523: Electronic Signatures",
+        "phases": {
+          "opened": 3372,
+          "presentation": null,
+          "publicComment": null,
+          "discussion": 3378,
+          "vote": null
+        },
+        "publicComments": [],
+        "consent": false,
+        "pulled": false
+      },
+      {
         "itemLabel": "10.11",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 3580: District Records",
         "phases": {
-          "opened": 3363,
+          "opened": 3384,
           "presentation": null,
           "publicComment": null,
           "discussion": 3390,
@@ -982,10 +1006,10 @@
         "itemLabel": "10.12",
         "title": "First Reading and Discussion of Board Policy and Administrative Regulation 7150: Site Selection and Development",
         "phases": {
-          "opened": 3916,
+          "opened": 3917,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3916,
+          "discussion": 3932,
           "vote": null
         },
         "publicComments": [],
@@ -996,10 +1020,10 @@
         "itemLabel": "10.13",
         "title": "First Reading and Discussion of Board Policy 7210: Facilities Financing",
         "phases": {
-          "opened": 3921,
+          "opened": 3933,
           "presentation": null,
           "publicComment": null,
-          "discussion": 3921,
+          "discussion": 3933,
           "vote": null
         },
         "publicComments": [],
@@ -1008,15 +1032,15 @@
       },
       {
         "itemLabel": "11",
-        "title": "Approval of Consent Items (Action Required)",
+        "title": "Approval of Consent Items",
         "phases": {
-          "opened": 3930,
+          "opened": 3946,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 3967,
-            "type": "voice",
+            "seconds": 3983,
+            "type": "voice vote",
             "result": "unanimous"
           }
         },
@@ -1028,11 +1052,15 @@
         "itemLabel": "11.1",
         "title": "Approval of the December 10, 2025, Board Meeting Minutes",
         "phases": {
-          "opened": 3930,
+          "opened": 3946,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
-          "vote": null
+          "vote": {
+            "seconds": 3983,
+            "type": "voice vote",
+            "result": "unanimous"
+          }
         },
         "publicComments": [],
         "consent": true,
@@ -1042,11 +1070,15 @@
         "itemLabel": "11.2",
         "title": "Approval of the December 17, 2025, Board Meeting Minutes",
         "phases": {
-          "opened": 3930,
+          "opened": 3946,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
-          "vote": null
+          "vote": {
+            "seconds": 3983,
+            "type": "voice vote",
+            "result": "unanimous"
+          }
         },
         "publicComments": [],
         "consent": true,
@@ -1054,13 +1086,17 @@
       },
       {
         "itemLabel": "11.3",
-        "title": "Approval of Amendment No. 1 between Redwood City School District and Nicole Linette Campbell for a SPED Speech and Language Pathologist",
+        "title": "Approval of Amendment No. 1 between Redwood City School District and Nicole Linette Campbell for a SPED Speech and Language Pathologist for the 2025-2026 School year",
         "phases": {
-          "opened": 3930,
+          "opened": 3946,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
-          "vote": null
+          "vote": {
+            "seconds": 3983,
+            "type": "voice vote",
+            "result": "unanimous"
+          }
         },
         "publicComments": [],
         "consent": true,
@@ -1068,9 +1104,9 @@
       },
       {
         "itemLabel": "12.1",
-        "title": "Adoption of Resolution No. 16 and Resolution No. 17 Approving an EV Charger Technology Purchase Agreement with PowerFlex",
+        "title": "Adoption of Resolution No. 16 Making Public Contract Code §20118.2 Findings and Resolution No. 17 Approving an EV Charger Technology Purchase Agreement with PowerFlex",
         "phases": {
-          "opened": null,
+          "opened": 217,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -1082,9 +1118,9 @@
       },
       {
         "itemLabel": "12.2",
-        "title": "Approval of the Agreement for Atlas Pellizzari Electric for EV Charger Installation",
+        "title": "Approval of the Agreement for Atlas Pellizzari Electric for the amount of $70,520 to Install the PowerFlex Electric Vehicle Chargers at Adelante Selby, Clifford, and Kennedy Schools",
         "phases": {
-          "opened": null,
+          "opened": 217,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
@@ -1098,10 +1134,10 @@
         "itemLabel": "13",
         "title": "Board and Superintendent Reports",
         "phases": {
-          "opened": 3975,
-          "presentation": null,
+          "opened": 3986,
+          "presentation": 4003,
           "publicComment": null,
-          "discussion": 4004,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -1110,12 +1146,12 @@
       },
       {
         "itemLabel": "14",
-        "title": "Information on San Mateo County Investment Fund - December 2025",
+        "title": "Information / San Mateo County Investment Fund - December 2025",
         "phases": {
-          "opened": 4670,
-          "presentation": 4670,
+          "opened": 4671,
+          "presentation": 4671,
           "publicComment": null,
-          "discussion": 4670,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -1126,10 +1162,10 @@
         "itemLabel": "15",
         "title": "Correspondence",
         "phases": {
-          "opened": 4742,
-          "presentation": null,
+          "opened": 4735,
+          "presentation": 4736,
           "publicComment": null,
-          "discussion": 4742,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -1138,12 +1174,12 @@
       },
       {
         "itemLabel": "16",
-        "title": "Other Business / Suggested Items for Future Agenda",
+        "title": "Other Business/Suggested Items for Future Agenda",
         "phases": {
-          "opened": 4807,
+          "opened": 4845,
           "presentation": null,
           "publicComment": null,
-          "discussion": 4807,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -1154,10 +1190,10 @@
         "itemLabel": "17",
         "title": "Board of Trustees Meeting Reflection",
         "phases": {
-          "opened": 4819,
+          "opened": 4856,
           "presentation": null,
           "publicComment": null,
-          "discussion": 4866,
+          "discussion": 4863,
           "vote": null
         },
         "publicComments": [],
@@ -1168,10 +1204,10 @@
         "itemLabel": "18",
         "title": "Board of Trustees Meeting Calendar",
         "phases": {
-          "opened": 4972,
+          "opened": 4963,
           "presentation": null,
           "publicComment": null,
-          "discussion": 4972,
+          "discussion": null,
           "vote": null
         },
         "publicComments": [],
@@ -1182,13 +1218,13 @@
         "itemLabel": "19",
         "title": "Adjournment",
         "phases": {
-          "opened": 4978,
+          "opened": 4979,
           "presentation": null,
           "publicComment": null,
           "discussion": null,
           "vote": {
-            "seconds": 4989,
-            "type": "voice",
+            "seconds": 4988,
+            "type": "voice vote",
             "result": "unanimous"
           }
         },
@@ -1198,7 +1234,7 @@
       }
     ]
   },
-  "cachedAt": "2026-07-21T20:42:08.668Z",
-  "inputTokens": 22751,
-  "outputTokens": 4592
+  "cachedAt": "2026-12-24T15:11:39.197Z",
+  "inputTokens": 32068,
+  "outputTokens": 5893
 }
