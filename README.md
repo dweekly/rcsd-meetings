@@ -253,6 +253,7 @@ The entire district board policy manual (759 active policies, bylaws, and regula
 
 ```bash
 npm run scrape:policies                # fetch new and revised policies
+npm run scrape:policies -- --check     # list added, revised and withdrawn policies; saves nothing
 npm run scrape:policies -- --force     # ignore cache, re-fetch all 759 policies
 npm run scrape:policies -- --limit 5   # cap download at 5 policies (excellent for testing)
 ```
