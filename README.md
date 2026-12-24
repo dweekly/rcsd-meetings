@@ -6,8 +6,6 @@ Independently compiled public records for the [Redwood City School District](htt
 **Data API:** [data.rcsd.info](https://data.rcsd.info)
 **Source:** [github.com/dweekly/rcsd-meetings](https://github.com/dweekly/rcsd-meetings)
 
-**Agent discovery:** [Implementation and rollout](docs/AGENT-DISCOVERY.md) — dataset catalog, Markdown, API and skill discovery, MCP cards, content signals, and DNS-AID evaluation.
-
 ## What's here
 
 - **192 board meetings** (April 2020 – present) from BoardDocs and Simbli/GAMUT
@@ -18,11 +16,28 @@ Independently compiled public records for the [Redwood City School District](htt
 - **12 school profile pages** with demographics, test scores, bell schedules, safety plans, and board presentations
 - **3 charter school profiles** plus a **district property index** (district-owned sites that aren't operating schools)
 - **District budget visualization** with per-pupil funding breakdowns
-- **Full-site search** (English and Spanish, each searching only its own-language corpus) — see [`SEARCH.md`](SEARCH.md)
-- **Site history** — what was added and when, month by month, in [`CHANGELOG.md`](CHANGELOG.md) (fresh as of 2026-06-10)
-- **Annual data refresh** — which published facts expire on a school-year boundary, what the freshness guard checks automatically, and what still needs a human, in [docs/ANNUAL-REFRESH.md](docs/ANNUAL-REFRESH.md) (fresh as of 2026-08-19)
+- **Full-site search** (English and Spanish, each searching only its own-language corpus)
 
 *Counts reflect the data snapshot of May 2026; the pipeline runs continuously, so live figures will be higher.*
+
+## Documentation
+
+Reference documents for working on the site. The date is each file's last commit; the
+trigger says what should prompt an edit. Triage records are listed under
+[Theme Triage](#theme-triage).
+
+- [Changelog](CHANGELOG.md): plain-language history of the site, month by month, for parents, journalists and contributors. (updated 2026-06-10; update when: a change visitors would notice ships)
+- [Site search](SEARCH.md): how the Pagefind search works and why, including per-language isolation, ranking, query relaxation, document records and known limitations. (updated 2026-06-10; update when: search ranking, indexing, the results pages or the Pagefind version changes)
+- [Provenance and releases](PROVENANCE.md): the provenance contract, quality states, LLM invocation records, and the stage, deploy, promote release sequence. (updated 2026-07-10; update when: a provenance schema, quality state or release phase changes, or another dataset family becomes provenance-gated)
+- [Release recovery runbook](RELEASE-RUNBOOK.md): what remains true after each kind of failed release, how to recover, and when to roll back Pages. (updated 2026-07-09; update when: a release command, the publication workflow or a recovery step changes)
+- [Agent discovery](docs/AGENT-DISCOVERY.md): the catalog, skill, API and MCP discovery files the site publishes, the formats left out on purpose, and the operator rollout steps. (updated 2026-11-27; update when: a discovery surface is added or removed, or an upstream proposal changes)
+- [Annual refresh](docs/ANNUAL-REFRESH.md): which published facts expire on a school-year boundary, what the freshness guard checks, and what still needs a person. (updated 2026-12-02; update when: a freshness check, due date or manual yearly step changes)
+- [Committees platform](docs/COMMITTEES.md): the data model, schema, conventions and staged plan for district and school committees, starting with CBOC. (updated 2026-05-28; update when: a stage ships, or the committee schema or routes change)
+- [Transcription methodology](data/METHODOLOGY-transcription.md): audio source, AssemblyAI settings, output schema, quality observations, costs, and which model produced which transcripts. (updated 2026-08-14; update when: the speech model, audio format, retry policy or word list changes)
+- [Search Console methodology](data/METHODOLOGY-gsc.md): the Google Search Console APIs the monitor queries, its URL sampling and quota limits, and credential setup. (updated 2026-06-01; update when: `scripts/gsc_monitor.py` changes its queries, sampling, credentials or outputs)
+- [Warrant register index](WARRANTS.md): source eras and report formats for the monthly check registers, the extraction and database design, and known data issues. (updated 2026-06-24; update when: a register format changes, a month fails to reconcile, or a known issue is resolved)
+- [A2P campaign and WhatsApp sender playbook](plugin/skills/a2p-campaign/SKILL.md): carrier registration rules, website wording, rejection codes, WhatsApp sender setup and webhook routing. (updated 2026-07-21; update when: a registration is rejected, or Twilio, carrier or Meta requirements change)
+- [Text agent](workers/text-agent/README.md): architecture, tests, answer-quality eval, deployment, and webhook cutover and rollback for the SMS and WhatsApp worker. (updated 2026-10-11; update when: the worker's model, prompts, limits, eval or webhook routing changes)
 
 ## Provenance Contracts and Verified Releases
 
@@ -293,8 +308,8 @@ update the pages that own those subjects — `/district/budget/`, the charter pa
 silently. Every pull is therefore followed by a triage: read the new attachments by
 theme, route what is salient to the owning page, and record what was done.
 
-- [`data/triage/2026-08-26.md`](data/triage/2026-08-26.md) — Aug 26 2026 regular meeting; the Creative Learning Center lease extension routed to `properties.json`, the Cumming Group bond contract history filed. Fresh as of 2026-09-07.
-- [`data/triage/2026-09-09.md`](data/triage/2026-09-09.md) — Sept 9 2026 regular meeting; 26 proposed policy revisions, and the 2026-27 Schedule of Board Agenda Items that unblocks the governance-calendar work. Fresh as of 2026-09-07.
+- [Theme triage, August 26, 2026](data/triage/2026-08-26.md): where each attachment of the August 26 regular-meeting packet was routed; the Creative Learning Center lease extension went to `data/properties.json` and the Cumming Group bond contract history was filed on the roadmap. (updated 2026-09-06; update when: a follow-up filed here is completed, or the lease terms change)
+- [Theme triage, September 9, 2026](data/triage/2026-09-09.md): where each attachment of the September 9 regular-meeting packet was routed, including 26 proposed policy revisions and the 2026-27 Schedule of Board Agenda Items. (updated 2026-09-06; update when: the Board acts on the proposed revisions, or a follow-up filed here is completed)
 - [Theme triage, December 9, 2026](data/triage/2026-12-09.md): where each attachment of the December 9 regular-meeting packet was routed (bond close-out of HVAC Phase 2, 15 policy and bylaw revisions, warrants, resolutions), with the dollar figures as posted. (updated 2026-12-12; update when: the December 9 minutes show an item changed at the meeting)
 - [Theme triage, December 16, 2026](data/triage/2026-12-16.md): where each attachment of the December 16 organizational-meeting packet was routed (First Interim, KIPP Excelencia renewal, HVAC Phase 3 lease-leaseback, developer fee report, trustee assignments), with the figures as posted and the follow-ups filed. (updated 2026-12-12; update when: the Board acts on December 16, or the budget page is refreshed from the First Interim)
 
@@ -372,9 +387,9 @@ npx playwright install chromium
 
 ## Text & Voice Line Compliance
 
-The rcsd.info info line ((650) 482-8912 English / (650) 399-7203 español) runs on carrier-registered A2P 10DLC messaging. The compliance pages it depends on (/privacy/, /terms/, /privacidad/, /terminos/ and the homepage CTA) are generated by `scripts/build-legal.mjs` and `scripts/build-homepage.mjs`. The full carrier-approval playbook — exact-wording requirements, rejection codes, WhatsApp/WABA setup — is documented in [plugin/skills/a2p-campaign/SKILL.md](plugin/skills/a2p-campaign/SKILL.md) (fresh as of 2026-07-21).
+The rcsd.info info line ((650) 482-8912 English / (650) 399-7203 español) runs on carrier-registered A2P 10DLC messaging. The compliance pages it depends on (/privacy/, /terms/, /privacidad/, /terminos/ and the homepage CTA) are generated by `scripts/build-legal.mjs` and `scripts/build-homepage.mjs`. The full carrier-approval playbook — exact-wording requirements, rejection codes, WhatsApp/WABA setup — is documented in [plugin/skills/a2p-campaign/SKILL.md](plugin/skills/a2p-campaign/SKILL.md).
 
-SMS and WhatsApp on both lines are answered by a self-hosted Cloudflare Worker, [workers/text-agent/README.md](workers/text-agent/README.md) — architecture, deploy, webhook cutover/rollback, and a 104-question eval harness with a tool-verified judge (fresh as of 2026-07-21). Voice remains on Synthflow, calling the MCP server at mcp.rcsd.info directly.
+SMS and WhatsApp on both lines are answered by a self-hosted Cloudflare Worker, [workers/text-agent/README.md](workers/text-agent/README.md) — architecture, deploy, webhook cutover/rollback, and a 104-question eval harness with a tool-verified judge. Voice remains on Synthflow, calling the MCP server at mcp.rcsd.info directly.
 
 ## Adapting for Your District
 
