@@ -112,15 +112,16 @@ export const LCAP_PDF_URL = 'https://data.rcsd.info/board-packets/2026-06-24/Fin
  * adopted < first-interim < second-interim; a later fiscal year supersedes all
  * three. `report` is one of 'adopted' | 'first-interim' | 'second-interim'.
  *
- * 2026-27 adopted: approved by the Board 2026-06-24, 4-0 (minutes approved
- * 2026-08-10); book at board-packets/2026-06-24/2026-27-Proposed-Adopted-Budget-Book.pdf.
+ * 2026-27 first-interim: approved by the Board 2026-12-16 with a Qualified
+ * certification (item 13.2, voice vote per the meeting recording; minutes not yet
+ * posted); book at board-packets/2026-12-16/2026-27-First-Interim-Book_Final.pdf.
  *
  * Bumping this does NOT refresh the page's figures: build-budget.mjs keeps the
  * figures together with the report they came from and refuses to build when the
  * two disagree, so a bump without a refresh fails instead of relabeling old
  * numbers.
  */
-export const BUDGET_SOURCE = { fiscalYear: '2026-27', report: 'adopted' };
+export const BUDGET_SOURCE = { fiscalYear: '2026-27', report: 'first-interim' };
 
 /**
  * The latest Unaudited Actuals the budget page uses for the prior year's

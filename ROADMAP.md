@@ -147,11 +147,11 @@ Found while building the freshness guard (2026-08-19). See `docs/ANNUAL-REFRESH.
   machine source. Deliberately out of scope for the annual-refresh effort; verify
   opportunistically until a source exists.
 - [ ] **Budget page: read the next report into it each December, March, June and
-  September.** `/budget/` now describes the 2026-27 Adopted Budget and the 2025-26
+  September.** `/budget/` now describes the 2026-27 First Interim and the 2025-26
   Unaudited Actuals (`BUDGET_SOURCE`, `ACTUALS_SOURCE` in `school-year.mjs`), and
   `build-budget.mjs` refuses to build if a constant moves without its figures. The
   figures are still hand-copied from scanned PDFs into the `REVENUE_ROWS` /
-  `EXPENDITURE_ROWS` / `MYP` blocks. Next: the 2026-27 First Interim (December 2026).
+  `EXPENDITURE_ROWS` / `MYP` blocks. Next: the 2026-27 Second Interim (March 2027).
 - [ ] **Budget page: add the staffing trend from the 2026-10-28 HR deck.** The
   [HR and Staffing Levels Update](https://data.rcsd.info/board-packets/2026-10-28/HR-Staffing-Levels-Presentation.pdf)
   gives budgeted General Fund FTE for four years by bargaining unit (870.76 in 2023-24 to
@@ -159,6 +159,10 @@ Found while building the freshness guard (2026-08-19). See `docs/ANNUAL-REFRESH.
   before the pending settlements), plus Fund 12 and 13 personnel costs. That pairing is the
   clearest answer to "fewer staff, higher costs" and belongs beside "Rising Personnel Costs".
   The preliminary enrollment figure from the same deck is already on the page (`CENSUS_PRELIM`).
+- [ ] **Budget page: replace the preliminary enrollment count with a certified one.** The
+  First Interim carries none: its assumptions (p. 8) keep June's 6,239 while its state form
+  (PDF p. 115) uses 6,246. The page shows both next to the preliminary 6,399
+  (`CENSUS_PRELIM`, `INTERIM_STATE_ENROLLMENT`). Swap in the CALPADS figure when it posts.
 - [ ] **Budget page: 2025-26 minimum state aid, $13.08M actual vs $12.86M at P-2.** The
   Unaudited Actuals book's "LCFF State Aid" ($13,077,781) is $214,269 above CDE's 2025-26
   P-2 Categorical Minimum State Aid ($12,863,512, `STATE_LCFF` in `build-budget.mjs`).
