@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Generate concise per-school board meeting summaries from raw agenda item titles.
- * Uses Claude Haiku to rewrite verbose titles into short, school-focused summaries.
+ * Uses Claude Sonnet to rewrite verbose titles into short, school-focused summaries.
  * Output: data/school-board-summaries.json
  */
 
@@ -9,6 +9,7 @@ import { readFileSync, writeFileSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import Anthropic from '@anthropic-ai/sdk';
+import { stopProblem, textOf } from './lib/claude-response.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -52,8 +53,10 @@ for (const [slug, items] of Object.entries(bySchool)) {
   ).join('\n');
 
   const response = await client.messages.create({
-    model: 'claude-haiku-4-5-20251001',
-    max_tokens: 4096,
+    model: 'claude-sonnet-5-6',
+    // Thinking is always on and counts toward this limit as well as the reply.
+    max_tokens: 16000,
+    output_config: { effort: 'low' },
     messages: [{
       role: 'user',
       content: `You are summarizing school board agenda items for ${schoolName} School's profile page on a public school district website.
@@ -82,7 +85,12 @@ Return exactly ${items.length} entries in the same order as the input.`
     }]
   });
 
-  const text = response.content[0].text.trim();
+  const problem = stopProblem(response);
+  if (problem) {
+    console.error(`Skipping ${slug}: ${problem}`);
+    continue;
+  }
+  const text = textOf(response).trim();
   let summaries;
   try {
     summaries = JSON.parse(text);

@@ -74,7 +74,7 @@ async function testTitleAttempts() {
   assert.equal(invocation.effectiveAttempt, 2);
   assert.match(invocation.outputHash, /^sha256:[a-f0-9]{64}$/);
   assert.equal(invocation.client.version, '0.104.1');
-  assert.deepEqual(invocation.parameters.sent, { max_tokens: 4096, thinking: { type: 'disabled' } });
+  assert.deepEqual(invocation.parameters.sent, { max_tokens: 16000, output_config: { effort: 'low' } });
   assertValidInvocation(invocation);
 }
 
@@ -88,6 +88,26 @@ async function testProviderFailureHistory() {
   assert.equal(invocation.attempts[0].outcome, 'failed');
   assert.equal(invocation.attempts[0].validation.status, 'not-run');
   assert.equal(invocation.attempts[1].outcome, 'succeeded');
+  assert.equal(invocation.effectiveAttempt, 2);
+  assertValidInvocation(invocation);
+}
+
+async function testUnusableStops() {
+  // A 200 can carry parseable text that still must not be used, and Sonnet 5.6
+  // puts a thinking block ahead of the text.
+  const items = [{ id: 'T0000', en: 'Goals' }];
+  const good = '{"translations":[{"id":"T0000","es":"Metas"}]}';
+  const thinkingFirst = response(good);
+  thinkingFirst.content.unshift({ type: 'thinking', thinking: '', signature: 'x' });
+  const { translations, invocation } = await translateBatch(items, {
+    apiClient: createClient([
+      response(good, { stopReason: 'schema_enforcement_failed' }),
+      thinkingFirst,
+    ]),
+  });
+  assert.equal(translations.T0000, 'Metas');
+  assert.equal(invocation.attempts[0].outcome, 'rejected');
+  assert.equal(invocation.attempts[0].finishReason, 'schema_enforcement_failed');
   assert.equal(invocation.effectiveAttempt, 2);
   assertValidInvocation(invocation);
 }
@@ -181,6 +201,7 @@ async function testSummaryRepairPrompt() {
 
 await testTitleAttempts();
 await testProviderFailureHistory();
+await testUnusableStops();
 await testBodyAttempts();
 await testChunkedBodyLineage();
 await testSummaryRepairPrompt();

@@ -28,6 +28,7 @@ import { readFileSync, writeFileSync, existsSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import Anthropic from '@anthropic-ai/sdk';
+import { stopProblem, textOf } from './lib/claude-response.mjs';
 import {
   buildLlmCacheFingerprint,
   getInstalledPackageVersion,
@@ -46,18 +47,20 @@ const SDK_VERSION = getInstalledPackageVersion('@anthropic-ai/sdk', import.meta.
 const FORCE = process.argv.includes('--force');
 
 // Task spec for this dataset names Sonnet explicitly; Claude model ids have
-// no date suffix (claude-api skill, models table cached 2026-05-26).
-const MODEL = 'claude-sonnet-5';
+// no date suffix (claude-api skill, models table cached 2026-12-10).
+const MODEL = 'claude-sonnet-5-6';
 // Titles are short; 50/request keeps each response well under max_tokens
 // while amortizing the (cached) system prompt.
 const BATCH_SIZE = 50;
-const MAX_TOKENS = 4096;
-// Pricing per million tokens for claude-sonnet-5, from the claude-api skill's
-// model table (cached 2026-06-24): $3 input / $15 output standard. Intro
-// pricing ($2/$10 through 2026-08-31) is deliberately not encoded; cost
-// estimates use standard rates.
-const INPUT_USD_PER_MTOK = 3.0;
-const OUTPUT_USD_PER_MTOK = 15.0;
+// Thinking counts toward this limit as well as the reply.
+const MAX_TOKENS = 16000;
+// Thinking can't be turned off on Sonnet 5.6; `low` effort keeps it brief.
+const EFFORT = 'low';
+// Pricing per million tokens for claude-sonnet-5-6, from the claude-api skill's
+// model table (cached 2026-12-10): $2 input / $10 output. Thinking tokens bill
+// as output.
+const INPUT_USD_PER_MTOK = 2.0;
+const OUTPUT_USD_PER_MTOK = 10.0;
 
 const SYSTEM_PROMPT = `You translate the titles of school board policy documents for the Redwood City School District (a TK-8 public district in Redwood City, California) from English to Spanish.
 
@@ -100,7 +103,7 @@ const USER_TEMPLATE_ID = 'policy-title-translation-user-v1';
 const USER_TEMPLATE = 'Translate these policy titles to Spanish:\n{{itemsJson}}';
 const OUTPUT_SCHEMA_ID = 'policy-title-translations-v1';
 const GENERATION_PARAMETERS = {
-  sent: { max_tokens: MAX_TOKENS, thinking: { type: 'disabled' } },
+  sent: { max_tokens: MAX_TOKENS, output_config: { effort: EFFORT } },
   providerDefaults: 'unknown',
   unsupported: ['seed'],
 };
@@ -220,13 +223,10 @@ export async function translateBatch(items, { apiClient = getClient() } = {}) {
     try {
       response = await apiClient.messages.create({
         model: MODEL,
-        // Disable Sonnet 5's default adaptive thinking — short mechanical
-        // translations don't need billed reasoning tokens.
-        thinking: { type: 'disabled' },
         max_tokens: MAX_TOKENS,
         // No cache_control: the prompt prefix is below the model's cacheable minimum.
         system: SYSTEM_PROMPT,
-        output_config: { format: { type: 'json_schema', schema: OUTPUT_SCHEMA } },
+        output_config: { effort: EFFORT, format: { type: 'json_schema', schema: OUTPUT_SCHEMA } },
         messages: [{ role: 'user', content: userPrompt }],
       });
     } catch (err) {
@@ -250,19 +250,21 @@ export async function translateBatch(items, { apiClient = getClient() } = {}) {
 
     const usage = responseUsage(response);
     addUsage(usage);
-    const text = response.content.find(b => b.type === 'text')?.text || '';
+    const text = textOf(response);
+    const stopped = stopProblem(response);
     let parsed = null;
     try { parsed = JSON.parse(text); } catch { /* validation reports this below */ }
 
     const wanted = new Set(items.map(it => it.id));
     const got = parsed?.translations || [];
     const valid =
+      !stopped &&
       got.length === items.length &&
       got.every(t => wanted.has(t.id) && typeof t.es === 'string' && t.es.trim().length > 0) &&
       new Set(got.map(t => t.id)).size === got.length;
     const problems = valid
       ? []
-      : [`wanted ${items.length} unique requested ids; received ${got.length} valid-looking entries`];
+      : [stopped || `wanted ${items.length} unique requested ids; received ${got.length} valid-looking entries`];
 
     invocation.attempts.push({
       attempt: attemptNumber,

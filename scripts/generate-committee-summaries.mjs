@@ -18,6 +18,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import Anthropic from '@anthropic-ai/sdk';
+import { finishedText } from './lib/claude-response.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -60,12 +61,14 @@ Transcript:
 ${text}`;
 
   const response = await client.messages.create({
-    model: 'claude-haiku-4-5-20251001',
-    max_tokens: 600,
+    model: 'claude-sonnet-5-6',
+    // Thinking is always on and counts toward this limit as well as the reply.
+    max_tokens: 8000,
+    output_config: { effort: 'low' },
     messages: [{ role: 'user', content: prompt }],
   });
 
-  let raw = response.content[0].text.trim();
+  let raw = finishedText(response);
   // Strip accidental code fences
   raw = raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '');
   const obj = JSON.parse(raw);
