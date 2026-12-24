@@ -30,9 +30,10 @@ function durationLabel(duration, lang) {
 /**
  * @param {{en: string, es?: string, items?: object[]}} entry
  * @param {'en'|'es'} lang
- * @returns {{text: string, details: string[]}[]}
+ * @param {object[]} [background] `topics` from data/planned-topic-background.json
+ * @returns {{text: string, details: string[], background: object|null}[]}
  */
-export function plannedTopics(entry, lang) {
+export function plannedTopics(entry, lang, background = []) {
   if (!entry?.en) return [];
   // `en` and `es` are the topics joined by "; ", in the same order and number
   // (tests/governance-calendar.test.mjs), so a position identifies a topic in both.
@@ -42,6 +43,7 @@ export function plannedTopics(entry, lang) {
     const row = (entry.items || []).find((item) => item.topic === english[i]);
     const details = [noteLabel(row?.note, lang), durationLabel(row?.duration, lang)]
       .filter((label) => label && !text.toLowerCase().includes(label.toLowerCase()));
-    return { text, details };
+    const about = background.find((b) => english[i].startsWith(b.topicPrefix)) || null;
+    return { text, details, background: about };
   });
 }

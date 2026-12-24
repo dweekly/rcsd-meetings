@@ -6,7 +6,7 @@ export const DATASETS = [
   ['properties', 'District property and leases', 'Propiedades y arrendamientos del distrito', ['properties.json']],
   ['leadership', 'Trustees and district leadership', 'Mesa directiva y liderazgo del distrito', ['trustees.json', 'freshness.json']],
   ['calendars', 'School calendars', 'Calendarios escolares', ['district-calendar-*.json']],
-  ['governance', 'Planned board agenda topics', 'Temas previstos para la mesa directiva', ['governance-calendar.json']],
+  ['governance', 'Planned board agenda topics', 'Temas previstos para la mesa directiva', ['governance-calendar.json', 'planned-topic-background.json']],
   ['meetings', 'Board meetings, agendas and attachments', 'Reuniones, agendas y documentos de la mesa directiva', ['meetings-data.json', 'attachment-index.json', 'document-index.json']],
   ['summaries', 'AI-generated meeting summaries and translations', 'Resúmenes de reuniones y traducciones generados con IA', ['meeting-summaries.json', 'meeting-summaries-es.json', 'school-board-summaries.json']],
   ['recordings', 'Meeting recordings and agenda timestamps', 'Grabaciones y marcas de tiempo de las agendas', ['youtube-index.json', 'timestamp-map.json']],

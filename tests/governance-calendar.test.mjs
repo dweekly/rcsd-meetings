@@ -115,7 +115,7 @@ test('durations are not left inside the administrator', () => {
 
 test('the page shows what the Schedule says about a planned topic, in both languages', () => {
   assert.deepEqual(plannedTopics(topics['2027-01-20'], 'en'),
-    [{ text: 'Declaration of Need', details: ['Board vote'] }]);
+    [{ text: 'Declaration of Need', details: ['Board vote'], background: null }]);
   assert.deepEqual(plannedTopics(topics['2027-01-20'], 'es')[0].details, ['Votación de la Junta']);
   const audit = plannedTopics(topics['2027-02-10'], 'es').find((t) => /del RCSD/.test(t.text));
   assert.deepEqual(audit?.details, ['Reporte', 'presentación de 15 min'].filter((d) => !audit.text.includes(d)));
@@ -189,5 +189,19 @@ test('retained Spanish keeps its translation provenance', () => {
   assert.ok(doc._translation, 'entries carry Spanish but no _translation provenance block');
   for (const field of ['provider', 'model', 'translated']) {
     assert.ok(doc._translation[field], `_translation.${field} is missing`);
+  }
+});
+
+test('topic background names a real district memo, in both languages', () => {
+  const { topics: background } = JSON.parse(
+    readFileSync(resolve(ROOT, 'data/planned-topic-background.json'), 'utf8'));
+  for (const b of background) {
+    assert.ok(b.en && b.es && b.sourceUrl, `${b.topicPrefix} is missing a language or its source`);
+    const memo = JSON.parse(readFileSync(resolve(ROOT, `data/board-memos/${b.memoDate}.json`), 'utf8'));
+    assert.ok(memo.items.some((item) => item.title === b.memoTitle), `no such memo: ${b.memoTitle}`);
+    assert.ok(b.sourceUrl.endsWith(`MID=${memo.mid}`), `${b.topicPrefix} links a different meeting`);
+  }
+  for (const date of ['2027-01-13', '2027-01-20']) {
+    assert.ok(plannedTopics(topics[date], 'es', background)[0].background, `${date} has no background`);
   }
 });

@@ -61,6 +61,10 @@ if (existsSync(govCalPath)) {
   console.log(`Loaded ${Object.keys(govCalTopics).length} provisional topic entries`);
 }
 
+// What recurring topics are, condensed from the district's memos on earlier ones
+const topicBackground = JSON.parse(
+  readFileSync(resolve(ROOT, 'data/planned-topic-background.json'), 'utf-8')).topics;
+
 // Today's date string (YYYY-MM-DD) for upcoming meeting logic
 const todayStr = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' });
 
@@ -900,6 +904,14 @@ function renderUpcomingSection() {
         ? `${d} de ${L.monthFull[m - 1].toLowerCase()} de ${y}`
         : `${L.monthFull[m - 1]} ${d}, ${y}`;
     };
+    // Labeled with the memo's own date so it cannot be read as this year's agenda.
+    const backgroundHtml = (b) => {
+      const label = L.lang === 'es' ? 'Contexto, no es la agenda' : 'Background, not the agenda';
+      const source = L.lang === 'es'
+        ? `Memo del distrito, ${scheduleDate(b.memoDate)}`
+        : `District memo, ${scheduleDate(b.memoDate)}`;
+      return `<span class="cal-topic-background"><strong>${label}:</strong> ${escapeHtml(b[L.lang])} <a href="${escapeHtml(b.sourceUrl)}" target="_blank" rel="noopener">${source}</a></span>`;
+    };
     const renderCell = (dateStr) => {
       const [yStr, mStr, dStr] = dateStr.split('-');
       const monthIdx = parseInt(mStr, 10) - 1;
@@ -909,8 +921,8 @@ function renderUpcomingSection() {
         : `${L.monthFull[monthIdx].slice(0, 3)} ${dayVal}, ${yStr}`;
 
       const topics = govCalTopics[dateStr];
-      const topicItems = plannedTopics(topics, L.lang).map(({ text, details }) =>
-        `<li>${escapeHtml(text)}${details.length ? `<span class="cal-topic-details">${escapeHtml(details.join(' · '))}</span>` : ''}</li>`);
+      const topicItems = plannedTopics(topics, L.lang, topicBackground).map(({ text, details, background }) =>
+        `<li>${escapeHtml(text)}${details.length ? `<span class="cal-topic-details">${escapeHtml(details.join(' · '))}</span>` : ''}${background ? backgroundHtml(background) : ''}</li>`);
       // Regular meetings start at 7:00 PM, which the note above says once. A meeting
       // at another time (a study session) says so on its own date.
       const event = calendarEventByDate[dateStr];
@@ -2155,6 +2167,15 @@ const pageCSS = `
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
+  }
+
+  .cal-topic-background {
+    display: block;
+    margin-top: 0.25rem;
+    padding-left: 0.55rem;
+    border-left: 2px solid rgba(0, 128, 0, 0.25);
+    font-size: 0.78rem;
+    color: var(--text-secondary);
   }
 
   .cal-topic-details {
