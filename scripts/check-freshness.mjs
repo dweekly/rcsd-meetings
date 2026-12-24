@@ -32,12 +32,13 @@ import { fileURLToPath } from 'url';
 import { sameName, nameKey } from './lib/person-name.mjs';
 import { cyclesBehind } from './lib/cde-datasets.mjs';
 import { currentValues, evaluateSchedule, todayInLA } from './lib/refresh-schedule.mjs';
-import { BLOCKED_GRACE_DAYS } from './lib/source-blocked.mjs';
+import { BLOCKED_GRACE_DAYS, currentManualCheck } from './lib/source-blocked.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FRESHNESS_PATH = resolve(ROOT, 'data/freshness.json');
 const SCHOOLS_PATH = resolve(ROOT, 'data/schools.json');
 const TRUSTEES_PATH = resolve(ROOT, 'data/trustees.json');
+const MANUAL_CHECKS_PATH = resolve(ROOT, 'data/manual-fact-checks.json');
 
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 
@@ -76,6 +77,11 @@ const schools = hasRecord ? JSON.parse(readFileSync(SCHOOLS_PATH, 'utf-8')).scho
 const trustees = hasRecord ? JSON.parse(readFileSync(TRUSTEES_PATH, 'utf-8')) : {};
 const { observations = [], lastRun = {}, maxObservationAgeDays = 7 } = freshness;
 
+const manualChecks = existsSync(MANUAL_CHECKS_PATH)
+  ? JSON.parse(readFileSync(MANUAL_CHECKS_PATH, 'utf-8')).checks : [];
+/** Manual checks standing in for a blocked probe, compared below like its observations. */
+const manualObservations = [];
+
 // --- Is the probe itself still running? ------------------------------------
 // A probe that quietly stopped would otherwise read as "no drift found".
 if (!hasRecord) {
@@ -99,14 +105,23 @@ for (const failure of lastRun.failures ?? []) {
 // A bot-protection challenge is not a broken probe, but it is not a check
 // either: the fact goes unverified. Say so every run, and fail once it has
 // lasted long enough that the gap needs fixing (allowlisting the probe), not
-// tolerating.
+// tolerating. A recent check by hand stands in for the probe, and is held to the
+// same comparison with the published value.
 for (const b of lastRun.blocked ?? []) {
+  const manual = currentManualCheck(b, manualChecks, Date.now());
+  if (manual) {
+    manualObservations.push(manual);
+    const expires = new Date(Date.parse(manual.checkedAt) + BLOCKED_GRACE_DAYS * MS_PER_DAY);
+    advisories.push(`${b.id} checked by hand ${manual.checkedAt.slice(0, 10)} — ${b.source} blocks the probe. `
+      + `Check it again by ${expires.toISOString().slice(0, 10)}.`);
+    continue;
+  }
   const days = (Date.now() - Date.parse(b.since)) / MS_PER_DAY;
   const verified = b.lastVerifiedAt ? `last verified ${b.lastVerifiedAt.slice(0, 10)}` : 'last verification date unknown';
   const line = `${b.id} unverified — ${b.source} has served a bot-protection challenge since `
     + `${b.since.slice(0, 10)} (${days.toFixed(1)} days; ${verified}).`;
   if (Number.isNaN(days) || days > BLOCKED_GRACE_DAYS) {
-    problems.push(`${line} Over the ${BLOCKED_GRACE_DAYS}-day limit: get the probe allowlisted, or verify by hand.`);
+    problems.push(`${line} Over the ${BLOCKED_GRACE_DAYS}-day limit: get the probe allowlisted, or verify by hand and record it in data/manual-fact-checks.json.`);
   } else {
     advisories.push(line);
   }
@@ -116,7 +131,7 @@ if (hasRecord && observations.length === 0) {
 }
 
 // --- Do the published values still match the sources? ----------------------
-for (const obs of observations) {
+for (const obs of [...observations, ...manualObservations]) {
   if (obs.kind === 'principal') {
     const school = schools.find(s => s.slug === obs.slug);
     if (!school) {
@@ -219,5 +234,5 @@ if (problems.length > 0) {
   process.exit(1);
 }
 
-console.log(`Freshness OK (${observations.length} observations, ${advisories.length} advisories, `
+console.log(`Freshness OK (${observations.length} observations, ${manualObservations.length} checked by hand, ${advisories.length} advisories, `
   + `refresh schedule checked for ${scheduleToday}, probed ${lastRun.probedAt ?? 'never'}).`);

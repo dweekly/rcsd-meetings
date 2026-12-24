@@ -59,7 +59,9 @@ last successful read; the guard prints it as an "unverified" advisory and fails 
 a source has been blocked longer than `BLOCKED_GRACE_DAYS` (`scripts/lib/source-blocked.mjs`).
 The real fix is a Cloudflare skip rule for the probe's user-agent
 (`rcsd.info freshness probe`) or the runner's IP; until then, verify a blocked page by hand
-in a normal browser.
+in a normal browser and record what it says in `data/manual-fact-checks.json`, with the time
+you looked. The guard compares that with the published name exactly as it would the probe's
+reading, and stops counting it after 14 days or once the probe gets through.
 
 ## Do not commit a locally-rebuilt `docs/`
 

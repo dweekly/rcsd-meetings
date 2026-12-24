@@ -59,6 +59,11 @@ ssh trogdor 'cp ~/rcsd-backfill/rcsd.info/artifacts/transcripts-aai/*.json \
 ```
 then let the scheduled pipeline run (or dispatch it) to rebuild and sync R2.
 
+To publish a batch instead of everything, dispatch the pipeline with
+`backfill_ids` set to the YouTube video ids. `scripts/ingest-backfill.sh`
+copies only those files into the run and first saves the version it replaces
+to R2 under `transcripts-aai-previous/`.
+
 ## Known follow-ups
 
 - **Normalization pass (separate task):** confusables seen so far — 3.5 Pro
